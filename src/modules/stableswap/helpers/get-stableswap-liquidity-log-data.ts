@@ -1,11 +1,13 @@
-import { ZERO_AMOUNT } from '@config/constants';
 import { PoolType } from '@modules/liquidity/interfaces';
-import { getTokenSlug } from '@shared/helpers';
+import { getTokenSlug, isDefined } from '@shared/helpers';
 import { Nullable } from '@shared/types';
 import BigNumber from 'bignumber.js';
 
 import { StableswapItemModel } from '../models';
 import { StableswapTokensInfo } from '../types';
+
+const sumFinite = (values: Array<BigNumber | null | undefined>) =>
+  BigNumber.sum(...values.filter((value): value is BigNumber => isDefined(value) && value.isFinite()));
 
 export const getStableswapLiquidityLogData = (
   tokensInfo: StableswapTokensInfo[],
@@ -21,17 +23,14 @@ export const getStableswapLiquidityLogData = (
     asset2: getTokenSlug(token2Info.token),
     asset3: token3Info && getTokenSlug(token3Info.token),
     asset4: token4Info && getTokenSlug(token4Info.token),
-    liquidityUsd: inputAmounts
-      .reduce<BigNumber>(
-        (sum, inputAmount, index) => sum.plus(inputAmount?.times(tokensInfo[index].exchangeRate) ?? ZERO_AMOUNT),
-        new BigNumber(ZERO_AMOUNT)
-      )
-      .toNumber(),
+    liquidityUsd: sumFinite(
+      inputAmounts.map((inputAmount, index) => inputAmount?.times(tokensInfo[index].exchangeRate))
+    ),
     liquidityLp: shares.toNumber(),
     slippage: liquiditySlippage.toNumber(),
-    tvlUsd: tokensInfo
-      .reduce((sum, tokenInfo) => sum.plus(tokenInfo.reservesInUsd), new BigNumber(ZERO_AMOUNT))
-      .toNumber(),
+    tvlUsd: sumFinite(
+      tokensInfo.map(({ reservesInUsd, reserves, exchangeRate }) => reservesInUsd ?? reserves?.times(exchangeRate))
+    ).toNumber(),
     totalLpSupply: item.totalLpSupply.toNumber(),
     poolType: PoolType.STABLESWAP
   };
