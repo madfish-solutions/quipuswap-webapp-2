@@ -8,7 +8,7 @@ import { QUIPU_TOKEN } from '@config/tokens';
 import { Card } from '@shared/components/card';
 import { Slider } from '@shared/components/slider';
 import { getStorageInfo } from '@shared/dapp';
-import { getPreferredRpcUrl, toReal } from '@shared/helpers';
+import { getFallbackRpcClient, toReal } from '@shared/helpers';
 import { useTranslation } from '@translation';
 import BigNumber from 'bignumber.js';
 
@@ -25,7 +25,7 @@ export const DexDashboard: FC = () => {
   useEffect(() => {
     const asyncLoad = async () => {
       // TODO: change after deploy token to testnet
-      const tezos = new TezosToolkit(getPreferredRpcUrl());
+      const tezos = new TezosToolkit(getFallbackRpcClient());
       const contract = await getStorageInfo(tezos, QUIPU_TOKEN.contractAddress);
       // @ts-ignore
       const rawTotalSupply = await contract?.token_info.get(ZERO);

@@ -14,7 +14,7 @@ import {
   beaconWallet,
   connectWalletBeacon,
   connectWalletTemple,
-  FastRpcClient,
+  getFallbackRpcClient,
   getPreferredRpcUrl,
   getTempleWalletState,
   michelEncoder,
@@ -33,8 +33,7 @@ export interface DAppType {
 }
 
 export function makeBasicToolkit(clientOrUrl?: RpcClientInterface | string) {
-  //@ts-ignore
-  const tezos = new TezosToolkit(clientOrUrl ?? new FastRpcClient(getPreferredRpcUrl()));
+  const tezos = new TezosToolkit(clientOrUrl ?? getFallbackRpcClient());
   tezos.setPackerProvider(michelEncoder);
 
   return tezos;

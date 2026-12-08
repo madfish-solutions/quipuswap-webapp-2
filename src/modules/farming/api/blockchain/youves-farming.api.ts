@@ -1,6 +1,7 @@
 import { TezosToolkit } from '@taquito/taquito';
 
 import { withApproveApi } from '@blockchain';
+import { DEFAULT_VIEW_CALLER } from '@config/config';
 import { getContract, getStorageInfo } from '@shared/dapp';
 import { getWalletContract } from '@shared/helpers';
 import { Standard, TokenIdFa2 } from '@shared/types';
@@ -28,13 +29,13 @@ export class BlockchainYouvesFarmingApi {
   static async getStakesIds(tezos: TezosToolkit, accountPkh: string, contractAddress: string) {
     const contract = await getContract(tezos, contractAddress);
 
-    return await contract.contractViews.view_owner_stakes(accountPkh).executeView({ viewCaller: accountPkh });
+    return await contract.contractViews.view_owner_stakes(accountPkh).executeView({ viewCaller: DEFAULT_VIEW_CALLER });
   }
 
   static async getStakeById(tezos: TezosToolkit, accountPkh: string, contractAddress: string, stakeId: BigNumber) {
     const contract = await getContract(tezos, contractAddress);
 
-    return await contract.contractViews.view_stake(stakeId).executeView({ viewCaller: accountPkh });
+    return await contract.contractViews.view_stake(stakeId).executeView({ viewCaller: DEFAULT_VIEW_CALLER });
   }
 
   static async getStakes(contractAddress: string, accountPkh: string, tezos: TezosToolkit) {

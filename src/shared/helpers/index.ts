@@ -32,6 +32,7 @@ export * from './shortize';
 export * from './sleep';
 export * from './strings';
 export * from './taquito-fast-rpc';
+export * from './fallback-rpc';
 export * from './type-checks';
 export * from './parse-decimals';
 export * from './local-search-sort-symbol';

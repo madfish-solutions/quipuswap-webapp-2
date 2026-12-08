@@ -1,4 +1,5 @@
 /* eslint-disable @typescript-eslint/no-require-imports,@typescript-eslint/no-var-requires */
+// This must be parsed as JavaScript. See the .cjs exception in craco.config.js.
 const BigNumber = require('../../node_modules/bignumber.js/dist/bignumber.cjs');
 
 const BIGNUMBER_ERROR = '[BigNumber Error]';
