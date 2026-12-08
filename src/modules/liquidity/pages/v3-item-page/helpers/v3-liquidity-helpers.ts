@@ -1,11 +1,11 @@
 /* eslint-disable import/no-unresolved */
-import { BigNumber } from 'bignumber.js';
 import { sqrtPriceForTick, liquidityDeltaToTokensDelta, tickForSqrtPrice } from 'quipuswap-v3-sdk/dist/helpers/math';
 import { Nat, Int } from 'quipuswap-v3-sdk/dist/types';
 
 import { DEFAULT_TICK_SPACING, MAX_TICK_INDEX, ZERO_AMOUNT_BN } from '@config/constants';
 import { convertToAtomicPrice, convertToSqrtPrice, integerChordMethod, isExist } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export interface Tick {
   index: BigNumber;

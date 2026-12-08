@@ -1,6 +1,5 @@
 import { FC, useContext } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 import { Link } from 'react-router-dom';
 
@@ -10,6 +9,7 @@ import { StateCurrencyAmount } from '@shared/components';
 import { OpportunityTicket } from '@shared/svg';
 import { Optional } from '@shared/types';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './opportunity.module.scss';
 

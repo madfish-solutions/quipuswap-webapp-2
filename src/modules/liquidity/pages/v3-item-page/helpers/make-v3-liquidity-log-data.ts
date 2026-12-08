@@ -1,9 +1,8 @@
-import { BigNumber } from 'bignumber.js';
-
 import { PoolType } from '@modules/liquidity/interfaces';
 import { LiquidityV3PositionWithStats } from '@modules/liquidity/types';
 import { getTokenSlug } from '@shared/helpers';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export const makeV3LiquidityOperationLogData = (
   position: LiquidityV3PositionWithStats,

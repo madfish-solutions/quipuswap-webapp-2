@@ -2,7 +2,6 @@ import { Dispatch, SetStateAction } from 'react';
 
 import { FoundDex, findDex, estimateReward, getLiquidityShare } from '@quipuswap/sdk';
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { FACTORIES } from '@config/config';
 import { LP_TOKEN_DECIMALS } from '@config/constants';
@@ -10,6 +9,7 @@ import { TEZOS_TOKEN } from '@config/tokens';
 import { toReal } from '@shared/helpers';
 import { VoterType, Nullable, TokenPair, SupportedNetworks } from '@shared/types';
 import { UseToasts } from '@shared/utils';
+import BigNumber from 'bignumber.js';
 
 export interface HandleTokenPairSelectReturnType {
   tokenPair: TokenPair;

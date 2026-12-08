@@ -1,5 +1,3 @@
-import BigNumber from 'bignumber.js';
-
 import { FEE_BASE_POINTS_PRECISION } from '@config/constants';
 import { V3LiquidityPoolApi } from '@modules/liquidity/api';
 import { calculateV3PoolPriceDecimals } from '@modules/liquidity/helpers';
@@ -8,6 +6,7 @@ import { defined, isNull, toAtomic, toFraction } from '@shared/helpers';
 import { useAmplitudeService } from '@shared/hooks';
 import { Token } from '@shared/types';
 import { useConfirmOperation, useToasts } from '@shared/utils';
+import BigNumber from 'bignumber.js';
 
 import { calculateTickIndex } from './helpers';
 import { getCreateV3PoolLogData } from './helpers/get-create-v3-pool-log-data';

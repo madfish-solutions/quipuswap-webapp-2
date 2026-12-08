@@ -1,5 +1,3 @@
-import BigNumber from 'bignumber.js';
-
 import { MS_IN_SECOND, NO_TIMELOCK_VALUE } from '@config/constants';
 import { getMinEndTime } from '@modules/farming/helpers';
 import { useFarmingItemStore } from '@modules/farming/hooks';
@@ -7,6 +5,7 @@ import { isExist, parseTimelock } from '@shared/helpers';
 import { Optional, Undefined } from '@shared/types';
 import { useConfirmationModal } from '@shared/utils';
 import { i18n } from '@translation';
+import BigNumber from 'bignumber.js';
 
 const IS_TIMELOCK_IN_SECONDS = true;
 const TIME_LOCK_ENDS = 0;

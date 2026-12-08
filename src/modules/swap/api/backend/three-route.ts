@@ -1,7 +1,6 @@
-import BigNumber from 'bignumber.js';
-
 import { THREE_ROUTE_API_AUTH_TOKEN, THREE_ROUTE_API_URL } from '@config/environment';
 import { jsonFetch } from '@shared/api';
+import BigNumber from 'bignumber.js';
 
 import { ThreeRouteDex, ThreeRouteSwapResponse, ThreeRouteToken } from '../../types';
 

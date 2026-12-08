@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import { ResponseInterface } from 'swap-router-sdk/dist/interface/response.interface';
 import { RoutePair } from 'swap-router-sdk/dist/interface/route-pair.interface';
 
 import { isExist } from '@shared/helpers';
 import { Optional } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 const optionalStringToBigNumber = (value: Optional<string>) => (isExist(value) ? new BigNumber(value) : undefined);
 

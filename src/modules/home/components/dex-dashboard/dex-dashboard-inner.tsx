@@ -1,6 +1,5 @@
 import { FC, useContext } from 'react';
 
-import BigNumber from 'bignumber.js';
 import cx from 'classnames';
 
 import { HIDE_ANALYTICS, IS_NETWORK_MAINNET } from '@config/config';
@@ -10,6 +9,7 @@ import { DashboardCard } from '@shared/components/dashboard-card';
 import { calculateRealRateAmount, isExist } from '@shared/helpers';
 import { Nullable } from '@shared/types/types';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import styles from './dex-dashboard.module.scss';
 

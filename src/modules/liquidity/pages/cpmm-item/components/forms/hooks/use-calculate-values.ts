@@ -1,4 +1,3 @@
-import BigNumber from 'bignumber.js';
 import { useFormik } from 'formik';
 
 import { FIRST_INDEX, OPPOSITE_INDEX } from '@config/constants';
@@ -12,6 +11,7 @@ import {
   toFixed,
   toRealIfPossible
 } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 import { getTokenAndFieldData } from '../helpers';
 import { LP_TOKEN } from '../helpers/mock-lp-token';

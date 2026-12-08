@@ -1,3 +1,5 @@
+import '@shared/dapp/legacy-contract-methods';
+
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 

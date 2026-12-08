@@ -1,8 +1,7 @@
 import { FormEvent } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { Nullable, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export interface UnstakeFormProps {
   inputAmount: string;

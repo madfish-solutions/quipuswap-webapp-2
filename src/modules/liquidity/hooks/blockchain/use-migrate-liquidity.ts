@@ -1,7 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { migrateLiquidity } from '@blockchain';
 import { ZERO_AMOUNT, ZERO_AMOUNT_BN } from '@config/constants';
 import { useRootStore } from '@providers/root-store-provider';
@@ -11,6 +9,7 @@ import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { amplitudeService } from '@shared/services';
 import { useConfirmOperation, useToasts } from '@shared/utils';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import {
   getUserTokensAmountByShares,

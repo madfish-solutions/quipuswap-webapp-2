@@ -1,8 +1,7 @@
-import BigNumber from 'bignumber.js';
-
 import { ZERO_AMOUNT } from '@config/constants';
 import { isEqual, isNull } from '@shared/helpers';
 import { Nullable, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { useCalculateInputAmountValue } from './use-calculate-input-amount-value';
 import { useCurrentTick } from './use-current-tick';

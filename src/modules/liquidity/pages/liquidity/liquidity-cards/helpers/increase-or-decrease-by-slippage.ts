@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { decreaseByPercentage, increaseByPercentage } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 import { LiquiditySlippageType } from '../../slippage-info';
 

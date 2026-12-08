@@ -1,10 +1,10 @@
 import { FoundDex, getLiquidityShare } from '@quipuswap/sdk';
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { EMPTY_POOL_AMOUNT, LP_TOKEN_DECIMALS } from '@config/constants';
 import { toReal, isTezIncluded } from '@shared/helpers';
 import { Nullable, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { getValidMichelTemplate, sortTokensContracts } from '../../helpers';
 

@@ -1,7 +1,7 @@
-import BigNumber from 'bignumber.js';
 import { action, makeObservable, observable } from 'mobx';
 
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export class LiquidityV3PositionStore {
   positionId: Nullable<BigNumber> = null;

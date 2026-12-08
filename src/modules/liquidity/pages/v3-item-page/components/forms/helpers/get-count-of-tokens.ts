@@ -1,8 +1,7 @@
-import BigNumber from 'bignumber.js';
-
 import { FIRST_INDEX } from '@config/constants';
 import { isNull, isUndefined } from '@shared/helpers';
 import { Nullable, Token, Undefined } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 const LAST_TOKEN_INDEX = 1;
 

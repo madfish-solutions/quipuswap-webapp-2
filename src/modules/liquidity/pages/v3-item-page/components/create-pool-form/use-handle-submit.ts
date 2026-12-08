@@ -1,6 +1,5 @@
 import { Dispatch, useCallback, SetStateAction } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import { FormikHelpers } from 'formik';
 import { useNavigate } from 'react-router-dom';
 
@@ -9,6 +8,7 @@ import { DELAY_BEFORE_DATA_UPDATE, FEE_BASE_POINTS_PRECISION, FIRST_INDEX, SLASH
 import { LiquidityRoutes } from '@modules/liquidity/liquidity-routes.enum';
 import { useTezos } from '@providers/use-dapp';
 import { getFirstElement, isExist, toFraction, sleep, getInvertedValue, prepareNumberAsString } from '@shared/helpers';
+import { BigNumber } from 'bignumber.js';
 
 import { findPool, sortTokens } from '../../helpers';
 import { CreatePoolValues, eCreatePoolValues } from '../../types';

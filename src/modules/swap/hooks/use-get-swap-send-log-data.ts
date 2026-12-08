@@ -1,6 +1,5 @@
 import { useCallback } from 'react';
 
-import BigNumber from 'bignumber.js';
 import { Trade } from 'swap-router-sdk';
 
 import { SECONDS_IN_MINUTE, ZERO_AMOUNT, ZERO_AMOUNT_BN } from '@config/constants';
@@ -18,6 +17,7 @@ import {
 import { useTokensStore } from '@shared/hooks';
 import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { getSumOfFees } from '../helpers/get-sum-of-fees';
 import { getUserRouteFeesInDollars } from '../helpers/get-user-rote-fees-in-dollars';

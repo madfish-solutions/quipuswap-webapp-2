@@ -1,7 +1,6 @@
-import BigNumber from 'bignumber.js';
-
 import { MIN_DEADLINE_MINS, MAX_DEADLINE_MINS } from '@config/constants';
 import { i18n } from '@translation';
+import BigNumber from 'bignumber.js';
 
 export const validateDeadline = (deadline: BigNumber) => {
   if (deadline.lt(MIN_DEADLINE_MINS) || deadline.gt(MAX_DEADLINE_MINS)) {

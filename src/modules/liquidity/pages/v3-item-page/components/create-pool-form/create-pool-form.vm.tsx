@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
 
-import BigNumber from 'bignumber.js';
 import { useFormik } from 'formik';
 import * as yup from 'yup';
 
@@ -21,6 +20,7 @@ import {
 import { noopMap } from '@shared/mapping';
 import { Token } from '@shared/types';
 import { i18n, useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import styles from './create-pool-form.module.scss';
 import { useHandleSubmit } from './use-handle-submit';

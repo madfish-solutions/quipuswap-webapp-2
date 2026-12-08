@@ -1,7 +1,5 @@
 import { useCallback } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { ZERO_AMOUNT } from '@config/constants';
 import { stableDividendsStakeApi } from '@modules/stableswap/api';
 import { useRealStableDividendsStakerBalance } from '@modules/stableswap/stabledividends/hooks';
@@ -11,6 +9,7 @@ import { useAuthStore } from '@shared/hooks';
 import { amplitudeService } from '@shared/services';
 import { useToasts, useConfirmOperation } from '@shared/utils';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { useStableDividendsItemStore } from '../store';
 

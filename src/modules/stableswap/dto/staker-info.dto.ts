@@ -1,8 +1,8 @@
 import { MichelsonMap } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { Typed } from '@shared/decorators';
 import type { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export class StakerInfoDto {
   @Typed()

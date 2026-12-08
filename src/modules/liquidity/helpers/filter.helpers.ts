@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { getTokenSlug, isExist } from '@shared/helpers';
 import { Nullable, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { PoolType, PoolTypeOptionEnum } from '../interfaces';
 import { LiquidityItemModel } from '../models';

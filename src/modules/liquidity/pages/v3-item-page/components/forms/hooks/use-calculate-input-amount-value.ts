@@ -1,10 +1,9 @@
 import { useCallback } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { EMPTY_STRING } from '@config/constants';
 import { useLiquidityV3ItemTokens } from '@modules/liquidity/hooks';
 import { toAtomic, toReal } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 import { Tick, calculateLiquidity, calculateXTokenAmount, calculateYTokenAmount } from '../../../helpers';
 import { V3AddTokenInput } from '../interface';

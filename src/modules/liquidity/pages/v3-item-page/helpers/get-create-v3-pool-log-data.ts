@@ -1,7 +1,6 @@
-import BigNumber from 'bignumber.js';
-
 import { getTokenSlug, getTokenSymbol } from '@shared/helpers';
 import { Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export const getCreateV3PoolLogData = (
   accountPkh: string,

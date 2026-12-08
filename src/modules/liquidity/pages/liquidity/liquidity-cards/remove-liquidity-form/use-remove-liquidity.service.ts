@@ -1,7 +1,6 @@
 import { ChangeEvent, useEffect, useState } from 'react';
 
 import { batchify, FoundDex } from '@quipuswap/sdk';
-import BigNumber from 'bignumber.js';
 import { noop } from 'rxjs';
 
 import { LP_TOKEN_DECIMALS } from '@config/constants';
@@ -20,6 +19,7 @@ import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { amplitudeService } from '@shared/services';
 import { Nullable, Optional, Undefined, Token, TokenPair } from '@shared/types';
 import { useConfirmOperation } from '@shared/utils';
+import BigNumber from 'bignumber.js';
 
 import { getOperationHash, useLoadLiquidityShare } from '../../hooks';
 import { getPairId } from '../add-liquidity-form/use-add-liqudity.service';

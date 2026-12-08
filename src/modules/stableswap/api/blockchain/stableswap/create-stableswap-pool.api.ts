@@ -1,5 +1,4 @@
 import { MichelsonMap, TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { withApproveApiForManyTokens, getWithWtezMintOnInputParams } from '@blockchain';
 import { STABLESWAP_REFERRAL } from '@config/config';
@@ -7,6 +6,7 @@ import { QUIPU_TOKEN, WTEZ_TOKEN } from '@config/tokens';
 import { isTezosToken, toAtomic } from '@shared/helpers';
 import { mapTokensValue } from '@shared/mapping/map-token-value';
 import { AmountToken, Nullable, Token, TokensValue } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getTotalTokenAmount } from '../../../helpers';
 
@@ -99,24 +99,26 @@ export const createStableswapPoolApi = async (
   const mutezToMint = getTotalTokenAmount(amountTokenList, WTEZ_TOKEN);
   const stableswapPoolContract = await tezos.wallet.at(stableswapFactoryContractAddress);
 
-  const addPoolTransferParams = stableswapPoolContract.methods
-    .add_pool(
-      amplificationParameter,
-      inputTokens,
-      tokensInfo,
-      STABLESWAP_REFERRAL,
-      [],
-      contractFees.lp_f,
-      contractFees.stakers_f,
-      contractFees.ref_f
-    )
+  const addPoolTransferParams = stableswapPoolContract.methodsObject
+    .add_pool({
+      a_constant: amplificationParameter,
+      input_tokens: inputTokens,
+      tokens_info: tokensInfo,
+      default_referral: STABLESWAP_REFERRAL,
+      managers: [],
+      fees: {
+        lp_f: contractFees.lp_f,
+        stakers_f: contractFees.stakers_f,
+        ref_f: contractFees.ref_f
+      }
+    })
     .toTransferParams({ storageLimit: 60000 });
 
   const inputs = new MichelsonMap();
 
   tokensInfo.forEach((value, key) => inputs.set(key, { token: inputTokens[key.toNumber()], value: value.reserves }));
 
-  const startDexTransferParams = stableswapPoolContract.methods
+  const startDexTransferParams = stableswapPoolContract.methodsObject
     .start_dex(inputs)
     .toTransferParams({ storageLimit: 60000 });
 

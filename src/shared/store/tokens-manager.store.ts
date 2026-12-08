@@ -32,7 +32,7 @@ const searchToken = async (tezos: TezosToolkit, address: string, tokenId?: numbe
   try {
     const tokenContract = await getContract(tezos, address);
 
-    const isFa2 = Boolean(tokenContract.methods.update_operators);
+    const isFa2 = Boolean(tokenContract.methodsObject.update_operators);
     if (isFa2 && !(await fa2TokenExists(tezos, address, tokenId ?? DEFAULT_TOKEN_ID))) {
       return null;
     }

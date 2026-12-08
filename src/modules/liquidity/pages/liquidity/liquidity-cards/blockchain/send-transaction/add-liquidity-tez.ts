@@ -1,9 +1,9 @@
 import { FoundDex } from '@quipuswap/sdk';
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { withApproveApiForManyTokens } from '@blockchain';
 import { Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export const addLiquidityTez = async (
   tezos: TezosToolkit,
@@ -17,6 +17,10 @@ export const addLiquidityTez = async (
     dex.contract.address,
     [{ token, amount: tokenValue }],
     await tezos.wallet.pkh(),
-    [dex.contract.methods.investLiquidity(tokenValue).toTransferParams({ mutez: true, amount: tezValue.toNumber() })]
+    [
+      dex.contract.methodsObject
+        .investLiquidity(tokenValue)
+        .toTransferParams({ mutez: true, amount: tezValue.toNumber() })
+    ]
   );
 };

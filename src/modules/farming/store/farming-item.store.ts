@@ -1,4 +1,3 @@
-import { BigNumber } from 'bignumber.js';
 import { action, computed, makeObservable, observable } from 'mobx';
 
 import { getUserTokenBalance } from '@blockchain';
@@ -8,6 +7,7 @@ import { Led, ModelBuilder } from '@shared/model-builder';
 import { NullableStringWrapperModel } from '@shared/models';
 import { LoadingErrorData, RootStore } from '@shared/store';
 import { Nullable, WhitelistedBaker } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getFarmingItemApi, getUserFarmingDelegate, getUserInfoApi } from '../api';
 import { getUserPendingRewardForFarmingV1 } from '../helpers';

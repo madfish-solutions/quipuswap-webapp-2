@@ -1,7 +1,7 @@
 import { ContractAbstraction, ContractProvider } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { BigMap, Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 interface StorageTezToken {
   storage: { ledger: BigMap<string, { balance: BigNumber }> };

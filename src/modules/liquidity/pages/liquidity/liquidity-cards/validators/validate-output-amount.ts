@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { i18n } from '@translation';
+import BigNumber from 'bignumber.js';
 
 const ZERO = 0;
 export const validateOutputAmount = (amount: BigNumber) => {

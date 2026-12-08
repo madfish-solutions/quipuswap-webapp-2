@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { IFarmingListUsersInfoValueWithId } from '@modules/farming/helpers';
 import { Typed } from '@shared/decorators';
+import { BigNumber } from 'bignumber.js';
 
 export class FarmingListUserInfoDto implements IFarmingListUsersInfoValueWithId {
   @Typed()

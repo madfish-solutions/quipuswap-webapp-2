@@ -1,7 +1,5 @@
 import { useCallback } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import {
   DEFAULT_STABLESWAP_INTERFACE_FEE_WITH_PRECISION,
   DEFAULT_STABLESWAP_STAKERS_FEE_WITH_PRECISION,
@@ -15,6 +13,7 @@ import { useAuthStore } from '@shared/hooks';
 import { Nullable } from '@shared/types';
 import { useConfirmOperation, useToasts } from '@shared/utils';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { createStableswapPoolApi, CreationParams, Fees } from '../../api';
 

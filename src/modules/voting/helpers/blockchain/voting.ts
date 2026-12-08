@@ -1,6 +1,5 @@
 import { batchify, FoundDex, vetoCurrentBaker, voteForBaker } from '@quipuswap/sdk';
 import { TezosToolkit, TransferParams } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { TEZOS_TOKEN } from '@config/tokens';
 import { VotingTabs } from '@modules/voting/tabs.enum';
@@ -8,6 +7,7 @@ import { toAtomic } from '@shared/helpers';
 import { VoteFormValues } from '@shared/types';
 import { UseToasts } from '@shared/utils';
 import { useConfirmOperation } from '@shared/utils/confirm-operation';
+import BigNumber from 'bignumber.js';
 
 interface SubmitProps {
   tezos: TezosToolkit;

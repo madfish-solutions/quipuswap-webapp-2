@@ -1,6 +1,5 @@
 import { useCallback, useEffect } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import { FormikHelpers, useFormik } from 'formik';
 
 import { Version } from '@modules/stableswap/types';
@@ -15,6 +14,7 @@ import {
   toFixed,
   calculateShares
 } from '@shared/helpers';
+import { BigNumber } from 'bignumber.js';
 
 import { useAddLiqFormValidation } from './use-add-liq-form-validation';
 import { useAddLiqFormHelper } from './use-add-liq-form.helper';

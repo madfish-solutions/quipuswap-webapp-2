@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef } from 'react';
 
-import BigNumber from 'bignumber.js';
 import { useNavigate, useParams } from 'react-router-dom';
 import { RoutePair } from 'swap-router-sdk/dist/interface/route-pair.interface';
 
@@ -26,6 +25,7 @@ import { useAmplitudeService } from '@shared/hooks/use-amplitude-service';
 import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { SwapTabAction, Token, Undefined } from '@shared/types';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { useGetThreeRouteTokens } from './hooks/loaders';
 import { useComplexErrorsProps } from './hooks/use-complex-errors-props';

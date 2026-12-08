@@ -1,6 +1,5 @@
 import { FC, useContext } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 import { Link } from 'react-router-dom';
 
@@ -11,6 +10,7 @@ import { isExist } from '@shared/helpers';
 import { Confettis } from '@shared/svg';
 import { Nullable, Token } from '@shared/types';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './hot-pool-card.module.scss';
 

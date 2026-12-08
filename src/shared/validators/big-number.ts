@@ -1,8 +1,8 @@
-import { BigNumber } from 'bignumber.js';
 import { mixed, SchemaOf } from 'yup';
 
 import { Optional } from '@shared/types';
 import { i18n } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 const basicBigNumberSchema: SchemaOf<BigNumber> = mixed().test(
   'value-type',

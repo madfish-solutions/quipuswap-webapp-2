@@ -1,4 +1,3 @@
-import BigNumber from 'bignumber.js';
 import { DexTypeEnum, TradeOperation } from 'swap-router-sdk';
 
 import {
@@ -7,6 +6,7 @@ import {
   STABLESWAP_PRECISION_FEE,
   ZERO_AMOUNT_BN
 } from '@config/constants';
+import BigNumber from 'bignumber.js';
 
 const WHOLE_PART = 3;
 const FRACTIONAL_PART = 2;

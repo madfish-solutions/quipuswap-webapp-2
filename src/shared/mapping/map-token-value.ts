@@ -1,8 +1,7 @@
-import BigNumber from 'bignumber.js';
-
 import { DEFAULT_TOKEN_ID } from '@config/constants';
 import { isTezosToken, isTokenFa2, saveBigNumber } from '@shared/helpers';
 import { TezToken, TokenId, TokensValue } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export const mapTokensValue = (token: TokenId): TokensValue => {
   if (isTokenFa2(token)) {

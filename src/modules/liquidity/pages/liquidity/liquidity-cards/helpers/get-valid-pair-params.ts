@@ -1,7 +1,12 @@
 import { FoundDex } from '@quipuswap/sdk';
-import BigNumber from 'bignumber.js';
 
 import { Standard, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
+
+const toPairToken = (token: Token) =>
+  token.type === Standard.Fa12
+    ? { fa12: token.contractAddress }
+    : { fa2: { token_address: token.contractAddress, token_id: token.fa2TokenId } };
 
 export const getValidPairParams = (
   dex: FoundDex,
@@ -10,56 +15,19 @@ export const getValidPairParams = (
   tokenAInput: BigNumber,
   tokenBInput: BigNumber
 ) => {
-  const validTokenAType = tokenA.type === Standard.Fa12 ? 'fa12' : 'fa2';
-  const validTokenBType = tokenB.type === Standard.Fa12 ? 'fa12' : 'fa2';
-
-  if (tokenA.type === Standard.Fa12 && tokenA.type === tokenB.type) {
-    return dex.contract.methods.addPair(
-      validTokenAType,
-      tokenA.contractAddress,
-      validTokenBType,
-      tokenB.contractAddress,
-      tokenAInput,
-      tokenBInput
-    );
+  if (tokenA.type !== Standard.Fa12 && tokenA.type !== Standard.Fa2) {
+    return null;
+  }
+  if (tokenB.type !== Standard.Fa12 && tokenB.type !== Standard.Fa2) {
+    return null;
   }
 
-  if (tokenA.type === Standard.Fa2 && tokenA.type === tokenB.type) {
-    return dex.contract.methods.addPair(
-      validTokenAType,
-      tokenA.contractAddress,
-      tokenA.fa2TokenId,
-      validTokenBType,
-      tokenB.contractAddress,
-      tokenB.fa2TokenId,
-      tokenAInput,
-      tokenBInput
-    );
-  }
-
-  if (tokenA.type === Standard.Fa12 && tokenA.type !== tokenB.type) {
-    return dex.contract.methods.addPair(
-      validTokenAType,
-      tokenA.contractAddress,
-      validTokenBType,
-      tokenB.contractAddress,
-      tokenB.fa2TokenId,
-      tokenAInput,
-      tokenBInput
-    );
-  }
-
-  if (tokenA.type === Standard.Fa2 && tokenA.type !== tokenB.type) {
-    return dex.contract.methods.addPair(
-      validTokenAType,
-      tokenA.contractAddress,
-      tokenA.fa2TokenId,
-      validTokenBType,
-      tokenB.contractAddress,
-      tokenAInput,
-      tokenBInput
-    );
-  }
-
-  return null;
+  return dex.contract.methodsObject.addPair({
+    pair: {
+      token_a_type: toPairToken(tokenA),
+      token_b_type: toPairToken(tokenB)
+    },
+    token_a_in: tokenAInput,
+    token_b_in: tokenBInput
+  });
 };

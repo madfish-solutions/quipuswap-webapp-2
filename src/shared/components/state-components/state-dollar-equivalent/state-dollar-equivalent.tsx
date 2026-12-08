@@ -1,12 +1,12 @@
 import { FC, useContext } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 
 import { DOLLAR, EPPROXIMATILY_EQUAL_SIGN } from '@config/constants';
 import { ColorModes, ColorThemeContext } from '@providers/color-theme-context';
 import { formatValueBalance, isExist } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './state-dollar-equivalent.module.scss';
 import { DashPlug } from '../../dash-plug';

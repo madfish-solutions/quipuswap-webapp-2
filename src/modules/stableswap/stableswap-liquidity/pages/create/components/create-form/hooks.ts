@@ -1,6 +1,5 @@
 import { useMemo, FormEvent, useCallback } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import { useFormik } from 'formik';
 import * as yup from 'yup';
 
@@ -19,6 +18,7 @@ import {
 import { Nullable, Optional, Token } from '@shared/types';
 import { NumberAsStringSchema } from '@shared/validators';
 import { i18n } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import {
   LIQUIDITY_PROVIDERS_FEE_FIELD_NAME,

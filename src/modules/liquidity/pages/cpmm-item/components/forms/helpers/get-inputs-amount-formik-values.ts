@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { saveBigNumber } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 export const getInputsAmountFormFormikValues = <T extends { [key: string]: string }>(values: T) => {
   return Object.keys(values)

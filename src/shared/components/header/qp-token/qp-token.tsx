@@ -1,12 +1,12 @@
 import { FC, useContext, useEffect, useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
 import cx from 'classnames';
 
 import { MAINNET_QUIPU_TOKEN } from '@config/tokens';
 import { ColorModes, ColorThemeContext } from '@providers/color-theme-context';
 import { useExchangeRates } from '@providers/use-new-exchange-rate';
 import { QuipuToken } from '@shared/svg';
+import BigNumber from 'bignumber.js';
 
 import styles from './qp-token.module.scss';
 import { amplitudeService } from '../../../services';

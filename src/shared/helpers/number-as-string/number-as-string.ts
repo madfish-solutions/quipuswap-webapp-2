@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { EMPTY_STRING, FIRST_INDEX } from '@config/constants';
+import BigNumber from 'bignumber.js';
 
 import { saveBigNumber } from '../bignumber';
 import { prepareNumberAsString } from '../prepare-number-as-string';

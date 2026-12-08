@@ -1,7 +1,7 @@
-import { BigNumber } from 'bignumber.js';
 import { DexTypeEnum } from 'swap-router-sdk';
 
 import { Nullable, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export interface RouteFeesAndSlug extends RouteFees {
   tokenSlug: string;

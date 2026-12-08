@@ -1,7 +1,7 @@
 import { MichelsonMap } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { Nullable, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { Opportunity } from './opportunities.interface';
 

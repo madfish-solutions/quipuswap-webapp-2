@@ -1,6 +1,5 @@
 import { useCallback, useEffect } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import { FormikHelpers, useFormik } from 'formik';
 
 import { LP_INPUT_KEY } from '@config/constants';
@@ -21,6 +20,7 @@ import {
 import { useAuthStore, useTokenBalance, useTokensWithBalances } from '@shared/hooks';
 import { Nullable } from '@shared/types';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { useRemoveLiqFormValidation } from './use-remove-liq-form-validation';
 import {

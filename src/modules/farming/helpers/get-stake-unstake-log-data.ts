@@ -1,7 +1,6 @@
-import BigNumber from 'bignumber.js';
-
 import { defined, toReal } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { mapFarmingLog } from '../mapping';
 import { FarmingItemV1WithBalances } from '../pages/list/types';

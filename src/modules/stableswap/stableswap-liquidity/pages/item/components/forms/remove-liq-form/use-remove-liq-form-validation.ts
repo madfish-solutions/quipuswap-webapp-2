@@ -1,6 +1,5 @@
 import { useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
 import * as yup from 'yup';
 
 import { LP_INPUT_KEY, STABLESWAP_LP_DECIMALS } from '@config/constants';
@@ -9,6 +8,7 @@ import { operationAmountSchema } from '@shared/helpers';
 import { Nullable } from '@shared/types';
 import { NumberAsStringSchema } from '@shared/validators';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { getInputSlugByIndex } from '../../../../../../helpers';
 

@@ -1,6 +1,5 @@
 import { MichelsonMapKey } from '@taquito/michelson-encoder';
 import { BigMapAbstraction, TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { withWtezBurnOnOutput } from '@blockchain';
 import {
@@ -24,6 +23,7 @@ import {
 } from '@shared/helpers';
 import { mapTokensValue } from '@shared/mapping/map-token-value';
 import { address, BigMap, int, nat, Token, TokensValue, WithId } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { FeeGrowth } from '../../types';
 
@@ -117,17 +117,16 @@ export namespace V3LiquidityPoolApi {
       mutezToBurn,
       accountPkh,
       positionsIds.map(id =>
-        contract.methods
-          .update_position(
-            id,
-            ZERO_AMOUNT_BN,
-            accountPkh,
-            accountPkh,
-            transactionDeadline,
-            ZERO_AMOUNT_BN,
-            ZERO_AMOUNT_BN,
-            QUIPUSWAP_REFERRAL_CODE
-          )
+        contract.methodsObject
+          .update_position({
+            position_id: id,
+            liquidity_delta: ZERO_AMOUNT_BN,
+            to_x: accountPkh,
+            to_y: accountPkh,
+            deadline: transactionDeadline,
+            maximum_tokens_contributed: { x: ZERO_AMOUNT_BN, y: ZERO_AMOUNT_BN },
+            referral_code: QUIPUSWAP_REFERRAL_CODE
+          })
           .toTransferParams()
       )
     );

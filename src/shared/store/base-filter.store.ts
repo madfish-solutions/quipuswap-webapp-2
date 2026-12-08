@@ -1,8 +1,8 @@
-import { BigNumber } from 'bignumber.js';
 import { action, computed, makeObservable, observable } from 'mobx';
 
 import { DEFAULT_TOKEN_ID, STEP } from '@config/constants';
 import { Nullable, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { isEmptyString, isNull, SortDirection, tokenMatchesSearch } from '../helpers';
 

@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { Typed } from '@shared/decorators';
+import { BigNumber } from 'bignumber.js';
 
 import { FarmVersion } from '../../farming/interfaces';
 import { Opportunity } from '../types';

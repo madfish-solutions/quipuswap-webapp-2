@@ -1,8 +1,7 @@
 import { useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { toReal, isNull } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 import { useStableDividendsItemStore } from '../../hooks';
 import { StableDividendsRewardDetailsParams } from '../components/stabledividends-reward-details/types';

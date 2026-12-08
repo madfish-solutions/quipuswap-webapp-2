@@ -1,8 +1,8 @@
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { FARMING_CONTRACT_ADDRESS } from '@config/environment';
 import { getStorageInfo } from '@shared/dapp';
+import BigNumber from 'bignumber.js';
 
 import { FarmingStorage } from '../interfaces';
 

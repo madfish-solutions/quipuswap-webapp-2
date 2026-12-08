@@ -23,22 +23,22 @@
   },
   "dependencies": {
     "@craco/craco": "^6.4.3",
-    "@ecadlabs/beacon-core": "4.8.5-ecad",
-    "@ecadlabs/beacon-types": "4.8.5-ecad",
+    "@ecadlabs/beacon-core": "4.9.0-ecad",
+    "@ecadlabs/beacon-types": "4.9.0-ecad",
     "@percy/cli": "^1.7.2",
     "@quipuswap/sdk": "^3.0.3",
     "@quipuswap/tokens-whitelist": "^1.1.29",
     "@sentry/react": "^7.11.1",
     "@sentry/tracing": "^7.11.1",
-    "@taquito/beacon-wallet": "17.3.0",
-    "@taquito/rpc": "17.3.0",
-    "@taquito/taquito": "17.3.0",
+    "@taquito/beacon-wallet": "25.2.0",
+    "@taquito/rpc": "25.2.0",
+    "@taquito/taquito": "25.2.0",
     "@temple-wallet/dapp": "^8.0.0",
     "@tippyjs/react": "^4.2.6",
     "@types/throttle-debounce": "^5.0.0",
     "amplitude-js": "^8.18.2",
     "assert": "^2.0.0",
-    "bignumber.js": "9.3.1",
+    "bignumber.js": "10.0.2",
     "browserify-zlib": "^0.2.0",
     "buffer": "^6.0.3",
     "classnames": "^2.3.1",
@@ -137,7 +137,10 @@
   },
   "browserslist": {
     "production": [
-      ">0.2%",
+      "Chrome > 67",
+      "Firefox > 68",
+      "Safari > 14",
+      "Edge > 79",
       "not dead",
       "not op_mini all"
     ],
@@ -153,7 +156,6 @@
     }
   },
   "resolutions": {
-    "@taquito/beacon-wallet/@airgap/beacon-dapp": "npm:@ecadlabs/beacon-dapp@4.8.5-ecad",
-    "bignumber.js": "9.3.1"
+    "bignumber.js": "10.0.2"
   }
 }

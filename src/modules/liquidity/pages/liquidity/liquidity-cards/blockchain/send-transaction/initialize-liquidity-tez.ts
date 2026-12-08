@@ -1,9 +1,9 @@
 import { Token, batchify, initializeLiquidity as getInitializeLiquidityParams } from '@quipuswap/sdk';
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { FACTORIES } from '@config/config';
 import { SupportedNetworks } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 const FIRST_FACTORY_INDEX = 0;
 

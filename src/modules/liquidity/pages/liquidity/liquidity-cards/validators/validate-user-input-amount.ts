@@ -1,7 +1,6 @@
-import BigNumber from 'bignumber.js';
-
 import { Nullable, Undefined } from '@shared/types';
 import { i18n } from '@translation';
+import BigNumber from 'bignumber.js';
 
 export const validateUserInputAmount = (
   accountPkh: Nullable<string>,

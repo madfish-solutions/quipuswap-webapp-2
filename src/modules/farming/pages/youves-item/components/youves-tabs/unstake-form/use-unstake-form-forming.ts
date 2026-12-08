@@ -1,11 +1,11 @@
 import { FormEvent, useState } from 'react';
 
-import BigNumber from 'bignumber.js';
 import { useNavigate } from 'react-router-dom';
 
 import { defined, executeAsyncSteps } from '@shared/helpers';
 import { useMount } from '@shared/hooks';
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { useYouvesUnstakeConfirmationPopup } from './use-unstake-confirmation-popup';
 import { getFarmItemUrl } from '../../../../../helpers';

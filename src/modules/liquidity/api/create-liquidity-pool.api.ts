@@ -1,10 +1,10 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { withApproveApiForManyTokens } from '@blockchain';
 import { QUIPUSWAP_REFERRAL_CODE } from '@config/constants';
 import { isEqual, isTezosToken, isTokenFa12, isTokenFa2, saveBigNumber } from '@shared/helpers';
 import { address, AmountToken, nat, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 enum KeyChar {
   A = 'a',

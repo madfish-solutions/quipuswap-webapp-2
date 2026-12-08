@@ -1,5 +1,4 @@
-import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
+import { TezosToolkit, WalletParamsWithKind } from '@taquito/taquito';
 import { parseTransferParamsToParamsWithKind } from 'swap-router-sdk';
 
 import { getApproveParams } from '@blockchain';
@@ -12,6 +11,7 @@ import { estimateFee } from '@shared/api';
 import { getContract } from '@shared/dapp/get-storage-info';
 import { decreaseByPercentage, toAtomic, isTezosToken } from '@shared/helpers';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export class ThreeRouteBlockchainApi {
   static async getSwapTransferParams(
@@ -45,17 +45,17 @@ export class ThreeRouteBlockchainApi {
     const tezAmount = isTezosToken(inputToken) ? swap.input.toNumber() : ZERO_AMOUNT;
 
     return getApproveParams(tezos, THREE_ROUTE_CONTRACT_ADDRESS!, inputToken, accountPkh, atomicInputAmount, [
-      threeRouteContract.methods
-        .execute(
-          threeRouteInputToken!.id,
-          threeRouteOutputToken!.id,
-          toAtomic(decreaseByPercentage(swap.output, slippageTolerance), outputToken).integerValue(
+      threeRouteContract.methodsObject
+        .execute({
+          token_in_id: threeRouteInputToken!.id,
+          token_out_id: threeRouteOutputToken!.id,
+          min_out: toAtomic(decreaseByPercentage(swap.output, slippageTolerance), outputToken).integerValue(
             BigNumber.ROUND_DOWN
           ),
           receiver,
           hops,
-          THREE_ROUTE_APP_ID
-        )
+          app_id: THREE_ROUTE_APP_ID
+        })
         .toTransferParams({ amount: tezAmount, mutez: false })
     ]);
   }
@@ -111,6 +111,6 @@ export class ThreeRouteBlockchainApi {
       parseTransferParamsToParamsWithKind(tradeTransferParam)
     );
 
-    return await tezos.wallet.batch(walletParamsWithKind).send();
+    return await tezos.wallet.batch(walletParamsWithKind as unknown as WalletParamsWithKind[]).send();
   }
 }

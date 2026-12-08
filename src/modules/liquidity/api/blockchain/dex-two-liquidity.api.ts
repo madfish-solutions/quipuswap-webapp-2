@@ -1,10 +1,10 @@
 import { ContractAbstraction, ContractProvider, TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { BucketContractStorage, DexTwoContractStorage } from '@modules/liquidity/types';
 import { getContract, getStorageInfo } from '@shared/dapp';
 import { defined, unpackOption } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 // TODO: https://madfish.atlassian.net/browse/QUIPU-613
 export class BlockchainDexTwoLiquidityApi {

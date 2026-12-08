@@ -1,9 +1,9 @@
 import { ChainIds, TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 import memoizee from 'memoizee';
 
 import { getContract, getReadOnlyTezos } from '@shared/dapp';
 import { Standard, TokenId } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 const loadChainId = memoizee(async (tezos: TezosToolkit) => tezos.rpc.getChainId(), {
   normalizer: ([tezos]) => tezos.rpc.getRpcUrl()

@@ -1,8 +1,8 @@
-import BigNumber from 'bignumber.js';
 import { action, makeObservable, observable } from 'mobx';
 
 import { RootStore } from '@shared/store';
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export class StableswapItemFormStore {
   shares: Nullable<BigNumber> = null;

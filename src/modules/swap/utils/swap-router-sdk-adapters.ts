@@ -1,4 +1,3 @@
-import BigNumber from 'bignumber.js';
 import {
   TokenStandardEnum,
   Trade,
@@ -12,6 +11,7 @@ import { WhitelistedPair } from 'swap-router-sdk/dist/interface/whitelisted-pair
 import { MAX_HOPS_COUNT } from '@config/constants';
 import { getTokenIdFromSlug, getTokenSlug, isExist, isTezosToken } from '@shared/helpers';
 import { Nullable, Optional, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { useRoutePairs } from '../providers/route-pairs-provider';
 

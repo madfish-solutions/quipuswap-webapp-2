@@ -1,7 +1,5 @@
 import { useCallback } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { stakeTokenApi } from '@modules/farming/api/stake-token.api';
 import { FarmingItemV1WithBalances } from '@modules/farming/pages/list/types';
 import { useRootStore } from '@providers/root-store-provider';
@@ -10,6 +8,7 @@ import { amplitudeService } from '@shared/services';
 import { Token, WhitelistedBaker } from '@shared/types';
 import { useConfirmOperation, useToasts } from '@shared/utils';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { useFarmingTimeout } from './use-farming-timeout';
 import { getStakeUnstakeLogData } from '../../helpers';

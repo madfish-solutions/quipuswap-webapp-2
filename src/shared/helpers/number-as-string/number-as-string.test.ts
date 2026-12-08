@@ -1,5 +1,6 @@
 /* eslint-disable @typescript-eslint/no-magic-numbers */
 import { expect } from '@jest/globals';
+
 import { BigNumber } from 'bignumber.js';
 
 import { numberAsString } from './number-as-string';

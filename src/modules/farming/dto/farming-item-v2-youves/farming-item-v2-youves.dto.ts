@@ -1,9 +1,8 @@
-import BigNumber from 'bignumber.js';
-
 import { Version } from '@modules/stableswap/types';
 import { Typed } from '@shared/decorators';
 import { TokenDto } from '@shared/dto';
 import type { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export enum V3PoolType {
   STABLESWAP = 'STABLESWAP',

@@ -1,6 +1,5 @@
 import { useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
 import * as yup from 'yup';
 
 import { LiquidityItem } from '@modules/liquidity/interfaces';
@@ -8,6 +7,7 @@ import { operationAmountSchema } from '@shared/helpers';
 import { Nullable, Token } from '@shared/types';
 import { NumberAsStringSchema } from '@shared/validators';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { getInputSlugByIndex } from '../helpers';
 import { Input } from '../interface';

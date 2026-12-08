@@ -1,10 +1,9 @@
 import { useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { ZERO_AMOUNT_BN } from '@config/constants';
 import { getSumOfNumbers, getTokenSlug, isQuipuToken, multipliedIfPossible, sumIfPossible } from '@shared/helpers';
 import { Nullable, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { useFarmingListStore } from './stores';
 import { shouldHarvestInBatch } from '../helpers';

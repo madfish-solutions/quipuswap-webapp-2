@@ -1,10 +1,10 @@
 import { FoundDex } from '@quipuswap/sdk';
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { LP_TOKEN_DECIMALS, SECONDS_IN_MINUTE } from '@config/constants';
 import { decreaseByPercentage, getBlockchainTimestamp, toAtomic } from '@shared/helpers';
 import { Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { getOrderedTokensAmounts } from '../../helpers';
 
@@ -40,7 +40,13 @@ export const removeLiquidityTokenToToken = async (
 
   const { orderedAmountA, orderedAmountB } = getOrderedTokensAmounts(tokenA, tokenB, withSlippageA, withSlippageB);
 
-  return dex.contract.methods
-    .divest(id, orderedAmountA, orderedAmountB, atomicLPTokenShares, transactionDeadline)
+  return dex.contract.methodsObject
+    .divest({
+      pair_id: id,
+      min_token_a_out: orderedAmountA,
+      min_token_b_out: orderedAmountB,
+      shares: atomicLPTokenShares,
+      deadline: transactionDeadline
+    })
     .send();
 };

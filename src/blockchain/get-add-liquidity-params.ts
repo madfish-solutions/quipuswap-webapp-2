@@ -1,9 +1,9 @@
-import { ContractAbstraction, ContractMethod, TransferParams, Wallet } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
+import { ContractAbstraction, Wallet } from '@taquito/taquito';
 
 import { DUMMY_BAKER } from '@config/bakers';
 import { LiquidityTokenInfo } from '@modules/liquidity/interfaces';
 import { isTezosToken } from '@shared/helpers';
+import { BigNumber } from 'bignumber.js';
 
 export const getAddLiquidityParams = async (
   accountPkh: string,
@@ -13,15 +13,16 @@ export const getAddLiquidityParams = async (
   deadline: string,
   tokensInfo: Array<LiquidityTokenInfo>
 ) => {
-  const addLiqParams: ContractMethod<Wallet> | TransferParams = dexTwoContract.methods.invest_liquidity(
-    dexTwoId,
-    amounts.amountA,
-    amounts.amountB,
-    amounts.shares,
-    accountPkh,
-    DUMMY_BAKER,
-    deadline
-  );
+  const addLiqParams = dexTwoContract.methodsObject.invest_liquidity({
+    pair_id: dexTwoId,
+    token_a_in: amounts.amountA,
+    token_b_in: amounts.amountB,
+    shares: amounts.shares,
+    shares_receiver: accountPkh,
+    candidate: DUMMY_BAKER,
+    deadline,
+    referral_code: null
+  });
 
   const params = tokensInfo.some(({ token }) => isTezosToken(token))
     ? {

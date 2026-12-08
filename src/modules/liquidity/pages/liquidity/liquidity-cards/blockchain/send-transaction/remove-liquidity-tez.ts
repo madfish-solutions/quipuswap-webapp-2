@@ -1,9 +1,9 @@
 import { FoundDex, removeLiquidity as getRemoveLiquidityParams } from '@quipuswap/sdk';
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { LP_TOKEN_DECIMALS } from '@config/constants';
 import { toAtomic } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 const PERCENTAGE = 100;
 

@@ -1,10 +1,11 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { withApproveApi } from '@blockchain';
+import { DEFAULT_VIEW_CALLER } from '@config/config';
 import { getContract, getStorageInfo } from '@shared/dapp';
 import { getWalletContract } from '@shared/helpers';
 import { Standard, TokenIdFa2 } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 interface IFarmingStorage {
   deposit_token: {
@@ -28,13 +29,13 @@ export class BlockchainYouvesFarmingApi {
   static async getStakesIds(tezos: TezosToolkit, accountPkh: string, contractAddress: string) {
     const contract = await getContract(tezos, contractAddress);
 
-    return await contract.contractViews.view_owner_stakes(accountPkh).executeView({ viewCaller: accountPkh });
+    return await contract.contractViews.view_owner_stakes(accountPkh).executeView({ viewCaller: DEFAULT_VIEW_CALLER });
   }
 
   static async getStakeById(tezos: TezosToolkit, accountPkh: string, contractAddress: string, stakeId: BigNumber) {
     const contract = await getContract(tezos, contractAddress);
 
-    return await contract.contractViews.view_stake(stakeId).executeView({ viewCaller: accountPkh });
+    return await contract.contractViews.view_stake(stakeId).executeView({ viewCaller: DEFAULT_VIEW_CALLER });
   }
 
   static async getStakes(contractAddress: string, accountPkh: string, tezos: TezosToolkit) {
@@ -59,7 +60,9 @@ export class BlockchainYouvesFarmingApi {
   ) {
     const contract = await tezos.contract.at(contractAddress);
 
-    const params = contract.methods.deposit(new BigNumber(stakeId), new BigNumber(tokenAmount)).toTransferParams();
+    const params = contract.methodsObject
+      .deposit({ stake_id: new BigNumber(stakeId), token_amount: new BigNumber(tokenAmount) })
+      .toTransferParams();
 
     const token = await this.getToken(tezos, contractAddress);
 
@@ -69,7 +72,7 @@ export class BlockchainYouvesFarmingApi {
   static async makeHarvestMethod(tezos: TezosToolkit, contractAddress: string, stakeId: BigNumber.Value) {
     const contract = await getWalletContract(tezos.wallet, contractAddress);
 
-    return contract.methods.claim(new BigNumber(stakeId));
+    return contract.methodsObject.claim(new BigNumber(stakeId));
   }
 
   static async harvest(tezos: TezosToolkit, contractAddress: string, stakeId: BigNumber.Value) {
@@ -87,7 +90,7 @@ export class BlockchainYouvesFarmingApi {
   ) {
     const contract = await tezos.contract.at(contractAddress);
 
-    const params = contract.methods.withdraw(new BigNumber(stakeId)).toTransferParams();
+    const params = contract.methodsObject.withdraw(new BigNumber(stakeId)).toTransferParams();
 
     const token = await this.getToken(tezos, contractAddress);
 

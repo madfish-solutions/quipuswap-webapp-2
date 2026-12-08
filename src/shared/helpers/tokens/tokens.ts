@@ -1,5 +1,4 @@
 import { ContractAbstraction, ContractProvider, TezosToolkit, Wallet } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 import memoizee from 'memoizee';
 
 import { getAllowance } from '@blockchain';
@@ -10,6 +9,7 @@ import { getContract } from '@shared/dapp';
 import { InvalidTokensListError } from '@shared/errors';
 import { QSNetwork, Standard, Token, TokenId, TokenPair, TokenWithQSNetworkType } from '@shared/types';
 import { isValidContractAddress } from '@shared/validators';
+import { BigNumber } from 'bignumber.js';
 
 import { isTokenEqual } from './is-token-equal';
 import { getTokenSlug } from './token-slug';
@@ -23,10 +23,10 @@ export const getTokenType = memoizee(
     }
     const contract =
       typeof contractOrAddress === 'string' ? await getContract(tz, contractOrAddress) : contractOrAddress;
-    if (contract.methods.approve) {
+    if (contract.methodsObject.approve) {
       return Standard.Fa12;
     }
-    if (contract.methods.update_operators) {
+    if (contract.methodsObject.update_operators) {
       return Standard.Fa2;
     }
 
@@ -44,7 +44,7 @@ export const isNewTokenFa2 = memoizee(
     try {
       const type = await getContract(tz, address);
 
-      return !!type.methods.update_operators;
+      return !!type.methodsObject.update_operators;
     } catch (e) {
       return false;
     }
@@ -61,7 +61,7 @@ export const isNewTokenFa12 = memoizee(
     try {
       const type = await getContract(tz, address);
 
-      return !!type.methods.approve;
+      return !!type.methodsObject.approve;
     } catch (e) {
       return false;
     }
@@ -130,9 +130,9 @@ export const getAllowanceTransferParams = async (
   }
   const tokenContract = await getWalletContract(tezos.wallet, token.contractAddress);
   const allowance = await getAllowance(tezos, token.contractAddress, accountPkh, spender);
-  const setAllowanceTransferParams = tokenContract.methods.approve(spender, amount).toTransferParams();
+  const setAllowanceTransferParams = tokenContract.methodsObject.approve({ spender, value: amount }).toTransferParams();
   if (allowance.gt(0)) {
-    return [tokenContract.methods.approve(spender, 0).toTransferParams(), setAllowanceTransferParams];
+    return [tokenContract.methodsObject.approve({ spender, value: 0 }).toTransferParams(), setAllowanceTransferParams];
   }
 
   return [setAllowanceTransferParams];
@@ -146,7 +146,7 @@ export const makeAddOperatorsTransferMethod = async (
 ) => {
   const tokenContract = await getWalletContract(tezos.wallet, tokenAddress);
 
-  return tokenContract.methods.update_operators(
+  return tokenContract.methodsObject.update_operators(
     Object.entries(tokensIdsOperators).flatMap(([tokenId, operators]) =>
       operators.map(operator => ({
         add_operator: {
@@ -168,7 +168,7 @@ export const makeRemoveOperatorsTransferMethod = memoizee(
   ) => {
     const tokenContract = await getWalletContract(tezos.wallet, tokenAddress);
 
-    return tokenContract.methods.update_operators(
+    return tokenContract.methodsObject.update_operators(
       Object.entries(tokensIdsOperators).flatMap(([tokenId, operators]) =>
         operators.map(operator => ({
           remove_operator: {

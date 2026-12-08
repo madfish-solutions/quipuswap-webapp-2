@@ -1,4 +1,3 @@
-import { BigNumber } from 'bignumber.js';
 import { useNavigate } from 'react-router-dom';
 
 import { AppRootRoutes } from '@app.router';
@@ -12,6 +11,7 @@ import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { amplitudeService } from '@shared/services';
 import { useConfirmOperation, useToasts } from '@shared/utils';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { V3Positions } from '../../api/blockchain/v3-liquidity-pool-positions';
 import { useLiquidityV3ItemTokens, useV3PoolPriceDecimals } from '../helpers';

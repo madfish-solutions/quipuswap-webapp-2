@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { getTokenInputAmountCap } from '@shared/helpers';
 import { Optional, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 const EMPTY_BALANCE_AMOUNT = 0;
 

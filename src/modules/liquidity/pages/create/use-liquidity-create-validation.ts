@@ -1,12 +1,12 @@
 import { useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
 import * as yup from 'yup';
 
 import { operationAmountSchema } from '@shared/helpers';
 import { Nullable, Optional, Token } from '@shared/types';
 import { NumberAsStringSchema } from '@shared/validators';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { getInputSlugByIndex } from './components/helpers';
 import { LiquidityCreateInput } from './liquidity-create.interface';

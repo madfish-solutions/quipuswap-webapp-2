@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { Optional } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { toReal } from './bignumber';
 

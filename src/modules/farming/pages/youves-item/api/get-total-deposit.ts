@@ -1,10 +1,10 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { ZERO_AMOUNT_BN } from '@config/constants';
 import { getStorageInfo } from '@shared/dapp';
 import { isNull, isUndefined } from '@shared/helpers';
 import { Nullable, Undefined } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { YouvesFarmStorage } from './types';
 import { getTokenDecimalsAndPrecision } from '../helpers';

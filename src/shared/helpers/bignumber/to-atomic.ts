@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { Optional, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 const FALLBACK_DECIMALS = 0;
 

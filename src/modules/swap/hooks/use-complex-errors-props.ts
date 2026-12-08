@@ -1,6 +1,5 @@
 import { useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
 import { Trade } from 'swap-router-sdk';
 
 import { DATA_TEST_ID_PROP_NAME, MAX_HOPS_COUNT, PRICE_IMPACT_WARNING_THRESHOLD } from '@config/constants';
@@ -8,6 +7,7 @@ import { ComplexErrorProps } from '@shared/components';
 import { canUseThreeRouteApi, FormatNumber, isEmptyArray, isExist } from '@shared/helpers';
 import { Nullable, Optional } from '@shared/types';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { ThreeRouteSwapResponse } from '../types';
 import { SwapFormValues } from '../utils/types';

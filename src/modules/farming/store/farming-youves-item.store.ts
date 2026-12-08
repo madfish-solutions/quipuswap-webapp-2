@@ -1,4 +1,3 @@
-import BigNumber from 'bignumber.js';
 import { action, computed, makeObservable, observable } from 'mobx';
 
 import { getUserTokenBalance } from '@blockchain';
@@ -14,6 +13,7 @@ import { getLastElement, isExist, isNull, MakeInterval, toReal, toRealIfPossible
 import { Led, ModelBuilder } from '@shared/model-builder';
 import { LoadingErrorData, RootStore } from '@shared/store';
 import { Nullable, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { BackendYouvesFarmingApi } from '../api/backend/youves-farming.api';
 import { BlockchainYouvesFarmingApi } from '../api/blockchain/youves-farming.api';

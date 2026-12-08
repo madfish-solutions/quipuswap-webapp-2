@@ -3,17 +3,11 @@ import { makeBasicToolkit } from '@providers/use-dapp';
 import { SupportedNetworks } from '@shared/types';
 
 import { ReadOnlySigner } from '../readonly-signer';
-import { FastRpcClient } from '../taquito-fast-rpc';
-import { getPreferredRpcUrl } from './get-preferred-rpc-url';
 import { TempleWalletWithPK } from './temple-wallet';
 
 export const getTempleWalletState = async (wallet: TempleWalletWithPK, networkId: SupportedNetworks) => {
-  const rpcClient = new FastRpcClient(getPreferredRpcUrl());
-  //@ts-ignore
-  const tezos = makeBasicToolkit(rpcClient);
+  const tezos = makeBasicToolkit();
   tezos.setWalletProvider(wallet);
-  //@ts-ignore
-  tezos.setRpcProvider(rpcClient);
   const pkh = wallet.connected ? await wallet.getPKH() : null;
   let pk: string | null = null;
   if (wallet.connected && pkh) {

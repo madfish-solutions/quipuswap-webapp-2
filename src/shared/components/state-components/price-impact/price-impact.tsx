@@ -1,10 +1,9 @@
 import { FC } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { Smiles } from '@shared/components';
 import { isNull } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './price-impact.module.scss';
 import { usePriceImpactViewModel } from './use-price-impact.vm';

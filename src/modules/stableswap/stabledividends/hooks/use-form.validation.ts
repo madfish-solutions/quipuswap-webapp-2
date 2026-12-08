@@ -1,10 +1,10 @@
 import { useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
 import { object } from 'yup';
 
 import { Nullable } from '@shared/types';
 import { balanceAmountSchema } from '@shared/validators/balance-amount-schema';
+import BigNumber from 'bignumber.js';
 
 import { FormFields } from '../types';
 

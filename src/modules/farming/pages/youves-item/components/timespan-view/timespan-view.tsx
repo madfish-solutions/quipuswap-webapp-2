@@ -1,6 +1,5 @@
 import { FC, Fragment, useContext } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 
 import { FIRST_TWO_DIGITS_NUMBER } from '@config/constants';
@@ -9,6 +8,7 @@ import { DashPlug } from '@shared/components';
 import { parseTimelock } from '@shared/helpers';
 import { Undefined } from '@shared/types';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './timespan-view.module.scss';
 

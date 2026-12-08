@@ -1,12 +1,11 @@
 import { useCallback } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { useRootStore } from '@providers/root-store-provider';
 import { defined } from '@shared/helpers';
 import { Nullable } from '@shared/types';
 import { useConfirmOperation, useToasts } from '@shared/utils';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { harvestAndRestake } from '../../api';
 import { FarmingItem } from '../../interfaces';

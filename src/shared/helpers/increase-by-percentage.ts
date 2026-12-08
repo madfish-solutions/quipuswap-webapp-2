@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { PERCENTAGE_100 } from '@config/constants';
+import BigNumber from 'bignumber.js';
 
 const BASE_BN = new BigNumber('1');
 

@@ -1,7 +1,7 @@
 import { ContractAbstraction, ContractProvider } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { BigMap, LedgerKey, Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 interface StorageDexTwo {
   storage: { ledger: BigMap<LedgerKey, BigNumber> };

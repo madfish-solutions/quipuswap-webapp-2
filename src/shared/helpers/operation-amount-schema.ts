@@ -1,9 +1,8 @@
-import BigNumber from 'bignumber.js';
-
 import { ZERO_AMOUNT } from '@config/constants';
 import { Nullable } from '@shared/types';
 import { makeNumberAsStringTestFn, numberAsStringSchema } from '@shared/validators';
 import { i18n } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { isExist } from './type-checks';
 

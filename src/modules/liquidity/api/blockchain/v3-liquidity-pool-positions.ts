@@ -1,5 +1,4 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { withApproveApiForManyTokens, getWithWtezMintOnInputParams } from '@blockchain';
 import { MIN_TICK_INDEX, QUIPUSWAP_REFERRAL_CODE } from '@config/constants';
@@ -9,6 +8,7 @@ import { Tzkt } from '@shared/api';
 import { getContract } from '@shared/dapp';
 import { decreaseByPercentage, defined, getTransactionDeadline, isTezosToken, isTokenEqual } from '@shared/helpers';
 import { AmountToken, Token, Undefined } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 interface ILiquidityTickRaw {
   id: number;
@@ -79,23 +79,17 @@ export namespace V3Positions {
     ]);
 
     let operationsParams = [
-      contract.methods
-        .set_position(
-          lowerTick.index,
-          upperTick.index,
-
-          lowerTickWitness, // lower_tick_witness
-          upperTickWitness, // upper_tick_witness
-
-          liquidityWithSlippage,
-
+      contract.methodsObject
+        .set_position({
+          lower_tick_index: lowerTick.index,
+          upper_tick_index: upperTick.index,
+          lower_tick_witness: lowerTickWitness,
+          upper_tick_witness: upperTickWitness,
+          liquidity: liquidityWithSlippage,
           deadline,
-
-          xTokenAmount, // maximum_tokens_contributed X
-          yTokenAmount, // maximum_tokens_contributed Y
-
-          QUIPUSWAP_REFERRAL_CODE
-        )
+          maximum_tokens_contributed: { x: xTokenAmount, y: yTokenAmount },
+          referral_code: QUIPUSWAP_REFERRAL_CODE
+        })
         .toTransferParams({})
     ];
     if (isTokenEqual(tokenX, TEZOS_TOKEN)) {

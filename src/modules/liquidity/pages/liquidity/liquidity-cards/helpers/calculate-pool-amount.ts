@@ -1,7 +1,6 @@
-import BigNumber from 'bignumber.js';
-
 import { defined, toReal, isNull } from '@shared/helpers';
 import { Nullable, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { calculateTokenAmount } from './calculate-token-amount';
 import { checkIsPoolEmpty } from './check-is-pool-empty';

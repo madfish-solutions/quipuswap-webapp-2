@@ -1,10 +1,9 @@
-import { BigNumber } from 'bignumber.js';
-
 import { useFarmingItemStore } from '@modules/farming/hooks';
 import { isExist, parseTimelock } from '@shared/helpers';
 import { Nullable, Undefined } from '@shared/types';
 import { useConfirmationModal } from '@shared/utils';
 import { i18n } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { useFarmingTimeout } from '../../../../../hooks/blockchain/use-farming-timeout';
 

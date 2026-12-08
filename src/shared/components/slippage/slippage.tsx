@@ -1,11 +1,10 @@
 import { FC } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { DEFAULT_LIQUIDITY_SLIPPAGE_PERCENTAGE, DEFAULT_TRADING_SLIPPAGE_PERCENTAGE } from '@config/constants';
 import { Scaffolding, SlippageInput, SlippageType, Tooltip } from '@shared/components';
 import { Nullable, Undefined } from '@shared/types';
 import styles from '@styles/CommonContainer.module.scss';
+import BigNumber from 'bignumber.js';
 
 interface Props {
   title: string;

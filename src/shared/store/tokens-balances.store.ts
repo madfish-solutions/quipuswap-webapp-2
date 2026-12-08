@@ -1,8 +1,8 @@
-import { BigNumber } from 'bignumber.js';
 import { action, makeObservable, observable } from 'mobx';
 
 import { getUserTokenBalance } from '@blockchain';
 import { getRandomId, isEmptyArray, isExist, isTokenEqual, saveBigNumber, toReal } from '@shared/helpers';
+import { BigNumber } from 'bignumber.js';
 
 import { RootStore } from './root.store';
 import { Nullable, Optional, Token } from '../types';

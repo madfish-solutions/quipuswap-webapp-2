@@ -1,11 +1,11 @@
 import { FoundDex } from '@quipuswap/sdk';
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { getUserBalance } from '@blockchain';
 import { LP_TOKEN_DECIMALS } from '@config/constants';
 import { toReal, isTezIncluded } from '@shared/helpers';
 import { Nullable, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { findNotTezToken, getValidMichelTemplate, sortTokensContracts } from '../../helpers';
 

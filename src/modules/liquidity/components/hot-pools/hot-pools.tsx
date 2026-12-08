@@ -1,8 +1,7 @@
 import { FC } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { Nullable, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { HotPoolCard } from '../hot-pool-card';
 import { HotPoolSlider } from '../hot-pool-slider';

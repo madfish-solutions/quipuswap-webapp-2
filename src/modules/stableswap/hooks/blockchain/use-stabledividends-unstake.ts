@@ -1,13 +1,12 @@
 import { useCallback } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { stableDividendsUnstakeApi } from '@modules/stableswap/api';
 import { useRootStore } from '@providers/root-store-provider';
 import { toReal, isNull, placeUSDDecimals } from '@shared/helpers';
 import { amplitudeService } from '@shared/services';
 import { useToasts, useConfirmOperation } from '@shared/utils';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { useStableDividendsItemStore } from '../store';
 

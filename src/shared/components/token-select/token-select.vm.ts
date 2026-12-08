@@ -1,9 +1,8 @@
 import { useCallback, useMemo, useState } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { amountsAreEqual } from '@shared/helpers';
 import { Token, Undefined } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 interface Props {
   amount: Undefined<BigNumber>;

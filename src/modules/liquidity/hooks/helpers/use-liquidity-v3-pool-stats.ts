@@ -1,5 +1,3 @@
-import BigNumber from 'bignumber.js';
-
 import { FEE_BASE_POINTS_PRECISION } from '@config/constants';
 import { calculateV3ItemTvl, convertPrice, getSymbolsStringByActiveToken } from '@modules/liquidity/helpers';
 import { findUserPosition } from '@modules/liquidity/pages/v3-item-page/helpers';
@@ -10,6 +8,7 @@ import {
 } from '@modules/liquidity/pages/v3-item-page/hooks';
 import { getSymbolsString, isExist, toReal } from '@shared/helpers';
 import { fractionToPercentage } from '@shared/helpers/percentage';
+import BigNumber from 'bignumber.js';
 
 import { useLiquidityV3CurrentYToXPrice } from './use-liquidity-v3-current-y-to-x-price';
 import { useLiquidityV3ItemTokens } from './use-liquidity-v3-item-tokens';

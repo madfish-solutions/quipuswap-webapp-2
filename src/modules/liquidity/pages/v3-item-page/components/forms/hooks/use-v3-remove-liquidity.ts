@@ -1,4 +1,3 @@
-import BigNumber from 'bignumber.js';
 import { FormikValues } from 'formik';
 
 import {
@@ -19,6 +18,7 @@ import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { amplitudeService } from '@shared/services';
 import { useConfirmOperation, useToasts } from '@shared/utils';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { V3RemoveLiquidityApi } from '../../../api';
 import { findUserPosition, makeV3LiquidityOperationLogData } from '../../../helpers';

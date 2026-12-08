@@ -1,11 +1,11 @@
 import { ReactNode } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 
 import { Button, Card, ConnectWalletOrDoSomething } from '@shared/components';
 import { isNull } from '@shared/helpers';
 import { CFC, Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './reward-info.module.scss';
 import { YouvesPendingRewards } from '../youves-pending-rewards';

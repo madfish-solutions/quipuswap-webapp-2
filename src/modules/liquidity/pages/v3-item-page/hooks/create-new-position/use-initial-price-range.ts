@@ -1,10 +1,9 @@
 import { useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { EMPTY_STRING } from '@config/constants';
 import { useLiquidityV3CurrentYToXPrice, useLiquidityV3PoolStore } from '@modules/liquidity/hooks';
 import { decreaseByPercentage, getInvertedValue, increaseByPercentage, isNull } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 import { useToPriceRangeInputValue } from './use-to-price-range-input-value';
 

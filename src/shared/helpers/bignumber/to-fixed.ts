@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { EMPTY_STRING } from '@config/constants';
+import BigNumber from 'bignumber.js';
 
 import { Optional } from '../../types';
 import { isExist } from '../type-checks';

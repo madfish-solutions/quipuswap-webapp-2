@@ -1,6 +1,5 @@
 import { FC, useContext } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 import { observer } from 'mobx-react-lite';
 import { Link } from 'react-router-dom';
@@ -10,6 +9,7 @@ import { ColorModes, ColorThemeContext } from '@providers/color-theme-context';
 import { StateCurrencyAmount, CardHeaderWithBackButton } from '@shared/components';
 import { Nullable } from '@shared/types';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './youves-reward-info.module.scss';
 import { Countdown } from '../countdown';

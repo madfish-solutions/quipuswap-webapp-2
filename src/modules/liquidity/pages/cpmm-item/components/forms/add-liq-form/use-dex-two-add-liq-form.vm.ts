@@ -1,4 +1,3 @@
-import { BigNumber } from 'bignumber.js';
 import { FormikHelpers, FormikValues, useFormik } from 'formik';
 
 import { DEX_TWO_DEFAULT_BAKER_ADDRESS, FIRST_INDEX, OPPOSITE_INDEX } from '@config/constants';
@@ -23,6 +22,7 @@ import {
 } from '@shared/helpers';
 import { WhitelistedBaker } from '@shared/types';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { useDexTwoAddLiqValidation } from './use-dex-two-add-liq-form-validation';
 import { getTokenAndFieldData, getFormikInitialValues, getUserBalances, getEverstakeBaker } from '../helpers';

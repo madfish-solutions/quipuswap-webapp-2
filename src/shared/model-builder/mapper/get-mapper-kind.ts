@@ -1,4 +1,5 @@
 import { MichelsonMap } from '@taquito/taquito';
+
 import { BigNumber } from 'bignumber.js';
 
 import { MapperKinds } from './mapper-kinds.enum';

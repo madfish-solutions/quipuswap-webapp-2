@@ -10,7 +10,6 @@ import { NoBeaconWallet, WalletNotConnected } from '@shared/errors';
 import { SupportedNetworks, ConnectType, LastUsedConnectionKey, QSNetwork } from '@shared/types';
 
 import { ReadOnlySigner } from '../readonly-signer';
-import { FastRpcClient } from '../taquito-fast-rpc';
 import { getPreferredRpcUrl } from './get-preferred-rpc-url';
 import { isDefaultConnectType } from './is-default-connect-type';
 
@@ -42,9 +41,6 @@ export const beaconWallet = new BeaconWallet({
 });
 
 export const connectWalletBeacon = async (forcePermission: boolean) => {
-  const rpcUrl = getPreferredRpcUrl();
-  const rpcClient = new FastRpcClient(rpcUrl);
-
   if (!beaconWallet) {
     throw new NoBeaconWallet();
   }
@@ -57,8 +53,7 @@ export const connectWalletBeacon = async (forcePermission: boolean) => {
     await beaconWallet.requestPermissions();
   }
 
-  //@ts-ignore
-  const tezos = makeBasicToolkit(rpcClient);
+  const tezos = makeBasicToolkit();
   tezos.setWalletProvider(beaconWallet);
   const activeAcc = await beaconWallet.client.getActiveAccount();
   if (!activeAcc?.publicKey) {

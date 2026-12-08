@@ -1,8 +1,8 @@
 import { TezosToolkit, TransferParams } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { isExist, isTezosToken, isTokenAddressFa12, isTokenEqual, toArray } from '@shared/helpers';
 import { AmountToken, Token, TokenAddress } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { getAllowance } from './get-allowance';
 import { sendBatch } from './send-batch';
@@ -19,8 +19,12 @@ const getFA12ApproveParams = async (
 ) => {
   const tokenContract = await tezos.wallet.at(token.contractAddress);
   const currentAllowance = await getAllowance(tezos, tokenContract.address, accountPkh, contractAddress);
-  const resetAllowanceParams = tokenContract.methods.approve(contractAddress, RESET_AMOUNT).toTransferParams();
-  const setAllowanceParams = tokenContract.methods.approve(contractAddress, amount).toTransferParams();
+  const resetAllowanceParams = tokenContract.methodsObject
+    .approve({ spender: contractAddress, value: RESET_AMOUNT })
+    .toTransferParams();
+  const setAllowanceParams = tokenContract.methodsObject
+    .approve({ spender: contractAddress, value: amount })
+    .toTransferParams();
 
   return currentAllowance.isGreaterThan(RESET_AMOUNT)
     ? [resetAllowanceParams, setAllowanceParams, ...operationParams]
@@ -36,7 +40,7 @@ export const getFA2ApproveParams = async (
 ) => {
   const tokenContract = await tezos.wallet.at(token.contractAddress);
 
-  const addOperatorParams = tokenContract.methods
+  const addOperatorParams = tokenContract.methodsObject
     .update_operators([
       {
         add_operator: {
@@ -47,7 +51,7 @@ export const getFA2ApproveParams = async (
       }
     ])
     .toTransferParams();
-  const removeOperatorParams = tokenContract.methods
+  const removeOperatorParams = tokenContract.methodsObject
     .update_operators([
       {
         remove_operator: {

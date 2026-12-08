@@ -1,11 +1,11 @@
 import { FC } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import { observer } from 'mobx-react-lite';
 
 import { TokenInput } from '@shared/components';
 import { isNull } from '@shared/helpers';
 import { IFormik, Optional } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { useStableTokenInputViewModel } from './stable-token-input.vm';
 import { RemoveLiqFormValues } from '../forms/remove-liq-form/use-remove-liq-form.vm';

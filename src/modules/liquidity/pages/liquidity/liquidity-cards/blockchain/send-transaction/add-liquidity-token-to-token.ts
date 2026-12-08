@@ -1,11 +1,11 @@
 import { FoundDex } from '@quipuswap/sdk';
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { SECONDS_IN_MINUTE } from '@config/constants';
 import { batchOperations } from '@shared/dapp';
 import { getBlockchainTimestamp, increaseByPercentage, toAtomic } from '@shared/helpers';
 import { Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { getTokensResetAndUpdateOperators } from '../../helpers';
 
@@ -52,7 +52,13 @@ export const addLiquidityTokenToToken = async (
       atomicTokenAInputAmount,
       bTokemAtom
     );
-  const investParams = dex.contract.methods.invest(id, shares, withSlippageA, withSlippageB, transactionDeadline);
+  const investParams = dex.contract.methodsObject.invest({
+    pair_id: id,
+    shares,
+    token_a_in: withSlippageA,
+    token_b_in: withSlippageB,
+    deadline: transactionDeadline
+  });
 
   return await (
     await batchOperations(tezos, [

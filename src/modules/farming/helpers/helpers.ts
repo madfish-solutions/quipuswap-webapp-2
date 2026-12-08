@@ -1,5 +1,4 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { getUserTokenBalance } from '@blockchain';
 import { PRECISION_FACTOR, PRECISION_FACTOR_STABLESWAP_LP, SECONDS_IN_DAY, ZERO_AMOUNT_BN } from '@config/constants';
@@ -22,6 +21,7 @@ import {
   toReal
 } from '@shared/helpers';
 import { Nullable, Optional, Token, Undefined } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { BlockchainYouvesFarmingApi } from '../api/blockchain/youves-farming.api';
 import {

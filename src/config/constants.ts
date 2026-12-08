@@ -1,8 +1,8 @@
 /* eslint-disable @typescript-eslint/no-magic-numbers */
 import { NetworkType } from '@ecadlabs/beacon-types';
-import { BigNumber } from 'bignumber.js';
 
 import { SupportedNetworks } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { FARMING_API_URL, NETWORK_ID, LIQUIDITY_API_URL, STABLESWAP_API_URL } from './environment';
 

@@ -1,5 +1,3 @@
-import BigNumber from 'bignumber.js';
-
 import { AppRootRoutes } from '@app.router';
 import { DOLLAR, PERCENT } from '@config/constants';
 import { StableswapDividendsItemModel } from '@modules/stableswap/models';
@@ -8,6 +6,7 @@ import { StableDividendsFormTabs, StakerInfo } from '@modules/stableswap/types';
 import { extractTokens, isNull } from '@shared/helpers';
 import { Nullable } from '@shared/types';
 import { i18n } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { defineWhitelistedItemLabel } from './helpers';
 

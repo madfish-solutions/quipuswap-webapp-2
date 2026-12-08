@@ -1,12 +1,12 @@
 import { useCallback } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import { FormikHelpers, useFormik } from 'formik';
 
 import { QUIPU_TOKEN } from '@config/tokens';
 import { numberAsString, getFormikError, isExist, toAtomic } from '@shared/helpers';
 import { useTokenBalance } from '@shared/hooks';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { useStableDividendsStake } from '../../../../hooks';
 import { useFormValidation } from '../../../hooks';

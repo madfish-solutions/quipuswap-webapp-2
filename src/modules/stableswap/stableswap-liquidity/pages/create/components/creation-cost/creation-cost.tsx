@@ -1,6 +1,5 @@
 import { FC, useContext } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 
 import { QUIPU_TOKEN } from '@config/tokens';
@@ -9,6 +8,7 @@ import { StateCurrencyAmount } from '@shared/components';
 import { getTokenSymbol, isExist, isGreaterThanZero } from '@shared/helpers';
 import { Optional } from '@shared/types';
 import { i18n } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './creation-cost.module.scss';
 

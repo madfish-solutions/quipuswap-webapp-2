@@ -1,10 +1,10 @@
 import { FoundDex } from '@quipuswap/sdk';
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { batchOperations } from '@shared/dapp';
 import { toAtomic } from '@shared/helpers';
 import { Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { getValidPairParams, getTokensResetAndUpdateOperators } from '../../helpers';
 

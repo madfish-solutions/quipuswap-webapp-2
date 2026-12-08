@@ -1,10 +1,9 @@
 import { useCallback } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { Version } from '@modules/stableswap/types';
 import { useReady } from '@providers/use-dapp';
 import { useRedirectToNotFoundLettersRoute } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 import { useStableDividendsItemStore } from '../store';
 

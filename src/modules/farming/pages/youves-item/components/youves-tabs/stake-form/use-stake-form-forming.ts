@@ -1,4 +1,3 @@
-import BigNumber from 'bignumber.js';
 import { useFormik } from 'formik';
 import { FormikHelpers } from 'formik/dist/types';
 import * as yup from 'yup';
@@ -7,6 +6,7 @@ import { defined, executeAsyncSteps, getFormikError, numberAsString, toAtomic } 
 import { useMount } from '@shared/hooks';
 import { Nullable, Optional, Token } from '@shared/types';
 import { balanceAmountSchema } from '@shared/validators';
+import BigNumber from 'bignumber.js';
 
 import { ConfirmationMessageParams, useYouvesStakeConfirmationPopup } from './use-stake-confirmation-popup';
 import { useDoYouvesFarmingDeposit, useFarmingYouvesItemStore, useGetYouvesFarmingItem } from '../../../../../hooks';

@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { multipliedIfPossible, sortBigNumber, SortDirection } from '@shared/helpers';
 import { sortStrings } from '@shared/helpers/sort';
+import { BigNumber } from 'bignumber.js';
 
 import { FarmingListItemWithBalances, FarmingSortField } from '../types';
 

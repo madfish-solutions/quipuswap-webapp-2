@@ -1,10 +1,10 @@
-import { BigNumber } from 'bignumber.js';
 import { action, computed, makeObservable, observable } from 'mobx';
 
 import { getFirstElement, isNull } from '@shared/helpers';
 import { Led, ModelBuilder } from '@shared/model-builder';
 import { LoadingErrorData, RootStore } from '@shared/store';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getStableDividendsItemApi, getStakerInfo } from '../api';
 import { StableswapDividendsItemResponseModel, StableswapDividendsItemModel, StakerInfoResponseModel } from '../models';

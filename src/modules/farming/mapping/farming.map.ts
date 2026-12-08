@@ -1,8 +1,7 @@
-import { BigNumber } from 'bignumber.js';
-
 import { isExist, multipliedIfPossible, toReal } from '@shared/helpers';
 import { mapBackendToken, realBalanceMap } from '@shared/mapping';
 import { Nullable, Optional, Token, Undefined } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import {
   FarmingItem,

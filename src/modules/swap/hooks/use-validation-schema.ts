@@ -1,4 +1,3 @@
-import { BigNumber } from 'bignumber.js';
 import { mixed as mixedSchema, object as objectSchema, string as stringSchema } from 'yup';
 
 import { ZERO_AMOUNT } from '@config/constants';
@@ -7,6 +6,7 @@ import { toReal, getTokenSlug, isTezosToken } from '@shared/helpers';
 import { SwapTabAction, Token } from '@shared/types';
 import { addressSchema, bigNumberSchema } from '@shared/validators';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { useSwapLimits } from '../providers/swap-limits-provider';
 import { getUserMaxInputAmount } from '../utils/get-user-max-input-amount';

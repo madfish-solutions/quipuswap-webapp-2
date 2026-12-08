@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { i18n } from '@translation';
+import BigNumber from 'bignumber.js';
 
 const MAX_SLIPPAGE = 30;
 

@@ -1,11 +1,10 @@
 import { FC } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { PERCENT_25, PERCENT_50, PERCENT_75, PERCENT_100 } from '@config/constants';
 import { defined, formatIntegerWithDecimals, isNull } from '@shared/helpers';
 import { amplitudeService } from '@shared/services';
 import { Nullable, Optional } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import styles from './percent-selector.module.scss';
 import { Button } from '../button';
