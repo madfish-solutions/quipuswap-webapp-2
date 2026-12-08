@@ -1,10 +1,9 @@
 import { useCallback } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { INFINITY_SIGN } from '@config/constants';
 import { useV3PoolPriceDecimals, useLiquidityV3PoolStore } from '@modules/liquidity/hooks';
 import { getInvertedValue, toAtomic, toReal } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 import { useTickSpacing } from './use-tick-spacing';
 import { calculateTick } from '../../helpers';

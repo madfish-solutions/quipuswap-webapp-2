@@ -1,7 +1,7 @@
-import { BigNumber } from 'bignumber.js';
 import { Trade } from 'swap-router-sdk';
 
 import { Nullable, SwapTabAction, Token, Undefined } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { DexPool, ThreeRouteSwapResponse } from '../types';
 

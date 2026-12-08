@@ -1,7 +1,5 @@
 import { useEffect, useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { IS_NETWORK_MAINNET } from '@config/config';
 import { ZERO_AMOUNT_BN } from '@config/constants';
 import {
@@ -13,6 +11,7 @@ import { useReady } from '@providers/use-dapp';
 import { getInvertedValue, getTokenDecimals, isExist, stringToBigNumber } from '@shared/helpers';
 import { useTokensWithBalances } from '@shared/hooks';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { FULL_PATH_PREFIX } from './constants';
 import {

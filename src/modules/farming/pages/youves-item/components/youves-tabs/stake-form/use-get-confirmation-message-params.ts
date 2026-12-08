@@ -1,11 +1,10 @@
 import { useCallback } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { MS_IN_SECOND, ZERO_AMOUNT, ZERO_AMOUNT_BN } from '@config/constants';
 import { QUIPU_TOKEN } from '@config/tokens';
 import { useFarmingYouvesItemStore } from '@modules/farming/hooks';
 import { getNowTimestampInSeconds } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 export const useGetConfirmationMessageParams = () => {
   const { item, currentStake, claimableRewards, longTermRewards } = useFarmingYouvesItemStore();

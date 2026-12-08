@@ -1,11 +1,11 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { DUMMY_BAKER } from '@config/bakers';
 import { SECONDS_IN_MINUTE } from '@config/constants';
 import { LiquidityTokenInfo, PoolType } from '@modules/liquidity/interfaces';
 import { getBlockchainTimestamp } from '@shared/helpers';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getAddLiquidityParams } from './get-add-liquidity-params';
 import { getCreateNewLiquidityPoolParams } from './get-create-new-liquidity-pool-params.api';

@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { PERCENTAGE_100, ZERO_AMOUNT } from '@config/constants';
+import BigNumber from 'bignumber.js';
 
 export const fractionToPercentage = (fraction: BigNumber) => fraction.times(PERCENTAGE_100);
 

@@ -1,12 +1,11 @@
 import { useCallback } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { useRootStore } from '@providers/root-store-provider';
 import { defined } from '@shared/helpers';
 import { useAuthStore } from '@shared/hooks';
 import { amplitudeService } from '@shared/services';
 import { useConfirmOperation, useToasts } from '@shared/utils';
+import BigNumber from 'bignumber.js';
 
 import { BlockchainYouvesFarmingApi } from '../../api/blockchain/youves-farming.api';
 

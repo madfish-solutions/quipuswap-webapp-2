@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export const localSearchSortSymbol = (
   { metadata: metadataA, fa2TokenId: fa2TokenIdA }: Token,

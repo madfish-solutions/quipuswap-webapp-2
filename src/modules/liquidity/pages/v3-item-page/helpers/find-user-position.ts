@@ -1,8 +1,7 @@
-import { BigNumber } from 'bignumber.js';
-
 import { LiquidityV3PositionWithStats } from '@modules/liquidity/types';
 import { isEmptyArray, isNull } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export const findUserPosition = (
   positionsWithStats: Array<LiquidityV3PositionWithStats>,

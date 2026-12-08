@@ -1,9 +1,9 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { sendBatch } from '@blockchain';
 import { DEFAULT_STABLESWAP_POOL_ID, ZERO_AMOUNT } from '@config/constants';
 import { toArray } from '@shared/helpers';
+import { BigNumber } from 'bignumber.js';
 
 export const stableDividendsHarvestApi = async (
   tezos: TezosToolkit,
@@ -14,7 +14,9 @@ export const stableDividendsHarvestApi = async (
   );
 
   const swableswapLiquidityParams = stableswapPoolContracts.map(contract =>
-    contract.methods.add(DEFAULT_STABLESWAP_POOL_ID, new BigNumber(ZERO_AMOUNT)).toTransferParams()
+    contract.methodsObject
+      .add({ pool_id: DEFAULT_STABLESWAP_POOL_ID, amount: new BigNumber(ZERO_AMOUNT) })
+      .toTransferParams()
   );
 
   return await sendBatch(tezos, swableswapLiquidityParams);

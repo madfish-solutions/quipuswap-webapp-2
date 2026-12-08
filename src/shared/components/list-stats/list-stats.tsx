@@ -1,10 +1,10 @@
 import { FC, ReactNode } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 
 import { Slider, TopStats } from '@shared/components';
 import { Nullable, Optional } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './list-stats.module.scss';
 

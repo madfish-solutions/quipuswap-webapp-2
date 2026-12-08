@@ -1,8 +1,8 @@
-import { BigNumber } from 'bignumber.js';
 import { FormikValues } from 'formik';
 
 import { toAtomic } from '@shared/helpers';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { V3AddTokenInput } from '../interface';
 

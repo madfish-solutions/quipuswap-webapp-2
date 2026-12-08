@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { getTokenSlug } from '@shared/helpers';
+import { BigNumber } from 'bignumber.js';
 
 import { LiquidityItem } from '../interfaces';
 

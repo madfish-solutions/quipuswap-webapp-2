@@ -1,12 +1,12 @@
 import { FC, HTMLProps, ReactNode, useContext } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 
 import { EPPROXIMATILY_SIGN } from '@config/constants';
 import { ColorModes, ColorThemeContext } from '@providers/color-theme-context';
 import { FormatNumberOptions, formatValueBalance, isExist } from '@shared/helpers';
 import { Nullable, Optional } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './state-currency-amount.module.scss';
 import { DashPlug } from '../../dash-plug';

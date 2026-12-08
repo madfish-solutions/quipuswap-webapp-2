@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
 
 import { FoundDex } from '@quipuswap/sdk';
-import BigNumber from 'bignumber.js';
 
 import { useTezos, useAccountPkh } from '@providers/use-dapp';
 import { Nullable, Optional, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { loadUserLiquidiytShares } from '../liquidity-cards/blockchain/getters';
 

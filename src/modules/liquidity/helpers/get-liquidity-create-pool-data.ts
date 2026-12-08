@@ -1,8 +1,8 @@
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { getTokenSlug, getTokenSymbol } from '@shared/helpers';
 import { AmountToken } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export const getLiquidityCreatePoolData = (
   tezos: TezosToolkit,

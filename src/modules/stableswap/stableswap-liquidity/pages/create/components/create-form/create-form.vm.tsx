@@ -1,6 +1,5 @@
 import { useCallback, useState } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import { FormikHelpers, useFormik } from 'formik';
 
 import { getUserTokenBalance } from '@blockchain';
@@ -27,6 +26,7 @@ import { useTokensBalancesOnly } from '@shared/hooks';
 import { useChooseTokens } from '@shared/modals/tokens-modal';
 import { Nullable, Token } from '@shared/types';
 import { useToasts } from '@shared/utils';
+import { BigNumber } from 'bignumber.js';
 
 import {
   AMPLIFICATION_FIELD_NAME,

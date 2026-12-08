@@ -1,4 +1,3 @@
-import BigNumber from 'bignumber.js';
 import { FormikValues } from 'formik';
 
 import {
@@ -13,6 +12,7 @@ import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { amplitudeService } from '@shared/services';
 import { useConfirmOperation, useToasts } from '@shared/utils';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { usePositionTicks } from './use-position-ticks';
 import { V3AddLiquidityApi } from '../../../api/v3-add-liquidity';

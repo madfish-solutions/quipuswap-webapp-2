@@ -1,10 +1,9 @@
 import { FC, FormEvent } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { Button, ConnectWalletOrDoSomething, TokenInput, Tokens } from '@shared/components';
 import { Optional, Undefined } from '@shared/types';
 import styles from '@styles/CommonContainer.module.scss';
+import { BigNumber } from 'bignumber.js';
 
 export interface StableDividendsFormViewProps {
   id: string;

@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { toAtomic } from '@shared/helpers';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export const getTokensAndAmounts = (values: Array<BigNumber>, tokens: Array<Token>) => {
   return Object.values(values)

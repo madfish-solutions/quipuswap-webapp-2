@@ -1,12 +1,11 @@
 import { MutableRefObject, useCallback } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { EMPTY_STRING } from '@config/constants';
 import { useLiquidityV3PoolStore, useV3PoolPriceDecimals } from '@modules/liquidity/hooks';
 import { CreatePositionFormik } from '@modules/liquidity/types';
 import { getInvertedValue, isExist, stringToBigNumber, toAtomic } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { useCalculateInputAmountValue } from './use-calculate-input-amount-value';
 import { useCurrentTick } from './use-current-tick';

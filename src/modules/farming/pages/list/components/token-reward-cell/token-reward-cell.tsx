@@ -1,10 +1,10 @@
 import { FC } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 
 import { StateCurrencyAmount } from '@shared/components';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './token-reward-cell.module.scss';
 

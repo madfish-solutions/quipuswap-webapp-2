@@ -1,6 +1,5 @@
 import { FC, HTMLProps, useContext, useMemo, useRef, useState } from 'react';
 
-import BigNumber from 'bignumber.js';
 import cx from 'classnames';
 
 import { ColorModes, ColorThemeContext } from '@providers/color-theme-context';
@@ -17,6 +16,7 @@ import {
 import { Shevron } from '@shared/svg';
 import { Nullable, Token } from '@shared/types';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import s from './ComplexInput.module.scss';
 import { Button } from '../button';

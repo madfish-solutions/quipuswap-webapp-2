@@ -19,7 +19,27 @@
     "jsx": "react-jsx",
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,
-    "strictPropertyInitialization": false
+    "strictPropertyInitialization": false,
+    // paths here replace the ones from tsconfig.paths.json. Keep both in sync.
+    // bignumber.js is listed only here so the type shim is not bundled.
+    "paths": {
+      "@blockchain": ["./blockchain"],
+      "@config/*": ["./config/*"],
+      "@modules/*": ["./modules/*"],
+      "@providers/*": ["./providers/*"],
+      "@shared/*": ["./shared/*"],
+      "@styles/*": ["./styles/*"],
+      "@types/*": ["./types/*"],
+      "@images/*": ["./images/*"],
+      "@tests/*": ["./tests/*"],
+      "@translation": ["./translation"],
+      "@libs": ["./libs"],
+      "@app.router": ["./app-root-routes.enum"],
+      "@layout": ["./layout"],
+      "@shared": ["./shared"],
+      "@modules": ["./modules"],
+      "bignumber.js": ["shims/bignumber"]
+    }
   },
   "exclude": ["./quipuswap-ui-kit"]
 }

@@ -1,9 +1,8 @@
-import { BigNumber } from 'bignumber.js';
-
 import { Version } from '@modules/stableswap/types';
 import { Typed } from '@shared/decorators';
 import { TokenDto } from '@shared/dto';
 import type { ActiveStatus, Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { FarmVersion } from '../../interfaces';
 

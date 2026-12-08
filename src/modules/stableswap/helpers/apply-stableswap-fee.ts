@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { PERCENTAGE_100 } from '@config/constants';
+import { BigNumber } from 'bignumber.js';
 
 export const applyStableswapFee = (value: BigNumber, fees: Array<BigNumber>) => {
   const totalFee = BigNumber.sum(...fees);

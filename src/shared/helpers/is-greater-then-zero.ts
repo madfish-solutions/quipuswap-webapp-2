@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { ZERO_AMOUNT } from '@config/constants';
+import { BigNumber } from 'bignumber.js';
 
 import { Optional } from '../types';
 

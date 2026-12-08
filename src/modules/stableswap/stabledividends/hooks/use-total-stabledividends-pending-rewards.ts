@@ -1,8 +1,7 @@
 import { useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { useStableDividendsListStore } from '@modules/stableswap/hooks';
+import BigNumber from 'bignumber.js';
 
 export const useTotalStableDividendsPendingRewards = () => {
   const { listWithUserInfo } = useStableDividendsListStore();

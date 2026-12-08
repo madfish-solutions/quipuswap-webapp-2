@@ -20,6 +20,9 @@ module.exports = {
   webpack: {
     configure: {
       resolve: {
+        alias: {
+          'bignumber.js': require.resolve('./src/shims/bignumber-runtime.js')
+        },
         fallback: {
           process: require.resolve('process/browser'),
           zlib: require.resolve('browserify-zlib'),
@@ -33,6 +36,7 @@ module.exports = {
           https: require.resolve('https-browserify'),
           http: require.resolve('stream-http'),
           path: require.resolve('path-browserify'),
+          'node-fetch': require.resolve('node-fetch-native'),
           fs: false
         }
       },

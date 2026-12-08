@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { mapBackendToken } from '@shared/mapping';
+import { BigNumber } from 'bignumber.js';
 
 import { RawStableswapItem, StableswapItem } from '../types';
 

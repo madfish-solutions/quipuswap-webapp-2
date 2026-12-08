@@ -1,11 +1,11 @@
 import { useState } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import constate from 'constate';
 import { getMaxInputRoute } from 'swap-router-sdk';
 
 import { toReal, getTokenSlug } from '@shared/helpers';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { useRoutePairs } from './route-pairs-provider';
 import { getAllowedRoutePairsCombinations } from '../utils/swap-router-sdk-adapters';

@@ -1,5 +1,3 @@
-import { BigNumber } from 'bignumber.js';
-
 import { AppRootRoutes } from '@app.router';
 import { DOLLAR, PERCENT, ZERO_AMOUNT } from '@config/constants';
 import { DexLink } from '@modules/liquidity/helpers';
@@ -7,6 +5,7 @@ import { Version } from '@modules/stableswap/types';
 import { isNull } from '@shared/helpers';
 import { ActiveStatus, Token } from '@shared/types';
 import { i18n } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { LiquidityItemResponse, PoolType, PreparedLiquidityItem } from '../../interfaces';
 

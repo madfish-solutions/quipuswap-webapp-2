@@ -1,4 +1,3 @@
-import BigNumber from 'bignumber.js';
 import { action, computed, makeObservable, observable } from 'mobx';
 
 import { getUserBalance } from '@blockchain';
@@ -8,6 +7,7 @@ import { Led, ModelBuilder } from '@shared/model-builder';
 import { Fled } from '@shared/model-builder/fled';
 import { LoadingErrorData, RootStore } from '@shared/store';
 import { Nullable, Standard } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { V3LiquidityPoolApi } from '../api';
 import { mapV3TokenAddress } from '../helpers';

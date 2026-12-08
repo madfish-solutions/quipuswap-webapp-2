@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { MIN_TICK_INDEX } from '@config/constants';
+import BigNumber from 'bignumber.js';
 
 import { calculateTick, fitUpperTick } from './v3-liquidity-helpers';
 

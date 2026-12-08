@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { TEZOS_TOKEN } from '@config/tokens';
 import { Standard, TokenId, TokensValue } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export enum StableswapLiquidityFormTabs {
   add = 'add',

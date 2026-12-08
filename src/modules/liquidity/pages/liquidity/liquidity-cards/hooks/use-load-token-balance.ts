@@ -1,11 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { getUserBalance } from '@blockchain';
 import { useAccountPkh, useTezos } from '@providers/use-dapp';
 import { toReal } from '@shared/helpers';
 import { Nullable, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export const useLoadTokenBalance = (token: Nullable<Token>) => {
   const tezos = useTezos();

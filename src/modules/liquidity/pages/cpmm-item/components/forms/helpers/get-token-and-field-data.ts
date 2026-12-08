@@ -1,8 +1,7 @@
-import { BigNumber } from 'bignumber.js';
-
 import { FIRST_INDEX } from '@config/constants';
 import { extractTokens, isEqual } from '@shared/helpers';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { Input } from '../interface';
 

@@ -1,9 +1,9 @@
-import { BigNumber } from 'bignumber.js';
 import { computed, makeObservable } from 'mobx';
 
 import { toReal, isEmptyArray, defined } from '@shared/helpers';
 import { Led, ModelBuilder } from '@shared/model-builder';
 import { LoadingErrorData, RootStore } from '@shared/store';
+import { BigNumber } from 'bignumber.js';
 
 import { getStableDividendsListApi, getStableDividendsStatsApi, getStakerInfo } from '../api';
 import {

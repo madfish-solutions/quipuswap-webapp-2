@@ -1,11 +1,11 @@
 import { MichelsonMap, TezosToolkit, TransferParams } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { withWtezBurnOnOutput } from '@blockchain';
 import { STABLESWAP_REFERRAL } from '@config/config';
 import { DEFAULT_STABLESWAP_POOL_ID } from '@config/constants';
 import { TEZOS_TOKEN } from '@config/tokens';
 import { AmountToken, Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getYupanaRebalanceParams } from './utils';
 import { getTotalTokenAmount } from '../../../helpers';
@@ -34,8 +34,14 @@ export const removeStableswapLiquidityBalancedApi = async (
   const stableswapPoolContract = await tezos.wallet.at(stableswapPoolContractAddress);
   const michelsonAmounts = createMichelsonMap(tokensAndAmounts);
 
-  const removeStableswapLiquidityParams = stableswapPoolContract.methods
-    .divest(DEFAULT_STABLESWAP_POOL_ID, michelsonAmounts, shares, deadline, receiverFixed)
+  const removeStableswapLiquidityParams = stableswapPoolContract.methodsObject
+    .divest({
+      pool_id: DEFAULT_STABLESWAP_POOL_ID,
+      min_amounts_out: michelsonAmounts,
+      shares,
+      deadline,
+      receiver: receiverFixed
+    })
     .toTransferParams();
 
   let baseParams: Array<TransferParams> = [];
@@ -70,15 +76,15 @@ export const removeStableswapLiquidityImbalancedApi = async (
   const stableswapPoolContract = await tezos.wallet.at(stableswapPoolContractAddress);
   const michelsonAmounts = createMichelsonMap(tokensAndAmounts);
 
-  const removeStableswapLiquidityParams = stableswapPoolContract.methods
-    .divest_imbalanced(
-      DEFAULT_STABLESWAP_POOL_ID,
-      michelsonAmounts,
-      shares,
+  const removeStableswapLiquidityParams = stableswapPoolContract.methodsObject
+    .divest_imbalanced({
+      pool_id: DEFAULT_STABLESWAP_POOL_ID,
+      amounts_out: michelsonAmounts,
+      max_shares: shares,
       deadline,
-      receiverFixed,
-      STABLESWAP_REFERRAL
-    )
+      receiver: receiverFixed,
+      referral: STABLESWAP_REFERRAL
+    })
     .toTransferParams();
 
   let baseParams: Array<TransferParams> = [];

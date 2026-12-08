@@ -1,6 +1,5 @@
 import { FC } from 'react';
 
-import BigNumber from 'bignumber.js';
 import { useLocation } from 'react-router-dom';
 
 import { ZERO_BAKER_ADDRESS } from '@config/constants';
@@ -15,6 +14,7 @@ import { useLoadingDecorator } from '@shared/hooks';
 import { amplitudeService } from '@shared/services';
 import { useToasts } from '@shared/utils';
 import { useConfirmOperation } from '@shared/utils/confirm-operation';
+import BigNumber from 'bignumber.js';
 
 export interface UnvoteButtonProps {
   className: string;

@@ -1,8 +1,7 @@
 import { FC, HTMLProps } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { Undefined, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { useTokenSelectViewModel } from './token-select.vm';
 import { TokenInput } from '../token-input';

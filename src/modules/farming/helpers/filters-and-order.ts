@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { isExist, isOptionalGreaterThanZero, tokenMatchesSearch } from '@shared/helpers';
 import { ActiveStatus, Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { FarmingListItemWithBalances } from '../pages/list/types';
 

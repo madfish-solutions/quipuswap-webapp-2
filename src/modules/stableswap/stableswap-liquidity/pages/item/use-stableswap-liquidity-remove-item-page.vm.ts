@@ -1,12 +1,12 @@
 import { useEffect, useRef } from 'react';
 
-import BigNumber from 'bignumber.js';
 import { useParams } from 'react-router-dom';
 
 import { Version } from '@modules/stableswap/types';
 import { useAccountPkh, useReady } from '@providers/use-dapp';
 import { isUndefined, isGreaterThanZero } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { opportunityHelper } from './opportunity.helper';
 import { getStableswapTitle } from '../../../helpers';

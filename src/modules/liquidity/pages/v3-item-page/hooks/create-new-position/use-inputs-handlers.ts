@@ -1,11 +1,10 @@
 import { useCallback } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { ZERO_AMOUNT, INFINITY_SIGN } from '@config/constants';
 import { useLiquidityV3PoolStore, useV3PoolPriceDecimals } from '@modules/liquidity/hooks';
 import { CreatePositionFormik } from '@modules/liquidity/types';
 import { getInvertedValue, isExist, numberAsString, toAtomic, toReal } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 import { useOnAmountInputChange } from './use-on-amount-input-change';
 import { useOnPriceRangeChange } from './use-on-price-range-change';

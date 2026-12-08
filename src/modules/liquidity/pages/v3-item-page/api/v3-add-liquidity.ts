@@ -1,11 +1,11 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { getWithWtezBurnOnOutputParams, getWithWtezMintOnInputParams, withApproveApiForManyTokens } from '@blockchain';
 import { QUIPUSWAP_REFERRAL_CODE } from '@config/constants';
 import { WTEZ_TOKEN } from '@config/tokens';
 import { isGreaterThanZero, isTezosToken } from '@shared/helpers';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { MaximumTokensContributed } from '../types';
 

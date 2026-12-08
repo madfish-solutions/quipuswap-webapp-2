@@ -1,10 +1,9 @@
-import { BigNumber } from 'bignumber.js';
-
 import { PERCENT } from '@config/constants';
 import { getFarmingLabel, getFarmItemUrl } from '@modules/farming/helpers';
 import { getTokenSymbol, isNull } from '@shared/helpers';
 import { ActiveStatus, Nullable } from '@shared/types';
 import { i18n } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { FarmingListItemWithBalances } from './types';
 import { isNewFarming } from '../../helpers/is-new-farming';

@@ -1,10 +1,9 @@
 import { ChangeEvent, useLayoutEffect, useMemo, useRef, useState } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { getMessageNotWhitelistedTokenPair, getTokenInputAmountCap } from '@shared/helpers';
 import { useAuthStore } from '@shared/hooks';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { TokenInputViewModelProps } from './types';
 

@@ -1,9 +1,9 @@
-import { BigNumber } from 'bignumber.js';
 import { action, computed, makeObservable, observable } from 'mobx';
 
 import { Led, ModelBuilder } from '@shared/model-builder';
 import { LoadingErrorData, RootStore } from '@shared/store';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getStableswapItemApi } from '../api';
 import { StableswapItemModel } from '../models';

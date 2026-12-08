@@ -1,10 +1,9 @@
-import { BigNumber } from 'bignumber.js';
-
 import { AppRootRoutes } from '@app.router';
 import { StableswapRoutes } from '@modules/stableswap';
 import { StableswapLiquidityFormTabs, Version } from '@modules/stableswap/types';
 import { getTokenPairSlug } from '@shared/helpers';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { LiquidityRoutes, LiquidityTabs } from '../liquidity-routes.enum';
 

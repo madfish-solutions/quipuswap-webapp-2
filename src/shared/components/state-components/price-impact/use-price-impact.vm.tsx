@@ -1,8 +1,7 @@
-import { BigNumber } from 'bignumber.js';
-
 import { DashPlug, SmileCondition } from '@shared/components';
 import { FormatNumber, isExist, isNull } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './price-impact.module.scss';
 

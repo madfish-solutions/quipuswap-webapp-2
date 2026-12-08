@@ -1,5 +1,3 @@
-import BigNumber from 'bignumber.js';
-
 import { FIRST_INDEX, LP_TOKEN_DECIMALS } from '@config/constants';
 import { LP_TOKEN } from '@modules/liquidity/pages/cpmm-item/components/forms/helpers/mock-lp-token';
 import { useRootStore } from '@providers/root-store-provider';
@@ -21,6 +19,7 @@ import { amplitudeService } from '@shared/services';
 import { Nullable } from '@shared/types';
 import { useConfirmOperation, useToasts } from '@shared/utils';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { addDexTwoLiquidityApi } from '../../api';
 import { makeLiquidityOperationLogData, getValueWithFee } from '../../helpers';

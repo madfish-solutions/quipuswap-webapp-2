@@ -1,9 +1,8 @@
-import BigNumber from 'bignumber.js';
-
 import { ZERO_AMOUNT } from '@config/constants';
 import { PoolType } from '@modules/liquidity/interfaces';
 import { getTokenSlug } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { StableswapItemModel } from '../models';
 import { StableswapTokensInfo } from '../types';

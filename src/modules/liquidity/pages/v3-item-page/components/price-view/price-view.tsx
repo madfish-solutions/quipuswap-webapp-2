@@ -1,6 +1,5 @@
 import { FC } from 'react';
 
-import BigNumber from 'bignumber.js';
 import cx from 'classnames';
 import { observer } from 'mobx-react-lite';
 
@@ -8,6 +7,7 @@ import { useLiquidityV3ItemTokens } from '@modules/liquidity/hooks';
 import { StateCurrencyAmount } from '@shared/components';
 import { getTokenSymbol, isNull } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import styles from './price-view.module.scss';
 import { useShouldShowTokenXToYPrice } from '../../hooks';

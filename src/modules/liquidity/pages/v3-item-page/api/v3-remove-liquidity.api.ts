@@ -1,10 +1,10 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { getWithWtezBurnOnOutputParams, sendBatch } from '@blockchain';
 import { QUIPUSWAP_REFERRAL_CODE, ZERO_AMOUNT_BN } from '@config/constants';
 import { isTezosToken } from '@shared/helpers';
 import { TokenAddress } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 const DEFAULT_TOKENS_CONTRIBUTED = { x: ZERO_AMOUNT_BN, y: ZERO_AMOUNT_BN };
 

@@ -1,13 +1,12 @@
 import { useCallback } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { harvestAssetsApi } from '@modules/farming/api';
 import { FarmingItemWithBalances } from '@modules/farming/pages/list/types';
 import { useRootStore } from '@providers/root-store-provider';
 import { defined } from '@shared/helpers';
 import { amplitudeService } from '@shared/services';
 import { useConfirmOperation, useToasts } from '@shared/utils';
+import { BigNumber } from 'bignumber.js';
 
 const ZERO = 0;
 const ZERO_BN = new BigNumber(ZERO);

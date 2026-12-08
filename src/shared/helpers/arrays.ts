@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { FIRST_INDEX } from '@config/constants';
+import BigNumber from 'bignumber.js';
 
 import { Nullable } from '../types';
 

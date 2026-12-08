@@ -1,10 +1,9 @@
-import BigNumber from 'bignumber.js';
-
 import { V3LiquidityPoolApi } from '@modules/liquidity/api';
 import { calculateV3PoolPriceDecimals } from '@modules/liquidity/helpers';
 import { LiquidityV3Position } from '@modules/liquidity/types';
 import { convertToAtomicPrice, getSumOfNumbers, isExist, multipliedIfPossible, toReal } from '@shared/helpers';
 import { Optional, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { calculateDeposit } from './calculate-deposit';
 import { calculateFees } from './calculate-fees';

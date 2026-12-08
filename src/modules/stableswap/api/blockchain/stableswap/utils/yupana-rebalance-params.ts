@@ -1,9 +1,9 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { STABLESWAP_STRATEGY_FACTORY_ADDRESS } from '@config/environment';
 import { getContract, getStorageInfo } from '@shared/dapp';
 import { defined, fillIndexArray } from '@shared/helpers';
+import { BigNumber } from 'bignumber.js';
 
 import { StrategyFactoryContractStorage, StrategyContractStorage } from '../../../../types';
 
@@ -71,7 +71,7 @@ export const getYupanaRebalanceParams = async ({
 
     const lid = tokenInvestmentInfo?.lending_market_id;
     if (lid) {
-      return yupanaContract.methods.updateInterest(lid).toTransferParams();
+      return yupanaContract.methodsObject.updateInterest(lid).toTransferParams();
     }
 
     return null;

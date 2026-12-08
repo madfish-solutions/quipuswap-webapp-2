@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { validateInputtedDecimals } from './validate-inputted-decimals';
 import { validateUserInput } from './validate-user-input';

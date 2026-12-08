@@ -1,8 +1,8 @@
 import { ContractAbstraction, Wallet } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { ZERO_AMOUNT_BN } from '@config/constants';
 import { BigMap } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 interface ITokenTokenPool {
   token_a_pool: BigNumber;

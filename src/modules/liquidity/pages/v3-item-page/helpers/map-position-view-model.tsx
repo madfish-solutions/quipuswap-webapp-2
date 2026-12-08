@@ -1,10 +1,9 @@
-import BigNumber from 'bignumber.js';
-
 import { DexLink } from '@modules/liquidity/helpers';
 import { LiquidityV3PositionWithStats } from '@modules/liquidity/types';
 import { getTokensNames } from '@shared/helpers';
 import { Token } from '@shared/types';
 import { i18n } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { PriceView } from '../components';
 

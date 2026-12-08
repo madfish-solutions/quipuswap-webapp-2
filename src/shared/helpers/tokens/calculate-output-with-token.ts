@@ -1,7 +1,6 @@
-import BigNumber from 'bignumber.js';
-
 import { isExist } from '@shared/helpers';
 import { Optional, Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export const calculateOutputWithToken = (
   shares: Optional<BigNumber>,

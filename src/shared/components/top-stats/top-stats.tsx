@@ -1,10 +1,9 @@
 import { FC, ReactNode } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { DOLLAR } from '@config/constants';
 import { isEqual, isExist } from '@shared/helpers';
 import { Nullable, Optional } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './top-stats.module.scss';
 import { StateCurrencyAmount } from '../state-components';

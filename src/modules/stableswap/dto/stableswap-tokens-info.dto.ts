@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { Typed } from '@shared/decorators';
 import { TokenDto } from '@shared/dto';
+import { BigNumber } from 'bignumber.js';
 
 import { StableswapTokensInfo } from '../types';
 

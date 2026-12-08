@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { SKIP, SWAP } from '@config/constants';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { sort } from '../sort';
 import { isNull } from '../type-checks';

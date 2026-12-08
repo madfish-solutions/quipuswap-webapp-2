@@ -1,9 +1,9 @@
-import { BigNumber } from 'bignumber.js';
 import { string as stringSchema, StringSchema } from 'yup';
 
 import { formatBalance, prepareNumberAsString, stringToBigNumber } from '@shared/helpers';
 import { Optional } from '@shared/types';
 import { i18n } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 export type NumberAsStringSchema = StringSchema<string | undefined, Record<string, unknown>, string | undefined>;
 

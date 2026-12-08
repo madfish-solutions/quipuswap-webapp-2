@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 
-import BigNumber from 'bignumber.js';
 import { useLocation } from 'react-router-dom';
 
 import {
@@ -11,6 +10,7 @@ import {
 } from '@modules/liquidity/hooks';
 import { useRootStore } from '@providers/root-store-provider';
 import { isEmptyArray, isExist, isNotFoundError, isNull, onlyDigits } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 import { findUserPosition, InvalidPoolIdError } from './helpers';
 import { usePositionsWithStats } from './hooks/use-positions-with-stats';

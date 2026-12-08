@@ -1,6 +1,5 @@
 import { FC } from 'react';
 
-import BigNumber from 'bignumber.js';
 import cx from 'classnames';
 
 import { ColorModes } from '@providers/color-theme-context';
@@ -8,6 +7,7 @@ import { DashPlug, StateCurrencyAmount } from '@shared/components';
 import { isNull, isUndefined } from '@shared/helpers';
 import { Optional } from '@shared/types';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import styles from './balance.module.scss';
 

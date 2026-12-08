@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { QUIPU_TOKEN, TEZOS_TOKEN } from '@config/tokens';
+import BigNumber from 'bignumber.js';
 
 export const MOCK_ITEM = {
   contractAddress: '',

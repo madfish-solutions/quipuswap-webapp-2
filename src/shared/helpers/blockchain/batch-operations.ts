@@ -1,4 +1,4 @@
-import { ContractMethod, TezosToolkit, Wallet } from '@taquito/taquito';
+import { ContractMethodObject, TezosToolkit, Wallet } from '@taquito/taquito';
 
-export const batchOperations = async (tezos: TezosToolkit, operations: Array<ContractMethod<Wallet>>) =>
+export const batchOperations = async (tezos: TezosToolkit, operations: Array<ContractMethodObject<Wallet>>) =>
   operations.reduce((batch, operation) => batch.withContractCall(operation), tezos.wallet.batch());

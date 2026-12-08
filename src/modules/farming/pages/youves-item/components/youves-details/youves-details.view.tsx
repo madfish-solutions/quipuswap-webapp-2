@@ -1,6 +1,5 @@
 import { FC } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 import { observer } from 'mobx-react-lite';
 
@@ -23,6 +22,7 @@ import { ExternalLink } from '@shared/svg/external-link';
 import { ActiveStatus, Nullable } from '@shared/types';
 import commonContainerStyles from '@styles/CommonContainer.module.scss';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './youves-details.module.scss';
 import { DeprecatedStateData } from '../state-data';

@@ -1,13 +1,12 @@
 import { useCallback, useEffect, useState } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { getLiquidityBakerRewardsApi } from '@modules/liquidity/api';
 import { useRootStore } from '@providers/root-store-provider';
 import { TaquitoContract } from '@shared/dapp';
 import { isNull } from '@shared/helpers';
 import { useAuthStore, useOnBlock } from '@shared/hooks';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { useLiquidityItemStore } from '../store';
 

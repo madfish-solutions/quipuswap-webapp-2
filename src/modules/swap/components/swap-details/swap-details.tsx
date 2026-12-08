@@ -1,7 +1,5 @@
 import { FC } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { HIDE_ANALYTICS } from '@config/config';
 import { QUIPU_TOKEN, TEZOS_TOKEN } from '@config/tokens';
 import { eQuipuSwapVideo } from '@config/youtube';
@@ -18,6 +16,7 @@ import { useYoutubeTabs } from '@shared/hooks';
 import { Nullable, Token, Undefined } from '@shared/types';
 import styles from '@styles/CommonContainer.module.scss';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { DexPool } from '../../types';
 import { ViewPairAnlytics } from '../view-pair-analytics';

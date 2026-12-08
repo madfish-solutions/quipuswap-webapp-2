@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { DEFAULT_DECIMALS } from '@config/constants';
 import { getSumOfNumbers } from '@shared/helpers';
+import { BigNumber } from 'bignumber.js';
 
 import { RouteFees } from '../types';
 

@@ -1,9 +1,9 @@
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { sendBatch } from '@blockchain';
 import { QUIPUSWAP_REFERRAL_CODE } from '@config/constants';
 import { getContract } from '@shared/dapp';
+import BigNumber from 'bignumber.js';
 
 export const claimLiquidityBakerRewards = async (
   tezos: TezosToolkit,

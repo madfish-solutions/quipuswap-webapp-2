@@ -1,11 +1,10 @@
 import { FC, ReactNode } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { DOLLAR, USD_DECIMALS } from '@config/constants';
 import { CardHeaderWithBackButton, DetailsCardCell, StateCurrencyAmount } from '@shared/components';
 import { RewardInfo } from '@shared/structures';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './fees-list.module.scss';
 

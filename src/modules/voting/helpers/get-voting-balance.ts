@@ -1,7 +1,6 @@
-import BigNumber from 'bignumber.js';
-
 import { isExist, isNull } from '@shared/helpers';
 import { Nullable, VoterType, TokenPair } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 export interface VoteVetoBalances {
   availableVoteBalance: Nullable<string>;

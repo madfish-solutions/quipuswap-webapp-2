@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { Nullable, Optional } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { isExist } from '../type-checks';
 

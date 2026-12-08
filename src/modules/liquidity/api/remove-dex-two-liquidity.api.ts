@@ -1,10 +1,10 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { sendBatch } from '@blockchain';
 import { QUIPUSWAP_REFERRAL_CODE, DEX_TWO_DEFAULT_BAKER_ADDRESS } from '@config/constants';
 import { DEX_TWO_CONTRACT_ADDRESS } from '@config/environment';
 import { AmountToken } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export const removeDexTwoLiquidityApi = async (
   tezos: TezosToolkit,
@@ -23,17 +23,17 @@ export const removeDexTwoLiquidityApi = async (
 
   const [tokenA, tokenB] = tokensAndAmounts;
 
-  const dexTwoLiquidityParams = dexTwoContract.methods
-    .divest_liquidity(
-      itemId,
-      tokenA.amount,
-      tokenB.amount,
+  const dexTwoLiquidityParams = dexTwoContract.methodsObject
+    .divest_liquidity({
+      pair_id: itemId,
+      min_token_a_out: tokenA.amount,
+      min_token_b_out: tokenB.amount,
       shares,
-      accountPkh,
+      liquidity_receiver: accountPkh,
       candidate,
       deadline,
-      QUIPUSWAP_REFERRAL_CODE
-    )
+      referral_code: QUIPUSWAP_REFERRAL_CODE
+    })
     .toTransferParams();
 
   return await sendBatch(tezos, [dexTwoLiquidityParams]);

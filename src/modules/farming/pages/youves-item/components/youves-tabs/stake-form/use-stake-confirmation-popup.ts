@@ -1,9 +1,8 @@
-import BigNumber from 'bignumber.js';
-
 import { getFullTimelockDescription, isExist } from '@shared/helpers';
 import { NoopAsync, Optional, Token } from '@shared/types';
 import { useConfirmationModal } from '@shared/utils';
 import { i18n } from '@translation';
+import BigNumber from 'bignumber.js';
 
 export interface ConfirmationMessageParams {
   totalDeposit: Optional<BigNumber>;

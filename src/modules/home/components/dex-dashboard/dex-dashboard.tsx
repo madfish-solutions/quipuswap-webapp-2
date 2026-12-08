@@ -1,7 +1,6 @@
 import { useEffect, FC, useState } from 'react';
 
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 import cx from 'classnames';
 
 import { HIDE_ANALYTICS, IS_NETWORK_MAINNET } from '@config/config';
@@ -11,6 +10,7 @@ import { Slider } from '@shared/components/slider';
 import { getStorageInfo } from '@shared/dapp';
 import { getPreferredRpcUrl, toReal } from '@shared/helpers';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { DexDashboardInner } from './dex-dashboard-inner';
 import s from './dex-dashboard.module.scss';

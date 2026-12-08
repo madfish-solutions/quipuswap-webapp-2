@@ -1,9 +1,9 @@
-import { BigNumber } from 'bignumber.js';
 import { calculateXToY, calculateYToX } from 'quipuswap-v3-sdk/dist/helpers/swap';
 import { Int, Nat, quipuswapV3Types } from 'quipuswap-v3-sdk/dist/types';
 import { DexTypeEnum, getTradeInputAmount, getTradeOutputAmount, RouteDirectionEnum, Trade } from 'swap-router-sdk';
 
 import { ZERO_AMOUNT } from '@config/constants';
+import { BigNumber } from 'bignumber.js';
 
 import { convertToAtomicPrice } from './convert-to-atomic-price';
 import { getValueDiffPercentage } from '../percentage';

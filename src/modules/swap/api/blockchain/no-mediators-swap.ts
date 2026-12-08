@@ -1,10 +1,10 @@
-import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
+import { TezosToolkit, WalletParamsWithKind } from '@taquito/taquito';
 import { getTradeOpParams, parseTransferParamsToParamsWithKind, Trade } from 'swap-router-sdk';
 
 import { STABLESWAP_REFERRAL } from '@config/config';
 import { QUIPUSWAP_REFERRAL_CODE } from '@config/constants';
 import { estimateFee } from '@shared/api';
+import { BigNumber } from 'bignumber.js';
 
 type TTK = Parameters<typeof getTradeOpParams>[2];
 
@@ -60,6 +60,6 @@ export class NoMediatorsSwapBlockchainApi {
       parseTransferParamsToParamsWithKind(tradeTransferParam)
     );
 
-    return await tezos.wallet.batch(walletParamsWithKind).send();
+    return await tezos.wallet.batch(walletParamsWithKind as unknown as WalletParamsWithKind[]).send();
   }
 }

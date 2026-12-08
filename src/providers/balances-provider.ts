@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useState } from 'react';
 
-import BigNumber from 'bignumber.js';
 import constate from 'constate';
 
 import { getUserBalance } from '@blockchain';
 import { defined, toReal, getTokenSlug } from '@shared/helpers';
 import { Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { useAccountPkh, useTezos } from './use-dapp';
 

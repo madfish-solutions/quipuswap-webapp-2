@@ -1,10 +1,10 @@
 import { useMemo } from 'react';
 
-import BigNumber from 'bignumber.js';
 import * as yup from 'yup';
 
 import { ActiveStatus, Nullable, Undefined } from '@shared/types';
 import { balanceAmountSchema } from '@shared/validators/balance-amount-schema';
+import BigNumber from 'bignumber.js';
 
 import { StakeFormFields } from './stake-form.interface';
 import { useFarmingStatusValidation } from './use-farming-status.validation';

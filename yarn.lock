@@ -12,22 +12,6 @@
   resolved "https://registry.yarnpkg.com/@adobe/css-tools/-/css-tools-4.3.1.tgz#abfccb8ca78075a2b6187345c26243c1a0842f28"
   integrity sha512-/62yikz7NLScCGAAST5SHdnjaDJQBDq0M2muyRTpf2VQhw6StBg2ALiu73zSJQ4fMVLA+0uBhBHAle7Wg+2kSg==
 
-"@airgap/beacon-dapp@4.0.6", "@airgap/beacon-dapp@npm:@ecadlabs/beacon-dapp@4.8.5-ecad":
-  version "4.8.5-ecad"
-  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-dapp/-/beacon-dapp-4.8.5-ecad.tgz#7a41b1256ce1909079a2d7abdc7a2ffc8ec51476"
-  integrity sha512-+U4131arjGaPhz7+1910l4RzSVayjp8Pk7yG4P271XU72q+U4KWjA1CgZ+faZ+YO81QM3jXOc7NCKmgwmjdBOQ==
-  dependencies:
-    "@ecadlabs/beacon-core" "4.8.5-ecad"
-    "@ecadlabs/beacon-transport-matrix" "4.8.5-ecad"
-    "@ecadlabs/beacon-transport-postmessage" "4.8.5-ecad"
-    "@ecadlabs/beacon-transport-walletconnect" "4.8.5-ecad"
-    "@ecadlabs/beacon-types" "4.8.5-ecad"
-    "@ecadlabs/beacon-ui" "4.8.5-ecad"
-    "@ecadlabs/beacon-utils" "4.8.5-ecad"
-    "@walletconnect/types" "2.18.0"
-    broadcast-channel "^7.3.0"
-    bs58check "4.0.0"
-
 "@alloc/quick-lru@^5.2.0":
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/@alloc/quick-lru/-/quick-lru-5.2.0.tgz#7bf68b20c0a350f936915fcae06f58e32007ce30"
@@ -1363,81 +1347,99 @@
     debug "^3.1.0"
     lodash.once "^4.1.1"
 
-"@ecadlabs/beacon-core@4.8.5-ecad":
-  version "4.8.5-ecad"
-  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-core/-/beacon-core-4.8.5-ecad.tgz#7110c713e90a152c94995ad750b782fd4d76dbeb"
-  integrity sha512-wd6/4dkA8X8/s9xsdH6CH6ieT0a0mQrxb7c3qLsfCMKs9J2bq0nowMCJ7sOGu6Wm5bx2kFBGPm/ZhvoLNYapIw==
+"@ecadlabs/beacon-core@4.9.0-ecad":
+  version "4.9.0-ecad"
+  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-core/-/beacon-core-4.9.0-ecad.tgz#43e527247316248bfd8bc7648714636c0c69b17e"
+  integrity sha512-6hREdTqON0UaiJvnxRhAMZFxRTVbRwT27hv5u1WSN32yxG3vEi4mxEY23uVm6ae+AbVL6oRGltEu8Tla8itqYw==
   dependencies:
-    "@ecadlabs/beacon-types" "4.8.5-ecad"
-    "@ecadlabs/beacon-utils" "4.8.5-ecad"
+    "@ecadlabs/beacon-types" "4.9.0-ecad"
+    "@ecadlabs/beacon-utils" "4.9.0-ecad"
+    "@noble/hashes" "1.7.0"
     "@stablelib/blake2b" "^2.0.1"
     "@stablelib/nacl" "^2.0.1"
     "@stablelib/utf8" "^2.1.0"
     "@stablelib/x25519-session" "^2.0.1"
-    broadcast-channel "^7.3.0"
+    broadcast-channel "^7.4.0"
     bs58check "4.0.0"
 
-"@ecadlabs/beacon-transport-matrix@4.8.5-ecad":
-  version "4.8.5-ecad"
-  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-transport-matrix/-/beacon-transport-matrix-4.8.5-ecad.tgz#c37e80a391cf97983aff499acdb924fb72eff236"
-  integrity sha512-DD/JLm8m69bIZsD/vx+x0cS3AVeahncSgynktH+JzUjFF5qnUYKpsC8hyJw9C/s6PNBaqlcw88/yO/fx4R00uA==
+"@ecadlabs/beacon-dapp@4.9.0-ecad":
+  version "4.9.0-ecad"
+  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-dapp/-/beacon-dapp-4.9.0-ecad.tgz#706fa9d7d1fffb8814034f09a8bc4d05e12417bd"
+  integrity sha512-p1rcVZGod3MsYno9lG6AcdVm3o1y4CMbwVxbRBaIN7NuHc9G9En81oLLGPiKdWI5Ccx455Bnd+PVtfrkN3UYZg==
   dependencies:
-    "@ecadlabs/beacon-core" "4.8.5-ecad"
-    "@ecadlabs/beacon-types" "4.8.5-ecad"
-    "@ecadlabs/beacon-utils" "4.8.5-ecad"
+    "@ecadlabs/beacon-core" "4.9.0-ecad"
+    "@ecadlabs/beacon-transport-matrix" "4.9.0-ecad"
+    "@ecadlabs/beacon-transport-postmessage" "4.9.0-ecad"
+    "@ecadlabs/beacon-transport-walletconnect" "4.9.0-ecad"
+    "@ecadlabs/beacon-types" "4.9.0-ecad"
+    "@ecadlabs/beacon-ui" "4.9.0-ecad"
+    "@ecadlabs/beacon-utils" "4.9.0-ecad"
+    "@walletconnect/types" "2.18.0"
+    broadcast-channel "^7.4.0"
+    bs58check "4.0.0"
+
+"@ecadlabs/beacon-transport-matrix@4.9.0-ecad":
+  version "4.9.0-ecad"
+  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-transport-matrix/-/beacon-transport-matrix-4.9.0-ecad.tgz#47fe9c4fef356644894906718681ef7cb5a80edc"
+  integrity sha512-Dhr8by9XGFTtaC6kQ9naOqO4P0moJMJx/CckGPevh29OcEeDfflBQJEUeduzS6cxIJjRwvUacoIwfZvwoalPaA==
+  dependencies:
+    "@ecadlabs/beacon-core" "4.9.0-ecad"
+    "@ecadlabs/beacon-types" "4.9.0-ecad"
+    "@ecadlabs/beacon-utils" "4.9.0-ecad"
     "@stablelib/blake2b" "^2.0.1"
     "@stablelib/utf8" "^2.1.0"
 
-"@ecadlabs/beacon-transport-postmessage@4.8.5-ecad":
-  version "4.8.5-ecad"
-  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-transport-postmessage/-/beacon-transport-postmessage-4.8.5-ecad.tgz#b54e3183ca15e32d63be7485e57568fdae73b84b"
-  integrity sha512-uCt0frGF09Ju9NIJmdlW8zuqd95wdj9hGGc+JB77zbZPjBl9H6LY2JUtFEgPKtrqC1tM4LBCRq4fbAs+R7rudg==
+"@ecadlabs/beacon-transport-postmessage@4.9.0-ecad":
+  version "4.9.0-ecad"
+  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-transport-postmessage/-/beacon-transport-postmessage-4.9.0-ecad.tgz#9ed90e5d7ae9f12aa77eb143a0a7cc8efc2d4050"
+  integrity sha512-JsifjuAd07R58oKLLeFwKNcolLVwYqEuouc/9g/5/+OoaF8n/wgXQDe3vj0+yGTnjUPiKrh0Fh33LtI79u7N+A==
   dependencies:
-    "@ecadlabs/beacon-core" "4.8.5-ecad"
-    "@ecadlabs/beacon-types" "4.8.5-ecad"
-    "@ecadlabs/beacon-utils" "4.8.5-ecad"
+    "@ecadlabs/beacon-core" "4.9.0-ecad"
+    "@ecadlabs/beacon-types" "4.9.0-ecad"
+    "@ecadlabs/beacon-utils" "4.9.0-ecad"
 
-"@ecadlabs/beacon-transport-walletconnect@4.8.5-ecad":
-  version "4.8.5-ecad"
-  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-transport-walletconnect/-/beacon-transport-walletconnect-4.8.5-ecad.tgz#0d054f47a34a046782e4e68b8a0d1ba3e72c1c8f"
-  integrity sha512-f+OGhGNkg4cbuYCY6ALgkRcDXNC0B8aMni7ZoDt3TgIAlbK5Cgn+TosqfwnK43R72qQ2HirDvjM5gwsGRyy2TQ==
+"@ecadlabs/beacon-transport-walletconnect@4.9.0-ecad":
+  version "4.9.0-ecad"
+  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-transport-walletconnect/-/beacon-transport-walletconnect-4.9.0-ecad.tgz#b071ed33c2583a61c73fe100f4caa93583782591"
+  integrity sha512-S5XKB7b2e3YehniVd/3t+88UphOkQQCjVLq7Vyz6CS7o3xpoaTofJfhWiLDtXLj9rMJPmX4EWj1Kg9EpiUaZyA==
   dependencies:
-    "@ecadlabs/beacon-core" "4.8.5-ecad"
-    "@ecadlabs/beacon-types" "4.8.5-ecad"
-    "@ecadlabs/beacon-utils" "4.8.5-ecad"
+    "@ecadlabs/beacon-core" "4.9.0-ecad"
+    "@ecadlabs/beacon-types" "4.9.0-ecad"
+    "@ecadlabs/beacon-utils" "4.9.0-ecad"
+    "@walletconnect/keyvaluestorage" "1.1.1"
     "@walletconnect/sign-client" "2.18.0"
     "@walletconnect/types" "2.18.0"
     "@walletconnect/utils" "2.18.0"
 
-"@ecadlabs/beacon-types@4.8.5-ecad":
-  version "4.8.5-ecad"
-  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-types/-/beacon-types-4.8.5-ecad.tgz#f3b65993870ee418b3f9213c4986164232d8362f"
-  integrity sha512-9GYHJg5J7M0GT5yPSAdayv2cu/BHw2eoj1LpxevYtT1alC43XArOu6PtOKWzcnsrAkxFOxEVpVt3CzrnsEx6hw==
+"@ecadlabs/beacon-types@4.9.0-ecad":
+  version "4.9.0-ecad"
+  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-types/-/beacon-types-4.9.0-ecad.tgz#f598b077d6bdf8b4df965e2262cef9f52fac4f66"
+  integrity sha512-TKrS8r6NpxdYt3T7xXbIRRKXcn8RseckfyaHB7vEkkBTK2UMVZ0H1RSgO9flvdJwK52y58Vf5Ymuw+R4CMuJGQ==
   dependencies:
-    "@types/chrome" "^0.1.40"
+    "@types/chrome" "^0.3.7"
 
-"@ecadlabs/beacon-ui@4.8.5-ecad":
-  version "4.8.5-ecad"
-  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-ui/-/beacon-ui-4.8.5-ecad.tgz#c216c454747643a395767fda9deb24fac90c255f"
-  integrity sha512-kj2jLq8rcGmSe3/zqlBjWh3Dm5A64Hr1h4C16F3lcOWQO0EMlVgLSsPHLP8++GitaoYsJJZFav0yY4a1hPWSLA==
+"@ecadlabs/beacon-ui@4.9.0-ecad":
+  version "4.9.0-ecad"
+  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-ui/-/beacon-ui-4.9.0-ecad.tgz#ddb541997773d9c86f4aad00af4e78099dfea51b"
+  integrity sha512-zmXMG65CnHiYsOKA+vd6T7i00NqE4y22BJP/HUTYrR68VTLV4eP/o0iWppE0HtFAfx/sAukPMm/vl5Mo6XR4kg==
   dependencies:
-    "@ecadlabs/beacon-core" "4.8.5-ecad"
-    "@ecadlabs/beacon-types" "4.8.5-ecad"
-    qrcode "^1.5.3"
-    react "^19.2.5"
-    react-dom "^19.2.5"
+    "@ecadlabs/beacon-core" "4.9.0-ecad"
+    "@ecadlabs/beacon-types" "4.9.0-ecad"
+    qrcode "^1.5.4"
+    react "^19.3.1"
+    react-dom "^19.3.1"
   optionalDependencies:
-    "@rollup/rollup-darwin-arm64" "4.60.2"
-    "@rollup/rollup-linux-x64-gnu" "4.60.2"
+    "@rollup/rollup-darwin-arm64" "4.68.7"
+    "@rollup/rollup-linux-x64-gnu" "4.68.7"
 
-"@ecadlabs/beacon-utils@4.8.5-ecad":
-  version "4.8.5-ecad"
-  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-utils/-/beacon-utils-4.8.5-ecad.tgz#df627cd87ec9ac024cc7788c64a6994ab7287349"
-  integrity sha512-j5WsooVUSm1KrJpaWCSqvp8uRlFZM4drYgogXuvVlSAYNi8atuCjyCxqduC0yCbiiCBQd0zZV2aWmj/7XdVuoA==
+"@ecadlabs/beacon-utils@4.9.0-ecad":
+  version "4.9.0-ecad"
+  resolved "https://registry.yarnpkg.com/@ecadlabs/beacon-utils/-/beacon-utils-4.9.0-ecad.tgz#15df08f9b290d81a1ca5cd7f0e3eb28b0ffe96c0"
+  integrity sha512-LA8txuaw3LcxTD2LqJ9lr6gYLFSND/FUJ/nPzHq7U37f9XJlt/+tc4UqV5CklgAUv7KXsEBCuWDnAPz9MHEbSg==
   dependencies:
     "@stablelib/blake2b" "^2.0.1"
     "@stablelib/bytes" "^2.0.1"
-    "@stablelib/ed25519" "^2.1.0"
+    "@stablelib/ed25519" "^2.1.1"
     "@stablelib/nacl" "^2.0.1"
     "@stablelib/random" "^2.0.1"
     "@stablelib/utf8" "^2.1.0"
@@ -2487,6 +2489,11 @@
   resolved "https://registry.yarnpkg.com/@noble/ciphers/-/ciphers-1.2.1.tgz#3812b72c057a28b44ff0ad4aff5ca846e5b9cdc9"
   integrity sha512-rONPWMC7PeExE077uLE4oqWrZ1IvAfz3oH9LibVAcVCopJiA9R62uavnbEzdkVmJYI6M6Zgkbeb07+tWjlq2XA==
 
+"@noble/ciphers@2.4.0":
+  version "2.4.0"
+  resolved "https://registry.yarnpkg.com/@noble/ciphers/-/ciphers-2.4.0.tgz#04cf9e0f1cd3d521e8e5ca92dc0c02238180f676"
+  integrity sha512-AnjFn0Jv92laAkvMrghlFZq4qQCIN/4DxFV/eooqtC2YTjB7kBeLMS2T9KJX4Dn+ZVXLOwK0lSgqDtx9gvxtiw==
+
 "@noble/curves@1.8.0":
   version "1.8.0"
   resolved "https://registry.yarnpkg.com/@noble/curves/-/curves-1.8.0.tgz#fe035a23959e6aeadf695851b51a87465b5ba8f7"
@@ -2501,6 +2508,13 @@
   dependencies:
     "@noble/hashes" "1.7.1"
 
+"@noble/curves@2.4.0":
+  version "2.4.0"
+  resolved "https://registry.yarnpkg.com/@noble/curves/-/curves-2.4.0.tgz#367c869bfd790c3a2248152562f255b5f8898b74"
+  integrity sha512-P4/62zrgfH33CneE3Dn4WhJVA22YUU0eR51wKIan4NVRvwsA0YnPTwWGpNbpuacSujmSFLvyzpyuR30+fbq2Ew==
+  dependencies:
+    "@noble/hashes" "2.4.0"
+
 "@noble/hashes@1.7.0":
   version "1.7.0"
   resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-1.7.0.tgz#5d9e33af2c7d04fee35de1519b80c958b2e35e39"
@@ -2511,10 +2525,24 @@
   resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-1.7.1.tgz#5738f6d765710921e7a751e00c20ae091ed8db0f"
   integrity sha512-B8XBPsn4vT/KJAGqDzbwztd+6Yte3P4V7iafm24bxgDe/mlRuK6xmWPuCNrKt2vDafZ8MfJLlchDG/vYafQEjQ==
 
+"@noble/hashes@2.4.0":
+  version "2.4.0"
+  resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-2.4.0.tgz#e6a3e98edbed3c8659b28bb8f9b18ca02ec8ea4b"
+  integrity sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==
+
 "@noble/hashes@^1.2.0":
   version "1.3.2"
   resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-1.3.2.tgz#6f26dbc8fbc7205873ce3cee2f690eba0d421b39"
   integrity sha512-MVC8EAQp7MvEcm30KWENFjgR+Mkmf+D189XJTkFIlwohU5hcBbn1ZkKq7KVTi2Hme3PMGF390DaL52beVrIihQ==
+
+"@noble/post-quantum@0.7.1":
+  version "0.7.1"
+  resolved "https://registry.yarnpkg.com/@noble/post-quantum/-/post-quantum-0.7.1.tgz#b57156fab2b4661f965d3d2d9776a7dbd1310ff8"
+  integrity sha512-+P9981IiAnVh+rmcubozzVwrEy3XsN/tMhTnvsjV9VDaYpOnNCqWqKo2FLWxbu92YHfjGIlE5XnW175UK+ln+Q==
+  dependencies:
+    "@noble/ciphers" "2.4.0"
+    "@noble/curves" "2.4.0"
+    "@noble/hashes" "2.4.0"
 
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
@@ -2758,20 +2786,27 @@
     estree-walker "^1.0.1"
     picomatch "^2.2.2"
 
-"@rollup/rollup-darwin-arm64@4.60.2":
-  version "4.60.2"
-  resolved "https://registry.yarnpkg.com/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.60.2.tgz#3b8463e03ba2a393453fea70e7d907379c27b649"
-  integrity sha512-UwRE7CGpvSVEQS8gUMBe1uADWjNnVgP3Iusyda1nSRwNDCsRjnGc7w6El6WLQsXmZTbLZx9cecegumcitNfpmA==
+"@rollup/rollup-darwin-arm64@4.68.7":
+  version "4.68.7"
+  resolved "https://registry.yarnpkg.com/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.68.7.tgz#9000cc2aa2ea1b7f52da44adefec65e308c5fa47"
+  integrity sha512-Lgu2AV7jbOTNNhkQ/OurNm7Snqu1Ux/3y7k8q47fbpPa3q63aIzKKp1xFzax5KH4pcdUzbnX/riuFsxKflsF+g==
 
-"@rollup/rollup-linux-x64-gnu@4.60.2":
-  version "4.60.2"
-  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.60.2.tgz#6aa8302fa45fd3cbbc510ccd223c9c37bf67e53f"
-  integrity sha512-UQjrkIdWrKI626Du8lCQ6MJp/6V1LAo2bOK9OTu4mSn8GGXIkPXk/Vsp4bLHCd9Z9Iz2OTEaokUE90VweJgIYQ==
+"@rollup/rollup-linux-x64-gnu@4.68.7":
+  version "4.68.7"
+  resolved "https://registry.yarnpkg.com/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.68.7.tgz#ae4abf262351bb7680417d5840eb59fac9e3cf0d"
+  integrity sha512-rsTjTf5HAm6F4sI6uUfJf2pc+7AWBKxgc2RveGvwB2OvVa1GezSSCDD1rtXPuFhcg3itPv7iHgcZsq/RwWvJ4Q==
 
 "@rushstack/eslint-patch@^1.1.0", "@rushstack/eslint-patch@^1.1.3":
   version "1.3.3"
   resolved "https://registry.yarnpkg.com/@rushstack/eslint-patch/-/eslint-patch-1.3.3.tgz#16ab6c727d8c2020a5b6e4a176a243ecd88d8d69"
   integrity sha512-0xd7qez0AQ+MbHatZTlI1gu5vkG8r7MYRUJAHPAHJBmGLs16zpkrpAVLvjQKQOqaXPDUBwOiJzNc00znHSCVBw==
+
+"@scure/bip39@2.4.0":
+  version "2.4.0"
+  resolved "https://registry.yarnpkg.com/@scure/bip39/-/bip39-2.4.0.tgz#7b19a76d4dd2f4591c07b446a0f9695f9b1d9545"
+  integrity sha512-82dxFbZUYboyOf0AXiydsQrFQ5Q4h9mX+O2UkE91ROYmsc0BKMGZLwDmy96Jpa2+vrtoxomjUhy1RPIgH/r2nA==
+  dependencies:
+    "@noble/hashes" "2.4.0"
 
 "@sentry-internal/tracing@7.68.0":
   version "7.68.0"
@@ -2936,13 +2971,13 @@
     "@stablelib/sha512" "^1.0.1"
     "@stablelib/wipe" "^1.0.1"
 
-"@stablelib/ed25519@^2.1.0":
-  version "2.1.0"
-  resolved "https://registry.yarnpkg.com/@stablelib/ed25519/-/ed25519-2.1.0.tgz#29f7f540fc2cc4a5f3d623c4b5b8300519c0a3eb"
-  integrity sha512-8GLWoJur9nJiErABKHs5MjceSiYJJ2n8QP9k8Q5x6GWU2y5oAQ6qzPh8kCgQy5aHlUxcmRA1frQ5Gu2bHoIDPw==
+"@stablelib/ed25519@^2.1.1":
+  version "2.1.2"
+  resolved "https://registry.yarnpkg.com/@stablelib/ed25519/-/ed25519-2.1.2.tgz#9a41a023999e902904f134c1d40b011bed164aec"
+  integrity sha512-nOPJOENrRqvdxfZc+33c6ybcflRlHHj63825CjEiMQexLavJayj0o8Rde8FuS8whwKQEy8iZtPBPBvoPSN78qw==
   dependencies:
     "@stablelib/random" "^2.0.1"
-    "@stablelib/sha512" "^2.0.1"
+    "@stablelib/sha512" "^2.0.3"
     "@stablelib/wipe" "^2.0.1"
 
 "@stablelib/hash@^1.0.1":
@@ -3079,10 +3114,10 @@
     "@stablelib/hash" "^1.0.1"
     "@stablelib/wipe" "^1.0.1"
 
-"@stablelib/sha512@^2.0.1":
-  version "2.0.1"
-  resolved "https://registry.yarnpkg.com/@stablelib/sha512/-/sha512-2.0.1.tgz#a9411c9db9a7a88ec42b91da9e604e8d7f7967eb"
-  integrity sha512-DUNe5cbnoH3sSIN+MG04RvTCLXtkbyy/SnQxiNO+GgF/KSXkkUSlF6mUVvCUdZBZ2X3NgogR+tAvaRSn8wxnLw==
+"@stablelib/sha512@^2.0.3":
+  version "2.0.3"
+  resolved "https://registry.yarnpkg.com/@stablelib/sha512/-/sha512-2.0.3.tgz#dbaf161d2abd94ec0092868ca5950d340475923f"
+  integrity sha512-sG3nsxCXHQb/YU/7nOFZUsks8x+2OLOfcVQY4A5DgzZ/mrF5af6c77xSRmV9hnnMe6tHgy/o5NWIOVuE0A9Ryw==
   dependencies:
     "@stablelib/binary" "^2.0.1"
     "@stablelib/hash" "^2.0.0"
@@ -3263,21 +3298,23 @@
     "@svgr/plugin-svgo" "^5.5.0"
     loader-utils "^2.0.0"
 
-"@taquito/beacon-wallet@17.3.0":
-  version "17.3.0"
-  resolved "https://registry.yarnpkg.com/@taquito/beacon-wallet/-/beacon-wallet-17.3.0.tgz#007a9dd82e47f44c9ecf5fe9fdefdd6371ea0c23"
-  integrity sha512-uUJWK3ieW4affaka3j6dWzqNTmvBkoOmDp/byzJhRoMBx6uwMcul/akyneqNkD5dQLe4vj3Hkh2S73cpl1G0xw==
+"@taquito/beacon-wallet@25.2.0":
+  version "25.2.0"
+  resolved "https://registry.yarnpkg.com/@taquito/beacon-wallet/-/beacon-wallet-25.2.0.tgz#29fabf658e7455e8360520b7d120275b897ba045"
+  integrity sha512-4khQO16s/x//7uhj7FNpfhKPhspRImtO8NH6cCaQ/0lE/7o6NoJuRpVGNV6UEjaNEj4Xi40mOO52pS9OObxm/g==
   dependencies:
-    "@airgap/beacon-dapp" "4.0.6"
-    "@taquito/core" "^17.3.0"
-    "@taquito/taquito" "^17.3.0"
+    "@ecadlabs/beacon-dapp" "4.9.0-ecad"
+    "@ecadlabs/beacon-types" "4.9.0-ecad"
+    "@taquito/core" "^25.2.0"
+    "@taquito/taquito" "^25.2.0"
+    "@taquito/utils" "^25.2.0"
+    "@types/chrome" "0.1.40"
+    "@types/react" "^19.3.0"
 
-"@taquito/core@^17.3.0", "@taquito/core@^17.5.2":
-  version "17.5.2"
-  resolved "https://registry.yarnpkg.com/@taquito/core/-/core-17.5.2.tgz#c99ce4a23355934f5750204b46867bd243fdba8a"
-  integrity sha512-8MrQBg915r/GYSqAYIhx9b51vdrtW68S/5yMCdNvYc6xL5d92wIrXCy6gEkNkIS0kZyTQGfFgfWy6KyJZaIhNw==
-  dependencies:
-    json-stringify-safe "^5.0.1"
+"@taquito/core@^25.2.0":
+  version "25.2.0"
+  resolved "https://registry.yarnpkg.com/@taquito/core/-/core-25.2.0.tgz#7e5e1df170e1aba503f94b4014d0a90761334668"
+  integrity sha512-geiDVWhBRwxxlwAf+4Fm2qBYMx5kC/0XrCwF1E5oYsQDbF1KOT37+jgVY5E4kfMm6fK4qMSl1NKL/6E3hYRI8Q==
 
 "@taquito/http-utils@^15.0.1", "@taquito/http-utils@^15.1.0":
   version "15.1.0"
@@ -3287,13 +3324,12 @@
     "@vespaiach/axios-fetch-adapter" "github:ecadlabs/axios-fetch-adapter"
     axios "^0.26.0"
 
-"@taquito/http-utils@^17.3.0", "@taquito/http-utils@^17.5.2":
-  version "17.5.2"
-  resolved "https://registry.yarnpkg.com/@taquito/http-utils/-/http-utils-17.5.2.tgz#2fa1ac5fd4d2e02603eafe052d27b9c39938d7fc"
-  integrity sha512-DQnjsHsgXELeUl59gdRTXy9U72RTWa27z7h2s4mRuQ5W4EYQRCWGbb5cOlUcZlEmNjcWCuVk+JBbULvgRk6N/g==
+"@taquito/http-utils@^25.2.0":
+  version "25.2.0"
+  resolved "https://registry.yarnpkg.com/@taquito/http-utils/-/http-utils-25.2.0.tgz#327a439d7104cc5f41ff71c6910dbe79cedde73a"
+  integrity sha512-mwVyFjiJRqtMDBNhRwLAGVd0WhH7jvajWAEVKzko0z3SUwbIyUUyX80Vd/3IJ1UxKgpw9kBP+xvXUQBn9wohZA==
   dependencies:
-    "@taquito/core" "^17.5.2"
-    node-fetch "^2.7.0"
+    "@taquito/core" "^25.2.0"
 
 "@taquito/local-forging@^15.0.1", "@taquito/local-forging@^15.1.0":
   version "15.1.0"
@@ -3303,26 +3339,27 @@
     "@taquito/utils" "^15.1.0"
     bignumber.js "^9.1.0"
 
-"@taquito/local-forging@^17.3.0", "@taquito/local-forging@^17.5.2":
-  version "17.5.2"
-  resolved "https://registry.yarnpkg.com/@taquito/local-forging/-/local-forging-17.5.2.tgz#64481358d2421c1363c022203f0d362667ca5d18"
-  integrity sha512-QnywxtnQBRXrZDkNgIn7rSsExcPjCZx+uS0ojgiYGPI/NSUBUMDqvTy8vhuVJZVTw2CvjAFKrQpbjarF8jC5nw==
+"@taquito/local-forging@^25.2.0":
+  version "25.2.0"
+  resolved "https://registry.yarnpkg.com/@taquito/local-forging/-/local-forging-25.2.0.tgz#176dd3b50769f359c2149180427c040eb59a6be6"
+  integrity sha512-oxLecqkAf3euA/6jK9gOBnuhhprTJMKMPJOsMpNc6fr8msgMdJ8YzUwjXIjevWRhJQZYOWEvAPSxohJ1cRiIMw==
   dependencies:
-    "@taquito/core" "^17.5.2"
-    "@taquito/utils" "^17.5.2"
-    bignumber.js "^9.1.2"
+    "@taquito/core" "^25.2.0"
+    "@taquito/rpc" "^25.2.0"
+    "@taquito/utils" "^25.2.0"
+    bignumber.js "^10.0.2"
 
 "@taquito/michel-codec@^15.0.1", "@taquito/michel-codec@^15.1.0":
   version "15.1.0"
   resolved "https://registry.yarnpkg.com/@taquito/michel-codec/-/michel-codec-15.1.0.tgz#b4452757ff02c40b110ec5ecafad1f659e1de4e3"
   integrity sha512-wKucIhs7vhaq5H+YSF2f6Qu9+g+QiEL6MPc5ROpxBrXJTeKSwBOEIpfqcKfkfMuecJyHZJW3glNfkpAVTCgkxg==
 
-"@taquito/michel-codec@^17.3.0", "@taquito/michel-codec@^17.5.2":
-  version "17.5.2"
-  resolved "https://registry.yarnpkg.com/@taquito/michel-codec/-/michel-codec-17.5.2.tgz#63482340c580c18e4baca165f78142d9e71063a5"
-  integrity sha512-E3UgpipaiL+9dHuVpvXy6meRE0n1Nfk/W37gMFjgr4pRZefG7Bd3RtPdMr0tTGipxmAT6TT2r8lDqblW4GhufA==
+"@taquito/michel-codec@^25.2.0":
+  version "25.2.0"
+  resolved "https://registry.yarnpkg.com/@taquito/michel-codec/-/michel-codec-25.2.0.tgz#97349c6bb00543e2253839e2d1b24e25d42ad0a0"
+  integrity sha512-HHjN/tXjtFKekYpN5ff++SojUgH16Dthiw9f8bGleO76H0GW/AU7p+LPPvTBRfFFyOuM/VG+1+kdvrJv/WMkYg==
   dependencies:
-    "@taquito/core" "^17.5.2"
+    "@taquito/core" "^25.2.0"
 
 "@taquito/michelson-encoder@^15.0.1", "@taquito/michelson-encoder@^15.1.0":
   version "15.1.0"
@@ -3334,26 +3371,27 @@
     bignumber.js "^9.1.0"
     fast-json-stable-stringify "^2.1.0"
 
-"@taquito/michelson-encoder@^17.3.0", "@taquito/michelson-encoder@^17.5.2":
-  version "17.5.2"
-  resolved "https://registry.yarnpkg.com/@taquito/michelson-encoder/-/michelson-encoder-17.5.2.tgz#ed97b6b13c18f15af6c703065cbb79d18b1fb6d0"
-  integrity sha512-GrQpAQHUdpYxcuIoDs6Er/UqAhPRu+KCnsCHkwLd/O5LUpQA/+AO+knnKIPvipAJ6ZJ/OP/eU+3fQWF0sQ2R0g==
+"@taquito/michelson-encoder@^25.2.0":
+  version "25.2.0"
+  resolved "https://registry.yarnpkg.com/@taquito/michelson-encoder/-/michelson-encoder-25.2.0.tgz#51a305e96224420414df92639a0d3cca4ccf5e94"
+  integrity sha512-4hjjT7ZcTr9onEVxRFX9hl//ZX7h7l2pQPh6eX4mki9xQYbQA/z1NuZSQRk7im8tskyVqyaAgwOdrJtotRMG2w==
   dependencies:
-    "@taquito/core" "^17.5.2"
-    "@taquito/rpc" "^17.5.2"
-    "@taquito/utils" "^17.5.2"
-    bignumber.js "^9.1.2"
+    "@taquito/core" "^25.2.0"
+    "@taquito/rpc" "^25.2.0"
+    "@taquito/signer" "^25.2.0"
+    "@taquito/utils" "^25.2.0"
+    bignumber.js "^10.0.2"
     fast-json-stable-stringify "^2.1.0"
 
-"@taquito/rpc@17.3.0":
-  version "17.3.0"
-  resolved "https://registry.yarnpkg.com/@taquito/rpc/-/rpc-17.3.0.tgz#8ff9ced6a1e2c41fe303c3d58f48a93b0f6764f6"
-  integrity sha512-xZkTS3BhAe/9Bo8Q7o5LLsMYkv5R+g33gp2Fm/drmpyFmepk1QCj94fEvIUSb/7CcOJxr3dnPXTPh1hpi8zp+w==
+"@taquito/rpc@25.2.0", "@taquito/rpc@^25.2.0":
+  version "25.2.0"
+  resolved "https://registry.yarnpkg.com/@taquito/rpc/-/rpc-25.2.0.tgz#379c32605dd9c47a9b23c3ba06ccd1e09678e25c"
+  integrity sha512-fxUnC0xz9ptgN1ZgS/s6WYCMZDUl8ZbtItwK/olaa7c1xk2v76uojeTyxN1yPUKcqCrwKln6HosyebZxFYNWfg==
   dependencies:
-    "@taquito/core" "^17.3.0"
-    "@taquito/http-utils" "^17.3.0"
-    "@taquito/utils" "^17.3.0"
-    bignumber.js "^9.1.0"
+    "@taquito/core" "^25.2.0"
+    "@taquito/http-utils" "^25.2.0"
+    "@taquito/utils" "^25.2.0"
+    bignumber.js "^10.0.2"
 
 "@taquito/rpc@^15.0.1", "@taquito/rpc@^15.1.0":
   version "15.1.0"
@@ -3363,16 +3401,6 @@
     "@taquito/http-utils" "^15.1.0"
     "@taquito/utils" "^15.1.0"
     bignumber.js "^9.1.0"
-
-"@taquito/rpc@^17.3.0", "@taquito/rpc@^17.5.2":
-  version "17.5.2"
-  resolved "https://registry.yarnpkg.com/@taquito/rpc/-/rpc-17.5.2.tgz#06d2fe708cd6395afc4b665ac87e54b2945cbc9f"
-  integrity sha512-fyS8s+Jj/jaYwGrx/BR7KZgVRPESpI8CdHXuxYJdk5wbMms3d2UmPDXFLyeo3eVXrX75U771qqbU3m+rNK5aBQ==
-  dependencies:
-    "@taquito/core" "^17.5.2"
-    "@taquito/http-utils" "^17.5.2"
-    "@taquito/utils" "^17.5.2"
-    bignumber.js "^9.1.2"
 
 "@taquito/signer@^15.0.1":
   version "15.1.0"
@@ -3393,6 +3421,21 @@
     pbkdf2 "^3.1.2"
     typedarray-to-buffer "^4.0.0"
 
+"@taquito/signer@^25.2.0":
+  version "25.2.0"
+  resolved "https://registry.yarnpkg.com/@taquito/signer/-/signer-25.2.0.tgz#346ab46d30d85a696e67b0f3027b746541b6962a"
+  integrity sha512-xFO1O5SPsQYXSalnxdqqY74UUrELnDEv8rsG/Ub+OB+belU0RJzkuM4MSdaEZjcfSaFxbemUpJnFvluskEirfg==
+  dependencies:
+    "@noble/curves" "2.4.0"
+    "@noble/hashes" "2.4.0"
+    "@noble/post-quantum" "0.7.1"
+    "@scure/bip39" "2.4.0"
+    "@stablelib/nacl" "^2.0.1"
+    "@taquito/core" "^25.2.0"
+    "@taquito/utils" "^25.2.0"
+    "@types/bn.js" "^5.2.0"
+    bn.js "^5.2.5"
+
 "@taquito/taquito@15.0.1":
   version "15.0.1"
   resolved "https://registry.yarnpkg.com/@taquito/taquito/-/taquito-15.0.1.tgz#da8d60e22c06de182bc745e735d7573604034dbd"
@@ -3407,20 +3450,22 @@
     bignumber.js "^9.1.0"
     rxjs "^6.6.3"
 
-"@taquito/taquito@17.3.0":
-  version "17.3.0"
-  resolved "https://registry.yarnpkg.com/@taquito/taquito/-/taquito-17.3.0.tgz#7b26e31a6055f7f489235c9bf92633cf912420d9"
-  integrity sha512-AODy23a398LWx2k7gIFxHrJHe8BzLsvxCBR9eTIOH1qhhCiKf9oEEJR6Ymj9rAXnp3RoZRt/orQ7ylqB0NrXnA==
+"@taquito/taquito@25.2.0", "@taquito/taquito@^25.2.0":
+  version "25.2.0"
+  resolved "https://registry.yarnpkg.com/@taquito/taquito/-/taquito-25.2.0.tgz#2a944d7be333428e677f6a6ef3837d6f06fdc8eb"
+  integrity sha512-oPTBeNaDdBByzkMtY0XQV+3osm3urnEFIF2N6nqwC8U2H1yVVKIkdXvPM99XhtVGkyltl2vVGBOyMb+8dAnU0Q==
   dependencies:
-    "@taquito/core" "^17.3.0"
-    "@taquito/http-utils" "^17.3.0"
-    "@taquito/local-forging" "^17.3.0"
-    "@taquito/michel-codec" "^17.3.0"
-    "@taquito/michelson-encoder" "^17.3.0"
-    "@taquito/rpc" "^17.3.0"
-    "@taquito/utils" "^17.3.0"
-    bignumber.js "^9.1.0"
-    rxjs "^7.8.1"
+    "@noble/hashes" "2.4.0"
+    "@taquito/core" "^25.2.0"
+    "@taquito/http-utils" "^25.2.0"
+    "@taquito/local-forging" "^25.2.0"
+    "@taquito/michel-codec" "^25.2.0"
+    "@taquito/michelson-encoder" "^25.2.0"
+    "@taquito/rpc" "^25.2.0"
+    "@taquito/signer" "^25.2.0"
+    "@taquito/utils" "^25.2.0"
+    bignumber.js "^10.0.2"
+    rxjs "^7.8.2"
 
 "@taquito/taquito@^15.0.1", "@taquito/taquito@^15.1.0":
   version "15.1.0"
@@ -3435,21 +3480,6 @@
     "@taquito/utils" "^15.1.0"
     bignumber.js "^9.1.0"
     rxjs "^6.6.3"
-
-"@taquito/taquito@^17.3.0":
-  version "17.5.2"
-  resolved "https://registry.yarnpkg.com/@taquito/taquito/-/taquito-17.5.2.tgz#44849466b0e6127f7cd75be6452f807a2e8e509f"
-  integrity sha512-aYsyV482oQeiIz5z7mHPS5bnxMfZw3ju99EOvBZOlVxFjw5ZhuGTz1q+gjgdyUvOLAUM7890lTla41pi6Ehb9g==
-  dependencies:
-    "@taquito/core" "^17.5.2"
-    "@taquito/http-utils" "^17.5.2"
-    "@taquito/local-forging" "^17.5.2"
-    "@taquito/michel-codec" "^17.5.2"
-    "@taquito/michelson-encoder" "^17.5.2"
-    "@taquito/rpc" "^17.5.2"
-    "@taquito/utils" "^17.5.2"
-    bignumber.js "^9.1.2"
-    rxjs "^7.8.1"
 
 "@taquito/utils@^15.0.1", "@taquito/utils@^15.1.0":
   version "15.1.0"
@@ -3466,21 +3496,17 @@
     elliptic "^6.5.4"
     typedarray-to-buffer "^4.0.0"
 
-"@taquito/utils@^17.3.0", "@taquito/utils@^17.5.2":
-  version "17.5.2"
-  resolved "https://registry.yarnpkg.com/@taquito/utils/-/utils-17.5.2.tgz#9a1305dc06843963f7b542b5598b9c206bebaf82"
-  integrity sha512-gtdQzInxbmylKHDAjUIW0npYWYUAyDwhPsFXdF/r7juM6g+qxB7WFbt7vZAYlA4gwwHxPSehehvBkHvEPQ3UWQ==
+"@taquito/utils@^25.2.0":
+  version "25.2.0"
+  resolved "https://registry.yarnpkg.com/@taquito/utils/-/utils-25.2.0.tgz#eb670ebc9ac67061d81aee4af2d7496eadf9ec05"
+  integrity sha512-SZ+EJJuFJ6YDTiTfNVBPeLgMSdCZpuy+SZ62pJJTe2EEc2i+v+REXfMeGSu7iv8TEuRXkjmePthWu5yB9BV6ZQ==
   dependencies:
-    "@stablelib/blake2b" "^1.0.1"
-    "@stablelib/ed25519" "^1.0.3"
-    "@taquito/core" "^17.5.2"
-    "@types/bs58check" "^2.1.0"
-    bignumber.js "^9.1.2"
-    blakejs "^1.2.1"
-    bs58check "^3.0.1"
-    buffer "^6.0.3"
-    elliptic "^6.5.4"
-    typedarray-to-buffer "^4.0.0"
+    "@noble/curves" "2.4.0"
+    "@noble/hashes" "2.4.0"
+    "@noble/post-quantum" "0.7.1"
+    "@taquito/core" "^25.2.0"
+    bignumber.js "^10.0.2"
+    bs58check "^4.0.0"
 
 "@temple-wallet/dapp@^8.0.0":
   version "8.0.0"
@@ -3619,6 +3645,13 @@
   dependencies:
     "@types/node" "*"
 
+"@types/bn.js@^5.2.0":
+  version "5.2.0"
+  resolved "https://registry.yarnpkg.com/@types/bn.js/-/bn.js-5.2.0.tgz#4349b9710e98f9ab3cdc50f1c5e4dcbd8ef29c80"
+  integrity sha512-DLbJ1BPqxvQhIGbeu8VbUC1DiAiahHtAYvA0ZEAa4P31F7IaArc8z3C3BRQdWX4mtLQuABG4yzp76ZrS02Ui1Q==
+  dependencies:
+    "@types/node" "*"
+
 "@types/body-parser@*":
   version "1.19.2"
   resolved "https://registry.yarnpkg.com/@types/body-parser/-/body-parser-1.19.2.tgz#aea2059e28b7658639081347ac4fab3de166e6f0"
@@ -3641,12 +3674,19 @@
   dependencies:
     "@types/node" "*"
 
-"@types/chrome@^0.1.40":
-  version "0.1.43"
-  resolved "https://registry.yarnpkg.com/@types/chrome/-/chrome-0.1.43.tgz#183d5e5c77d2a869bd24190d8944be8552a73f4e"
-  integrity sha512-ukH/HhmR6ht+UTX3PLUWJxgJ/RQcK2Foj4lBzsF24SIWsXgqhGuXqjd8FFuwioPP7d/JUKLM4g8GZxw3F4HTcA==
+"@types/chrome@0.1.40":
+  version "0.1.40"
+  resolved "https://registry.yarnpkg.com/@types/chrome/-/chrome-0.1.40.tgz#9d863d37e53d560d8d08a09e29862f8e2d421cdb"
+  integrity sha512-UnfyRAe8ORu9HSuTH0EqyOEUin3JrWW9Nl/gDXezNfTUrfIoxw+WRZgKOxGz0t5BnjbfXBnS2eCYfW2PxH1wcA==
   dependencies:
     "@types/filesystem" "*"
+    "@types/har-format" "*"
+
+"@types/chrome@^0.3.7":
+  version "0.3.10"
+  resolved "https://registry.yarnpkg.com/@types/chrome/-/chrome-0.3.10.tgz#b7e037fb0a8552eb8bc9307e6eb5280b8ad36739"
+  integrity sha512-hDbSZEGS5M89m2NiUliZNYjaLE9f2cKuJnjlk3gVMwtvTNvPA3xm3K8t0Pa6V5X9xsrvqJz3A5lGqUdaccoslw==
+  dependencies:
     "@types/har-format" "*"
 
 "@types/connect-history-api-fallback@^1.3.5":
@@ -3986,6 +4026,13 @@
     "@types/prop-types" "*"
     "@types/scheduler" "*"
     csstype "^3.0.2"
+
+"@types/react@^19.3.0":
+  version "19.3.3"
+  resolved "https://registry.yarnpkg.com/@types/react/-/react-19.3.3.tgz#eba04bdeb1862d66507c2b49ee23ab71d554cb04"
+  integrity sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==
+  dependencies:
+    csstype "^3.2.2"
 
 "@types/recharts@^1.8.23":
   version "1.8.24"
@@ -5226,11 +5273,6 @@ base-x@^3.0.2:
   dependencies:
     safe-buffer "^5.0.1"
 
-base-x@^4.0.0:
-  version "4.0.1"
-  resolved "https://registry.yarnpkg.com/base-x/-/base-x-4.0.1.tgz#817fb7b57143c501f649805cb247617ad016a885"
-  integrity sha512-uAZ8x6r6S3aUM9rbHGVOIsR15U/ZSc82b3ymnCPsT45Gk1DDvhDPdIgB5MrhirZWt+5K0EEPQH985kNqZgNPFw==
-
 base-x@^5.0.0:
   version "5.0.1"
   resolved "https://registry.yarnpkg.com/base-x/-/base-x-5.0.1.tgz#16bf35254be1df8aca15e36b7c1dda74b2aa6b03"
@@ -5279,10 +5321,10 @@ big.js@^5.2.2:
   resolved "https://registry.yarnpkg.com/big.js/-/big.js-5.2.2.tgz#65f0af382f578bcdc742bd9c281e9cb2d7768328"
   integrity sha512-vyL2OymJxmarO8gxMr0mhChsO9QGwhynfuu4+MHTAW6czfq9humCB7rKpUjDd9YUiDPU4mzpyupFSvOClAwbmQ==
 
-bignumber.js@9.3.1, bignumber.js@^9.1.0, bignumber.js@^9.1.2:
-  version "9.3.1"
-  resolved "https://registry.yarnpkg.com/bignumber.js/-/bignumber.js-9.3.1.tgz#759c5aaddf2ffdc4f154f7b493e1c8770f88c4d7"
-  integrity sha512-Ko0uX15oIUS7wJ3Rb30Fs6SkVbLmPBAKdlm7q9+ak9bbIeFf0MwuBsQV6z7+X768/cHsfg+WlysDWJcmthjsjQ==
+bignumber.js@10.0.2, bignumber.js@^10.0.2, bignumber.js@^9.1.0:
+  version "10.0.2"
+  resolved "https://registry.yarnpkg.com/bignumber.js/-/bignumber.js-10.0.2.tgz#19087206c0630074023619230be46727b09c1c0f"
+  integrity sha512-E8Wp9O06QA6lneJ4aRUXKYf/1GIomqUEmUMwtIOMtDxf1U52ffJY+y7JBk/8wRafA8qOIqLnXQGqonYXZdBnFQ==
 
 binary-extensions@^2.0.0:
   version "2.2.0"
@@ -5336,7 +5378,7 @@ bn.js@^5.0.0, bn.js@^5.1.1:
   resolved "https://registry.yarnpkg.com/bn.js/-/bn.js-5.2.1.tgz#0bc527a6a0d18d0aa8d5b0538ce4a77dccfa7b70"
   integrity sha512-eXRvHzWyYPBuB4NBy0cmYQjGitUrtqwbvlzP3G6VFnNRbsZQIxQ10PbKKHt8gZ/HW/D/747aDl+QkDqg3KQLMQ==
 
-bn.js@^5.2.1:
+bn.js@^5.2.1, bn.js@^5.2.5:
   version "5.2.5"
   resolved "https://registry.yarnpkg.com/bn.js/-/bn.js-5.2.5.tgz#e81ce41cf25e6f0cd1e05f20a9db8c18405e375f"
   integrity sha512-Vq886eXykuP5E6HcKSSStP3bJgrE6In5WKxVUvJ8XGpWWYs2xZHWqUwzCtGgEtBcxyd57KBFDPFoUfNzdaHCNg==
@@ -5396,7 +5438,7 @@ braces@^3.0.2, braces@~3.0.2:
   dependencies:
     fill-range "^7.0.1"
 
-broadcast-channel@^7.3.0:
+broadcast-channel@^7.4.0:
   version "7.4.0"
   resolved "https://registry.yarnpkg.com/broadcast-channel/-/broadcast-channel-7.4.0.tgz#19f6346865833e3013a6a41200a47926fc0c95cd"
   integrity sha512-Oe0EdXTN+BjH0QatATL1tnK0Qs9aKMSML59nYKOJ8Jk6IMT9Y2O+bJGU6MEA9tD7onvj5HnrwQf8fCzXEBcbDQ==
@@ -5494,13 +5536,6 @@ bs58@^4.0.0:
   dependencies:
     base-x "^3.0.2"
 
-bs58@^5.0.0:
-  version "5.0.0"
-  resolved "https://registry.yarnpkg.com/bs58/-/bs58-5.0.0.tgz#865575b4d13c09ea2a84622df6c8cbeb54ffc279"
-  integrity sha512-r+ihvQJvahgYT50JD05dyJNKlmmSlMoOGwn1lCcEzanPglg7TxYjioQUYehQ9mAR/+hOSd2jRc/Z2y5UxBymvQ==
-  dependencies:
-    base-x "^4.0.0"
-
 bs58@^6.0.0:
   version "6.0.0"
   resolved "https://registry.yarnpkg.com/bs58/-/bs58-6.0.0.tgz#a2cda0130558535dd281a2f8697df79caaf425d8"
@@ -5508,7 +5543,7 @@ bs58@^6.0.0:
   dependencies:
     base-x "^5.0.0"
 
-bs58check@4.0.0:
+bs58check@4.0.0, bs58check@^4.0.0:
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/bs58check/-/bs58check-4.0.0.tgz#46cda52a5713b7542dcb78ec2efdf78f5bf1d23c"
   integrity sha512-FsGDOnFg9aVI9erdriULkd/JjEWONV/lQE5aYziB5PoBsXRind56lh8doIZIc9X4HoxT5x4bLjMWN1/NB8Zp5g==
@@ -5524,14 +5559,6 @@ bs58check@^2.1.2:
     bs58 "^4.0.0"
     create-hash "^1.1.0"
     safe-buffer "^5.1.2"
-
-bs58check@^3.0.1:
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/bs58check/-/bs58check-3.0.1.tgz#2094d13720a28593de1cba1d8c4e48602fdd841c"
-  integrity sha512-hjuuJvoWEybo7Hn/0xOrczQKKEKD63WguEjlhLExYs2wUBcebDC1jDNK17eEAD2lYfw82d5ASC1d7K3SWszjaQ==
-  dependencies:
-    "@noble/hashes" "^1.2.0"
-    bs58 "^5.0.0"
 
 bser@2.1.1:
   version "2.1.1"
@@ -6399,6 +6426,11 @@ csstype@^3.0.2:
   version "3.1.2"
   resolved "https://registry.yarnpkg.com/csstype/-/csstype-3.1.2.tgz#1d4bf9d572f11c14031f0436e1c10bc1f571f50b"
   integrity sha512-I7K1Uu0MBPzaFKg4nI5Q7Vs2t+3gWWW648spaF+Rg7pI9ds18Ugn+lvg4SHczUdKlHI5LWBXyqfS8+DufyBsgQ==
+
+csstype@^3.2.2:
+  version "3.2.4"
+  resolved "https://registry.yarnpkg.com/csstype/-/csstype-3.2.4.tgz#e3c565add00793c36f089cc14b70d04d784daa19"
+  integrity sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==
 
 cypress-plugin-snapshots@^1.4.4:
   version "1.4.4"
@@ -10207,7 +10239,7 @@ json-stable-stringify-without-jsonify@^1.0.1:
   resolved "https://registry.yarnpkg.com/json-stable-stringify-without-jsonify/-/json-stable-stringify-without-jsonify-1.0.1.tgz#9db7b59496ad3f3cfef30a75142d2d930ad72651"
   integrity sha512-Bdboy+l7tA3OGW6FjyFHWkP5LuByj1Tk33Ljyq0axyzdk9//JSi2u3fP1QSmd1KNwq6VOKYGlAu87CisVir6Pw==
 
-json-stringify-safe@^5.0.1, json-stringify-safe@~5.0.1:
+json-stringify-safe@~5.0.1:
   version "5.0.1"
   resolved "https://registry.yarnpkg.com/json-stringify-safe/-/json-stringify-safe-5.0.1.tgz#1296a2d58fd45f19a0f6ce01d65701e2c735b6eb"
   integrity sha512-ZClg6AaYvamvYEE82d3Iyd3vSSIjQ+odgjaTzRuO3s7toCdFKczob2i0zCh7JE8kWn17yvAWhUVxvqGwUalsRA==
@@ -10880,13 +10912,6 @@ node-fetch-native@^1.6.7:
   version "1.6.7"
   resolved "https://registry.yarnpkg.com/node-fetch-native/-/node-fetch-native-1.6.7.tgz#9d09ca63066cc48423211ed4caf5d70075d76a71"
   integrity sha512-g9yhqoedzIUm0nTnTqAQvueMPVOuIY16bqgAJJC8XOOubYFNwz6IER9qs0Gq2Xd0+CecCKFjtdDTMA4u4xG06Q==
-
-node-fetch@^2.7.0:
-  version "2.7.0"
-  resolved "https://registry.yarnpkg.com/node-fetch/-/node-fetch-2.7.0.tgz#d0f0fa6e3e2dc1d27efcd8ad99d550bda94d187d"
-  integrity sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A==
-  dependencies:
-    whatwg-url "^5.0.0"
 
 node-forge@^1:
   version "1.3.1"
@@ -12204,7 +12229,7 @@ q@^1.1.2:
   resolved "https://registry.yarnpkg.com/q/-/q-1.5.1.tgz#7e32f75b41381291d04611f1bf14109ac00651d7"
   integrity sha512-kV/CThkXo6xyFEZUugw/+pIOywXcDbFYgSct5cT3gqlbkBE1SJdwy6UQoZvodiWF/ckQLZyDE/Bu1M6gVu5lVw==
 
-qrcode@^1.5.3:
+qrcode@^1.5.4:
   version "1.5.4"
   resolved "https://registry.yarnpkg.com/qrcode/-/qrcode-1.5.4.tgz#5cb81d86eb57c675febb08cf007fff963405da88"
   integrity sha512-1ca71Zgiu6ORjHqFBDpnSMTR2ReToX4l1Au1VFLyVeBTFavzQnv5JxMFr3ukHVKpSrSA2MCk0lNJSykjUfz7Zg==
@@ -12392,12 +12417,12 @@ react-dom@^18.1.0:
     loose-envify "^1.1.0"
     scheduler "^0.23.0"
 
-react-dom@^19.2.5:
-  version "19.2.8"
-  resolved "https://registry.yarnpkg.com/react-dom/-/react-dom-19.2.8.tgz#3b46b9eeda877cdff2cf13d2770fff4ae36c2ec2"
-  integrity sha512-rVprimfGBG3DR+Tq0IQG2DT5PxKth1WIGDmj5yPmlzr4YBe7uyE+Du4oVqTDXZSHGGGXRtTJEGSSePyQCMBglQ==
+react-dom@^19.3.1:
+  version "19.3.1"
+  resolved "https://registry.yarnpkg.com/react-dom/-/react-dom-19.3.1.tgz#b384c53cfcbe9c2a5d09d863b98455de9d68afe2"
+  integrity sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==
   dependencies:
-    scheduler "^0.27.0"
+    scheduler "^0.28.0"
 
 react-error-overlay@^6.0.11:
   version "6.0.11"
@@ -12636,10 +12661,10 @@ react@^18.1.0:
   dependencies:
     loose-envify "^1.1.0"
 
-react@^19.2.5:
-  version "19.2.8"
-  resolved "https://registry.yarnpkg.com/react/-/react-19.2.8.tgz#a80663dbb58d69c6fe3fd291d3cb324e8a7dff2d"
-  integrity sha512-PWaYA1L/q9u2u7xYQi+Y3L3Yfnie7XyLeaJICV1MGD6LprsBxcAqGjYyr0eY3p+QdsA+x/Irkt4Qif8D63+Sbw==
+react@^19.3.1:
+  version "19.3.1"
+  resolved "https://registry.yarnpkg.com/react/-/react-19.3.1.tgz#26e9523fc36ea06be5050ebb780249a133260ad7"
+  integrity sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==
 
 read-cache@^1.0.0:
   version "1.0.0"
@@ -12998,7 +13023,7 @@ rxjs@^7.5.1:
   dependencies:
     tslib "^2.1.0"
 
-rxjs@^7.8.1:
+rxjs@^7.8.2:
   version "7.8.2"
   resolved "https://registry.yarnpkg.com/rxjs/-/rxjs-7.8.2.tgz#955bc473ed8af11a002a2be52071bf475638607b"
   integrity sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==
@@ -13092,10 +13117,10 @@ scheduler@^0.23.0:
   dependencies:
     loose-envify "^1.1.0"
 
-scheduler@^0.27.0:
-  version "0.27.0"
-  resolved "https://registry.yarnpkg.com/scheduler/-/scheduler-0.27.0.tgz#0c4ef82d67d1e5c1e359e8fc76d3a87f045fe5bd"
-  integrity sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q==
+scheduler@^0.28.0:
+  version "0.28.0"
+  resolved "https://registry.yarnpkg.com/scheduler/-/scheduler-0.28.0.tgz#03d3ca348aeaf8b7502f64468f217b27523f9695"
+  integrity sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==
 
 schema-utils@2.7.0:
   version "2.7.0"
@@ -14066,11 +14091,6 @@ tr46@^2.1.0:
   dependencies:
     punycode "^2.1.1"
 
-tr46@~0.0.3:
-  version "0.0.3"
-  resolved "https://registry.yarnpkg.com/tr46/-/tr46-0.0.3.tgz#8184fd347dac9cdc185992f3a6622e14b9d9ab6a"
-  integrity sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw==
-
 truncate-utf8-bytes@^1.0.0:
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/truncate-utf8-bytes/-/truncate-utf8-bytes-1.0.2.tgz#405923909592d56f78a5818434b0b78489ca5f2b"
@@ -14595,11 +14615,6 @@ web-vitals@^2.1.4:
   resolved "https://registry.yarnpkg.com/web-vitals/-/web-vitals-2.1.4.tgz#76563175a475a5e835264d373704f9dde718290c"
   integrity sha512-sVWcwhU5mX6crfI5Vd2dC4qchyTqxV8URinzt25XqVh+bHEPGH4C3NPrNionCP7Obx59wrYEbNlw4Z8sjALzZg==
 
-webidl-conversions@^3.0.0:
-  version "3.0.1"
-  resolved "https://registry.yarnpkg.com/webidl-conversions/-/webidl-conversions-3.0.1.tgz#24534275e2a7bc6be7bc86611cc16ae0a5654871"
-  integrity sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ==
-
 webidl-conversions@^4.0.2:
   version "4.0.2"
   resolved "https://registry.yarnpkg.com/webidl-conversions/-/webidl-conversions-4.0.2.tgz#a855980b1f0b6b359ba1d5d9fb39ae941faa63ad"
@@ -14758,14 +14773,6 @@ whatwg-mimetype@^2.3.0:
   version "2.3.0"
   resolved "https://registry.yarnpkg.com/whatwg-mimetype/-/whatwg-mimetype-2.3.0.tgz#3d4b1e0312d2079879f826aff18dbeeca5960fbf"
   integrity sha512-M4yMwr6mAnQz76TbJm914+gPpB/nCwvZbJU28cUD6dR004SAxDLOOSUaB1JDRqLtaOV/vi0IC5lEAGFgrjGv/g==
-
-whatwg-url@^5.0.0:
-  version "5.0.0"
-  resolved "https://registry.yarnpkg.com/whatwg-url/-/whatwg-url-5.0.0.tgz#966454e8765462e37644d3626f6742ce8b70965d"
-  integrity sha512-saE57nupxk6v3HY35+jzBwYa0rKSy0XR8JSxZPwgLr7ys0IBzhGviA1/TUGJLmSVqs8pb9AnvICXEuOHLprYTw==
-  dependencies:
-    tr46 "~0.0.3"
-    webidl-conversions "^3.0.0"
 
 whatwg-url@^7.0.0:
   version "7.1.0"

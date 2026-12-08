@@ -1,10 +1,9 @@
-import { BigNumber } from 'bignumber.js';
-
 import { OpportunityDto } from '@modules/stableswap/dto/opportunity.dto';
 import { Version } from '@modules/stableswap/types';
 import { Typed } from '@shared/decorators';
 import { BlockInfoDto } from '@shared/dto';
 import type { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { LiquidityTokenInfoDto } from './liquidity-token-info.dto';
 import { Categories, LiquidityItem, LiquidityItemResponse, PoolType } from '../interfaces';

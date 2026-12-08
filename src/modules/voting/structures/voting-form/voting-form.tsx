@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 
 import { Token, findDex } from '@quipuswap/sdk';
-import BigNumber from 'bignumber.js';
 import cx from 'classnames';
 import { FormApi } from 'final-form';
 import { Field, FormSpy } from 'react-final-form';
@@ -36,6 +35,7 @@ import { VoteFormValues, Undefined } from '@shared/types';
 import { required, validateMinMax, validateBalance, composeValidators } from '@shared/validators';
 import s from '@styles/CommonContainer.module.scss';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 interface VotingFormProps {
   values: VoteFormValues;

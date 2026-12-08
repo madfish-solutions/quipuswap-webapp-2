@@ -1,7 +1,6 @@
-import BigNumber from 'bignumber.js';
-
 import { BlockInfoWrap, Nullable, RawToken, Token } from '@shared/types';
 import { ActiveStatus } from '@shared/types/active-statuts-enum';
+import BigNumber from 'bignumber.js';
 
 import { FarmVersion } from './farm-version.enum';
 

@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { USD_DECIMALS } from '@config/constants';
+import BigNumber from 'bignumber.js';
 
 import { placeDecimals } from './place-decimals';
 

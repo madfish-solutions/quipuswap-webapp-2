@@ -1,13 +1,12 @@
 import { useCallback } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { BlockchainYouvesFarmingApi } from '@modules/farming/api/blockchain/youves-farming.api';
 import { YouvesFarmingItemWithBalances } from '@modules/farming/pages/youves-item/types';
 import { useRootStore } from '@providers/root-store-provider';
 import { defined } from '@shared/helpers';
 import { amplitudeService } from '@shared/services';
 import { useConfirmOperation, useToasts } from '@shared/utils';
+import { BigNumber } from 'bignumber.js';
 
 const ZERO = 0;
 const ZERO_BN = new BigNumber(ZERO);

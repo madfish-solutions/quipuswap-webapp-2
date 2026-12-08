@@ -1,8 +1,8 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { MichelsonMap } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { isUndefined } from '@shared/helpers';
+import { BigNumber } from 'bignumber.js';
 
 import { MapperConfig } from './mapper-config.type';
 import { mapperFactory } from './mapper.factory';

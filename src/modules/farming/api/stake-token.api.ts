@@ -1,10 +1,10 @@
 import { TezosToolkit } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { withApproveApi } from '@blockchain';
 import { FARMING_REFERRER_CONTRACT } from '@config/config';
 import { FARMING_CONTRACT_ADDRESS } from '@config/environment';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export const stakeTokenApi = async (
   tezos: TezosToolkit,
@@ -15,8 +15,14 @@ export const stakeTokenApi = async (
   bakerAddress: string
 ) => {
   const farmingContract = await tezos.wallet.at(FARMING_CONTRACT_ADDRESS);
-  const farmingParams = farmingContract.methods
-    .deposit(new BigNumber(farmingId), amount, FARMING_REFERRER_CONTRACT, accountPkh, bakerAddress)
+  const farmingParams = farmingContract.methodsObject
+    .deposit({
+      fid: new BigNumber(farmingId),
+      amt: amount,
+      referrer: FARMING_REFERRER_CONTRACT,
+      rewards_receiver: accountPkh,
+      candidate: bakerAddress
+    })
     .toTransferParams();
 
   return await withApproveApi(tezos, FARMING_CONTRACT_ADDRESS, token, accountPkh, amount, [farmingParams]);

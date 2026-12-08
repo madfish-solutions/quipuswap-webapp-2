@@ -1,8 +1,8 @@
-import { BigNumber } from 'bignumber.js';
 import { action, makeObservable, observable } from 'mobx';
 
 import { BaseFilterStore } from '@shared/store';
 import { Nullable, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { filterByDust, filterByPoolType, filterByTokens, sortLiquidityItems } from '../helpers';
 import { PoolTypeOptionEnum } from '../interfaces';

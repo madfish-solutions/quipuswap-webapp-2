@@ -1,7 +1,7 @@
-import { ContractMethod, TezosToolkit, Wallet } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
+import { ContractMethodObject, TezosToolkit, Wallet } from '@taquito/taquito';
 
 import { Standard, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 export const allowContractSpendYourTokens = async (
   tezos: TezosToolkit,
@@ -9,14 +9,14 @@ export const allowContractSpendYourTokens = async (
   spender: string,
   amount: BigNumber.Value,
   owner: string
-): Promise<ContractMethod<Wallet>> => {
+): Promise<ContractMethodObject<Wallet>> => {
   const tokenContract = await tezos.wallet.at(token.contractAddress);
 
   if (token.type === Standard.Fa12) {
-    return tokenContract.methods.approve(spender, amount);
+    return tokenContract.methodsObject.approve({ spender, value: amount });
   }
 
-  return tokenContract.methods.update_operators([
+  return tokenContract.methodsObject.update_operators([
     {
       add_operator: {
         owner,

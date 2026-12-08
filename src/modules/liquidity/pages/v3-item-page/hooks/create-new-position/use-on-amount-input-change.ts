@@ -1,11 +1,10 @@
 import { useCallback, useRef } from 'react';
 
-import BigNumber from 'bignumber.js';
-
 import { useLiquidityV3PoolStore } from '@modules/liquidity/hooks';
 import { CreatePositionFormik } from '@modules/liquidity/types';
 import { getInvertedValue, isExist, stringToBigNumber } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { useCalculateInputAmountValue } from './use-calculate-input-amount-value';
 import { useCurrentTick } from './use-current-tick';

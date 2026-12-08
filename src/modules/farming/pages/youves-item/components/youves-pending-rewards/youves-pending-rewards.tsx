@@ -1,6 +1,5 @@
 import { FC, useContext } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import cx from 'classnames';
 
 import { ColorModes, ColorThemeContext } from '@providers/color-theme-context';
@@ -9,6 +8,7 @@ import { StateCurrencyAmount } from '@shared/components';
 import { GobletIcon } from '@shared/svg';
 import { Nullable } from '@shared/types';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './youves-pending-rewards.module.scss';
 

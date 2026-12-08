@@ -1,12 +1,12 @@
 import { FC } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import { observer } from 'mobx-react-lite';
 
 import { LP_INPUT_KEY } from '@config/constants';
 import { TokenInput } from '@shared/components';
 import { isNull } from '@shared/helpers';
 import { IFormik, Optional } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { useStableLpInputViewModel } from './stable-lp-input.vm';
 import { RemoveLiqFormValues } from '../forms/remove-liq-form/use-remove-liq-form.vm';

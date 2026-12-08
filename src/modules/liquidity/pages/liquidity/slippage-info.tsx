@@ -1,6 +1,5 @@
 import { FC } from 'react';
 
-import BigNumber from 'bignumber.js';
 import { observer } from 'mobx-react-lite';
 
 import { QUIPU_TOKEN, TEZOS_TOKEN } from '@config/tokens';
@@ -10,6 +9,7 @@ import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { Nullable, Token } from '@shared/types';
 import styles from '@styles/CommonContainer.module.scss';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { increaseOrDecreaseBySlippage } from './liquidity-cards/helpers';
 

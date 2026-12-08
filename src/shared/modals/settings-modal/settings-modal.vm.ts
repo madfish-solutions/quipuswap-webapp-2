@@ -1,4 +1,3 @@
-import { BigNumber } from 'bignumber.js';
 import { useFormik } from 'formik';
 import { noop } from 'rxjs';
 import { object as objectSchema } from 'yup';
@@ -16,6 +15,7 @@ import { SettingsModel } from '@shared/store/settings.store';
 import { Undefined } from '@shared/types';
 import { bigNumberSchema } from '@shared/validators';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 enum SettingsFormValues {
   LIQUIDITY_SLIPPAGE = 'LIQUIDITY_SLIPPAGE',

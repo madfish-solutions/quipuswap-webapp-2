@@ -1,4 +1,5 @@
 import { ContractAbstraction, Wallet } from '@taquito/taquito';
+
 import { BigNumber } from 'bignumber.js';
 
 export const getRemoveLiquidityParamsTokenToken = (
@@ -9,5 +10,13 @@ export const getRemoveLiquidityParamsTokenToken = (
   transactionDeadline: string,
   id: BigNumber
 ) => {
-  return contract.methods.divest(id, amountA, amountB, shares, transactionDeadline).toTransferParams();
+  return contract.methodsObject
+    .divest({
+      pair_id: id,
+      min_token_a_out: amountA,
+      min_token_b_out: amountB,
+      shares,
+      deadline: transactionDeadline
+    })
+    .toTransferParams();
 };

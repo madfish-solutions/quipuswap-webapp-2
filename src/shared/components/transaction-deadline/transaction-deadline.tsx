@@ -1,11 +1,10 @@
 import { FC } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { DEFAULT_DEADLINE_MINS } from '@config/constants';
 import { Nullable } from '@shared/types';
 import styles from '@styles/CommonContainer.module.scss';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { DeadlineInput } from '../deadline-input';
 import { Scaffolding } from '../scaffolding';

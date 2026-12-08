@@ -1,4 +1,5 @@
 import { ContractAbstraction, Wallet } from '@taquito/taquito';
+
 import { BigNumber } from 'bignumber.js';
 
 interface ITezTokenStorage {

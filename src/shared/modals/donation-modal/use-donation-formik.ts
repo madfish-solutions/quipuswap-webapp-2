@@ -1,4 +1,3 @@
-import BigNumber from 'bignumber.js';
 import { useFormik } from 'formik';
 import { object as objectSchema } from 'yup';
 
@@ -12,6 +11,7 @@ import { defined, toReal, prepareNumberAsString } from '@shared/helpers';
 import { useConfirmOperation, useToasts } from '@shared/utils';
 import { numberAsStringSchema, makeNumberAsStringTestFn } from '@shared/validators';
 import { useTranslation } from '@translation';
+import BigNumber from 'bignumber.js';
 
 import { DonationFormValues } from './types';
 

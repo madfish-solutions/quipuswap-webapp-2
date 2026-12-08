@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'react';
 
-import { BigNumber } from 'bignumber.js';
 import {
   DexTypeEnum,
   getBestTradeExactInput,
@@ -24,6 +23,7 @@ import {
 import { useTokensLoader } from '@shared/hooks';
 import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { Nullable, Optional, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { useSwapStore } from './use-swap-store';
 import { threeRouteTokenMatches } from '../helpers';

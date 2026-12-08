@@ -1,8 +1,7 @@
 import { FC, FormEvent, ReactNode, useCallback, useEffect, useMemo, useState } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getOnlyDecimals } from './utils';
 import { Input, InputProps } from '../input';

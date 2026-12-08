@@ -1,9 +1,9 @@
 import { MichelsonMap } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { LP_INPUT_KEY } from '@config/constants';
 import { isEmptyString, toAtomic } from '@shared/helpers';
 import { Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getIndexByInputSlug } from './get-input-slug-by-index';
 

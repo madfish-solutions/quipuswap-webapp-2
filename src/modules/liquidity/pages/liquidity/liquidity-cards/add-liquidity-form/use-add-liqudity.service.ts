@@ -1,7 +1,6 @@
 import { ChangeEvent, Dispatch, SetStateAction, useEffect, useState } from 'react';
 
 import { FoundDex, Token as QuipuswapSdkToken } from '@quipuswap/sdk';
-import BigNumber from 'bignumber.js';
 import { noop } from 'rxjs';
 
 import { EMPTY_POOL_AMOUNT } from '@config/constants';
@@ -30,6 +29,7 @@ import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { amplitudeService } from '@shared/services';
 import { Nullable, Optional, Token, Undefined } from '@shared/types';
 import { useConfirmOperation } from '@shared/utils';
+import BigNumber from 'bignumber.js';
 
 import { LastChangedToken } from './last-changed-token.enum';
 import { PairInfo } from './pair-info.interface';

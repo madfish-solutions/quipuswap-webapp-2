@@ -1,6 +1,5 @@
-import BigNumber from 'bignumber.js';
-
 import { Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { sortTokensContracts } from './sort-tokens-contracts';
 

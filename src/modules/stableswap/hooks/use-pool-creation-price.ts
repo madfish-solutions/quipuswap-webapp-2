@@ -1,10 +1,9 @@
 import { useEffect, useState } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { useRootStore } from '@providers/root-store-provider';
 import { isNull } from '@shared/helpers';
 import { Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getRealPoolCreationCostApi } from '../api';
 import { StableswapVersion } from '../types';

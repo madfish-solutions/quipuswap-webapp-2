@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { useLiquidityV3PoolStore } from '@modules/liquidity/hooks';
+import { BigNumber } from 'bignumber.js';
 
 export const useV3AprAndVolume = () => {
   const { apiItem, itemIsLoading } = useLiquidityV3PoolStore();

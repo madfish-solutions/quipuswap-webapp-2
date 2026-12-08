@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { Undefined } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getFarmItemUrl } from '../../../../farming/helpers';
 import { FarmVersion } from '../../../../farming/interfaces';

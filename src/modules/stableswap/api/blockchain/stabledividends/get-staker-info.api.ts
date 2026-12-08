@@ -1,10 +1,10 @@
 import { MichelsonMap, TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { DEFAULT_STABLESWAP_POOL_ID, STABLESWAP_DIVIDENDS_ACCUM_PRECISION, ZERO_AMOUNT } from '@config/constants';
 import { getStorageInfo } from '@shared/dapp/get-storage-info';
 import { isExist, isNull, toArray } from '@shared/helpers';
 import { nat, Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { earningsMapSchema, rewardMapSchema } from '../../../schemas/get-staker-info.schemas';
 import {

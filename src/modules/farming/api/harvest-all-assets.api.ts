@@ -19,7 +19,7 @@ export const harvestFarmingIds = async (tezos: TezosToolkit, farmingIds: Farming
     farmingIds.map(async ({ id, contractAddress, version }) => {
       switch (version) {
         case FarmVersion.v1:
-          return v1FarmingContract.methods.harvest(id, rewardsReceiver);
+          return v1FarmingContract.methodsObject.harvest({ fid: id, rewards_receiver: rewardsReceiver });
         case FarmVersion.v2:
         case FarmVersion.v3:
           return await BlockchainYouvesFarmingApi.makeHarvestMethod(

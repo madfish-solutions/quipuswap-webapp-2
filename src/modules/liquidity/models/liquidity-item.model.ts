@@ -1,7 +1,6 @@
-import BigNumber from 'bignumber.js';
-
 import { FIRST_TUPLE_INDEX, SECOND_TUPLE_INDEX } from '@config/constants';
 import { isEmptyArray } from '@shared/helpers';
+import BigNumber from 'bignumber.js';
 
 import { LiquidityItemResponseDto } from '../dto';
 import { PoolType } from '../interfaces';

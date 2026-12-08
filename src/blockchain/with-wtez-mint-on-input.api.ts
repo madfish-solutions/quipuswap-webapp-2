@@ -1,8 +1,8 @@
 import { TezosToolkit, TransferParams } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { WTEZ_TOKEN } from '@config/tokens';
 import { getContract } from '@shared/dapp';
+import BigNumber from 'bignumber.js';
 
 import { sendBatch } from './send-batch';
 
@@ -19,7 +19,7 @@ export const getWithWtezMintOnInputParams = async (
   const wTezContract = await getContract(tezos, WTEZ_TOKEN.contractAddress);
 
   return [
-    wTezContract.methods.mint(accountPkh).toTransferParams({ amount: mutezAmount.toNumber(), mutez: true })
+    wTezContract.methodsObject.mint(accountPkh).toTransferParams({ amount: mutezAmount.toNumber(), mutez: true })
   ].concat(operationParams);
 };
 

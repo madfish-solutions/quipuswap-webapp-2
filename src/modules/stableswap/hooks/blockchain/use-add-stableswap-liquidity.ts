@@ -1,7 +1,5 @@
 import { useCallback } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { STABLESWAP_LP_DECIMALS } from '@config/constants';
 import { getStableswapLiquidityLogData } from '@modules/stableswap/helpers/get-stableswap-liquidity-log-data';
 import { useRootStore } from '@providers/root-store-provider';
@@ -21,6 +19,7 @@ import { amplitudeService } from '@shared/services';
 import { Nullable } from '@shared/types';
 import { useConfirmOperation, useToasts } from '@shared/utils';
 import { useTranslation } from '@translation';
+import { BigNumber } from 'bignumber.js';
 
 import { addStableswapLiquidityApi } from '../../api';
 import { createAmountsMichelsonMap, applyStableswapFee } from '../../helpers';

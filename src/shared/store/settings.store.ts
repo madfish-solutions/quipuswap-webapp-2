@@ -1,4 +1,3 @@
-import BigNumber from 'bignumber.js';
 import { action, computed, makeObservable, observable } from 'mobx';
 
 import {
@@ -8,6 +7,7 @@ import {
 } from '@config/constants';
 import { GLOBAL_SETTINGS_KEY, V3_POOLS_TOKENS_ORDER_KEY } from '@config/localstorage';
 import { noopMap } from '@shared/mapping';
+import BigNumber from 'bignumber.js';
 
 import { RootStore } from './root.store';
 import { LocalStorageModel } from './utils';

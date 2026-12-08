@@ -1,6 +1,5 @@
-import { BigNumber } from 'bignumber.js';
-
 import { Nullable, Optional, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { useTokensWithBalances } from './use-tokens-with-balances';
 

@@ -1,7 +1,6 @@
-import { BigNumber } from 'bignumber.js';
-
 import { DECIMALS_BASE, FALLBACK_DECIMALS } from '@config/constants';
 import { Nullable, Optional, Token } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { isNull } from '../type-checks';
 

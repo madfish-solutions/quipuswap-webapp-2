@@ -1,5 +1,4 @@
 import { TezosToolkit, MichelsonMap, TransferParams } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { getWithWtezMintOnInputParams, withApproveApiForManyTokens } from '@blockchain';
 import { STABLESWAP_REFERRAL } from '@config/config';
@@ -7,6 +6,7 @@ import { DEFAULT_STABLESWAP_POOL_ID } from '@config/constants';
 import { TEZOS_TOKEN, WTEZ_TOKEN } from '@config/tokens';
 import { isGreaterThanZero, isTezosToken } from '@shared/helpers';
 import { AmountToken, Nullable } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 import { getYupanaRebalanceParams } from './utils';
 import { getTotalTokenAmount } from '../../../helpers';
@@ -45,8 +45,15 @@ export const addStableswapLiquidityApi = async (
 
   const michelsonAmounts = createMichelsonAmount(tokensAndAmounts);
 
-  const swableswapLiquidityParams = stableswapPoolContract.methods
-    .invest(DEFAULT_STABLESWAP_POOL_ID, shares, michelsonAmounts, deadline, receiverFixed, STABLESWAP_REFERRAL)
+  const swableswapLiquidityParams = stableswapPoolContract.methodsObject
+    .invest({
+      pool_id: DEFAULT_STABLESWAP_POOL_ID,
+      shares,
+      in_amounts: michelsonAmounts,
+      deadline,
+      receiver: receiverFixed,
+      referral: STABLESWAP_REFERRAL
+    })
     .toTransferParams();
 
   const cleanedTokensAmount = prepareTokensAndAmounts(tokensAndAmounts);

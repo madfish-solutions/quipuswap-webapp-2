@@ -1,8 +1,8 @@
 import { TezosToolkit } from '@taquito/taquito';
-import BigNumber from 'bignumber.js';
 
 import { allowContractSpendYourTokens } from '@blockchain';
 import { Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 const RESET_AMOUNT = 0;
 const RESET_AMOUNT_BN = new BigNumber(RESET_AMOUNT);

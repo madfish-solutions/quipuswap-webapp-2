@@ -1,8 +1,7 @@
 import { FC } from 'react';
 
-import { BigNumber } from 'bignumber.js';
-
 import { StateCurrencyAmount } from '@shared/components';
+import { BigNumber } from 'bignumber.js';
 
 import styles from './reward-item.module.scss';
 

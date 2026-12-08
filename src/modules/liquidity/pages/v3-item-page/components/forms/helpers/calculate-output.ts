@@ -1,9 +1,8 @@
-import BigNumber from 'bignumber.js';
-
 import { V3LiquidityPoolApi } from '@modules/liquidity/api';
 import { LiquidityV3Position } from '@modules/liquidity/types';
 import { toReal, getPercentageFromNumber, toFixed } from '@shared/helpers';
 import { Token } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import { calculateDeposit } from '../../../helpers';
 

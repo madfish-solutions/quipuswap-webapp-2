@@ -1,6 +1,5 @@
 import { FC, useContext } from 'react';
 
-import BigNumber from 'bignumber.js';
 import cx from 'classnames';
 
 import { SINGLE_TOKEN_VALUE } from '@config/constants';
@@ -9,6 +8,7 @@ import { StateCurrencyAmount, TokensLogos } from '@shared/components';
 import { Checkbox } from '@shared/elements';
 import { getTokenName, getTokenSymbol, isEqual } from '@shared/helpers';
 import { ManagedToken, Nullable } from '@shared/types';
+import BigNumber from 'bignumber.js';
 
 import styles from './tokens-modal-cell.module.scss';
 import { useTokensModalStore } from '../../use-tokens-modal-store';

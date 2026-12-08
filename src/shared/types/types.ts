@@ -3,6 +3,7 @@ import { SVGProps } from 'react';
 import { NetworkType } from '@ecadlabs/beacon-types';
 import { FoundDex } from '@quipuswap/sdk';
 import { BeaconWallet } from '@taquito/beacon-wallet';
+
 import { BigNumber } from 'bignumber.js';
 
 import { Option } from './contract-storage.types';

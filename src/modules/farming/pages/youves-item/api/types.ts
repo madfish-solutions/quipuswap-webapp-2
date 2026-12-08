@@ -1,7 +1,7 @@
 import { BigMapAbstraction, MichelsonMap } from '@taquito/taquito';
-import { BigNumber } from 'bignumber.js';
 
 import { address, BigMap, nat } from '@shared/types';
+import { BigNumber } from 'bignumber.js';
 
 interface TokenInfo {
   token_id: BigNumber;

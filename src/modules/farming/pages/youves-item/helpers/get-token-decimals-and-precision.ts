@@ -1,8 +1,7 @@
-import { BigNumber } from 'bignumber.js';
-
 import { ZERO_AMOUNT } from '@config/constants';
 import { getTokenMetadata } from '@shared/api';
 import { isExist } from '@shared/helpers';
+import { BigNumber } from 'bignumber.js';
 
 export const getTokenDecimalsAndPrecision = async (tokenAddress: string, tokenId?: BigNumber.Value) => {
   const depositTokenMetadata = await getTokenMetadata({

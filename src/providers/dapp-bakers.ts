@@ -1,12 +1,12 @@
 import { useState, useCallback, useEffect } from 'react';
 
-import BigNumber from 'bignumber.js';
 import constate from 'constate';
 import useSWR from 'swr';
 
 import { getBakerMetadata, getBakers, isAddressBelongsToBaker } from '@shared/helpers';
 import { WhitelistedBaker } from '@shared/types';
 import { isValidBakerAddress } from '@shared/validators';
+import BigNumber from 'bignumber.js';
 
 export interface DAppBakers {
   bakers: { data: WhitelistedBaker[]; loading: boolean; error?: string };
