@@ -137,7 +137,10 @@
   },
   "browserslist": {
     "production": [
-      ">0.2%",
+      "Chrome > 67",
+      "Firefox > 68",
+      "Safari > 14",
+      "Edge > 79",
       "not dead",
       "not op_mini all"
     ],
