@@ -4,7 +4,8 @@ import BigNumber from 'bignumber.js';
 
 import { ThreeRouteDex, ThreeRouteSwapResponse, ThreeRouteToken } from '../../types';
 
-const TREE_ROUTE_VERSION = 'v3';
+const TREE_ROUTE_VERSION = 'v4';
+const THREE_ROUTE_SIRS_SYMBOL = 'SIRS';
 
 export class ThreeRouteBackendApi {
   private static NUMBER_DISCRIMINATION_PREFIX = 'uniqueprefix';
@@ -41,8 +42,10 @@ export class ThreeRouteBackendApi {
     outputTokenSymbol: string,
     realAmount: BigNumber
   ): Promise<ThreeRouteSwapResponse> {
+    const swapPath = [inputTokenSymbol, outputTokenSymbol].includes(THREE_ROUTE_SIRS_SYMBOL) ? 'swap-sirs' : 'swap';
+
     return await ThreeRouteBackendApi.getThreeRouteResponse(
-      `/swap/${inputTokenSymbol}/${outputTokenSymbol}/${realAmount.toFixed()}`
+      `/${swapPath}/${inputTokenSymbol}/${outputTokenSymbol}/${realAmount.toFixed()}?showTree=true`
     );
   }
 

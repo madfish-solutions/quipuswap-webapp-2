@@ -1,7 +1,7 @@
 import { Typed } from '@shared/decorators';
 import BigNumber from 'bignumber.js';
 
-import { ThreeRouteSwapChainDto } from './three-route-swap-chain.dto';
+import { ThreeRouteHopDto } from './three-route-hop.dto';
 
 export class ThreeRouteSwapResponseDto {
   @Typed()
@@ -10,6 +10,12 @@ export class ThreeRouteSwapResponseDto {
   @Typed()
   output: BigNumber;
 
-  @Typed({ type: ThreeRouteSwapChainDto, isArray: true })
-  chains: ThreeRouteSwapChainDto[];
+  @Typed({ type: ThreeRouteHopDto, isArray: true, optional: true })
+  hops?: ThreeRouteHopDto[];
+
+  @Typed({ type: ThreeRouteHopDto, isArray: true, optional: true })
+  xtzHops?: ThreeRouteHopDto[];
+
+  @Typed({ type: ThreeRouteHopDto, isArray: true, optional: true })
+  tzbtcHops?: ThreeRouteHopDto[];
 }

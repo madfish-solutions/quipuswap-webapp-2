@@ -4,3 +4,4 @@ export * from './get-fee-exchange-rate';
 export * from './get-dev-fee-ratio';
 export * from './get-pool-slug';
 export * from './three-route-token-matches';
+export * from './three-route-swap';

@@ -31,20 +31,19 @@ export enum ThreeRouteStandardEnum {
 }
 
 export interface ThreeRouteHop {
-  dex: BigNumber;
-  forward: boolean;
-}
-
-export interface ThreeRouteChain {
-  input: BigNumber;
-  output: BigNumber;
-  hops: ThreeRouteHop[];
+  dexId: BigNumber;
+  code: BigNumber;
+  tokenInAmount: BigNumber;
+  tradingBalanceAmount: BigNumber;
+  params: Nullable<string>;
 }
 
 export interface ThreeRouteSwapResponse {
   input: BigNumber;
   output: BigNumber;
-  chains: ThreeRouteChain[];
+  hops?: ThreeRouteHop[];
+  xtzHops?: ThreeRouteHop[];
+  tzbtcHops?: ThreeRouteHop[];
 }
 
 interface ThreeRouteTokenCommon {

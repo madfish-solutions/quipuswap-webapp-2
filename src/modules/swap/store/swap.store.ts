@@ -12,7 +12,7 @@ const defaultThreeTokensListResponse = { tokens: [] as ThreeRouteTokenModel[] };
 const defaultThreeRouteSwapResponse = {
   input: ZERO_AMOUNT_BN,
   output: ZERO_AMOUNT_BN,
-  chains: []
+  hops: []
 };
 
 // TODO: move all logic from 'providers' directory here
