@@ -10,6 +10,7 @@ import { Nullable, Undefined } from '@shared/types';
 import { SwapFeeNotEnoughParametersError } from './use-swap-fee.errors';
 import { useSwapStore } from './use-swap-store';
 import { NoMediatorsSwapBlockchainApi, ThreeRouteBlockchainApi } from '../api';
+import { threeRouteSwapHasHops } from '../helpers';
 import { getThreeRouteSwapSWRKey } from '../utils/get-three-route-swap-swr-key';
 import { getTradeSWRKey } from '../utils/get-trade-swr-key';
 import { SwapDetailsParams } from '../utils/types';
@@ -31,18 +32,12 @@ export const useRealSwapFee = ({
 
   const updateRealSwapFee = useCallback(
     async (_key: string, senderPkh: Nullable<string>, recipientPkh: Undefined<string>) => {
-      const swapIsDefined = !isEmptyArray(threeRouteSwap?.chains ?? noMediatorsTrade);
+      const shouldUseThreeRoute = threeRouteSwapHasHops(threeRouteSwap);
+      const swapIsDefined = shouldUseThreeRoute || !isEmptyArray(noMediatorsTrade);
       if (senderPkh && inputToken && swapIsDefined && inputAmount && outputToken) {
         try {
-          const rawNewFee = isEmptyArray(threeRouteSwap?.chains ?? null)
-            ? await NoMediatorsSwapBlockchainApi.estimateSwapFee(
-                defined(tezos),
-                senderPkh,
-                defined(noMediatorsTrade),
-                recipientPkh,
-                transactionDeadline
-              )
-            : await ThreeRouteBlockchainApi.estimateSwapFee(
+          const rawNewFee = shouldUseThreeRoute
+            ? await ThreeRouteBlockchainApi.estimateSwapFee(
                 defined(tezos),
                 senderPkh,
                 recipientPkh ?? senderPkh,
@@ -51,6 +46,13 @@ export const useRealSwapFee = ({
                 swapStore.threeRouteTokens,
                 defined(threeRouteSwap),
                 tradingSlippage
+              )
+            : await NoMediatorsSwapBlockchainApi.estimateSwapFee(
+                defined(tezos),
+                senderPkh,
+                defined(noMediatorsTrade),
+                recipientPkh,
+                transactionDeadline
               );
 
           return toReal(rawNewFee, TEZOS_TOKEN);

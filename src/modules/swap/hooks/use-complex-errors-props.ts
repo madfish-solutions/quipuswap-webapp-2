@@ -9,6 +9,7 @@ import { Nullable, Optional } from '@shared/types';
 import { useTranslation } from '@translation';
 import BigNumber from 'bignumber.js';
 
+import { threeRouteSwapHasHops } from '../helpers';
 import { ThreeRouteSwapResponse } from '../types';
 import { SwapFormValues } from '../utils/types';
 
@@ -24,7 +25,7 @@ export const useComplexErrorsProps = (
   const { t } = useTranslation();
   const { inputToken, outputToken, inputAmount, outputAmount } = formValues;
   const noRouteFound =
-    isEmptyArray(threeRouteSwap?.chains ?? null) &&
+    !threeRouteSwapHasHops(threeRouteSwap) &&
     !isLoading &&
     isEmptyArray(noMediatorsTradeWithSlippage) &&
     isExist(inputToken) &&

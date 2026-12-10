@@ -281,8 +281,10 @@ export const useSwapSendViewModel = (initialAction: Undefined<SwapTabAction>) =>
   }, [resetCalculations, setFieldTouched, setValues]);
 
   const handleSubmit = async () => {
-    await submitForm();
-    resetTokensAmounts();
+    try {
+      await submitForm();
+      resetTokensAmounts();
+    } catch {}
   };
 
   const handleTabSwitch = useCallback(

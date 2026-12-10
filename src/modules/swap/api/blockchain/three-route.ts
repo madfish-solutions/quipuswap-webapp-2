@@ -3,15 +3,29 @@ import { parseTransferParamsToParamsWithKind } from 'swap-router-sdk';
 
 import { getApproveParams } from '@blockchain';
 import { THREE_ROUTE_APP_ID } from '@config/config';
-import { FIRST_INDEX, ZERO_AMOUNT } from '@config/constants';
-import { THREE_ROUTE_CONTRACT_ADDRESS } from '@config/environment';
-import { threeRouteTokenMatches } from '@modules/swap/helpers';
-import { ThreeRouteSwapResponse, ThreeRouteToken } from '@modules/swap/types';
+import { ZERO_AMOUNT } from '@config/constants';
+import { THREE_ROUTE_CONTRACT_ADDRESS, THREE_ROUTE_LIQUIDITY_BAKING_PROXY_CONTRACT_ADDRESS } from '@config/environment';
+import { isThreeRouteLiquidityBakingSwap, threeRouteTokenMatches } from '@modules/swap/helpers';
+import { ThreeRouteHop, ThreeRouteSwapResponse, ThreeRouteToken } from '@modules/swap/types';
 import { estimateFee } from '@shared/api';
 import { getContract } from '@shared/dapp/get-storage-info';
 import { decreaseByPercentage, toAtomic, isTezosToken } from '@shared/helpers';
 import { Token } from '@shared/types';
 import { BigNumber } from 'bignumber.js';
+
+const mapToRoute3ExecuteHops = (hops: ThreeRouteHop[]) =>
+  Object.fromEntries(
+    hops.map(({ dexId, code, tokenInAmount, tradingBalanceAmount, params }, index) => [
+      index.toString(),
+      {
+        dex_id: dexId,
+        code,
+        amount_from_token_in_reserves: tokenInAmount,
+        amount_from_trading_balance: tradingBalanceAmount,
+        params: params ?? ''
+      }
+    ])
+  );
 
 export class ThreeRouteBlockchainApi {
   static async getSwapTransferParams(
@@ -24,40 +38,43 @@ export class ThreeRouteBlockchainApi {
     swap: ThreeRouteSwapResponse,
     slippageTolerance: BigNumber
   ) {
-    const threeRouteContract = await getContract(tezos, THREE_ROUTE_CONTRACT_ADDRESS!);
     const [threeRouteInputToken, threeRouteOutputToken] = [inputToken, outputToken].map(token =>
       threeRouteTokens.find(threeRouteToken => threeRouteTokenMatches(threeRouteToken, token))
     );
     const atomicInputAmount = toAtomic(swap.input, inputToken);
-
-    const hops = swap.chains
-      .map(chain =>
-        chain.hops.map(({ dex: dex_id, forward }, index) => ({
-          // eslint-disable-next-line @typescript-eslint/no-magic-numbers
-          code: (index === FIRST_INDEX ? 1 : 0) + (forward ? 2 : 0),
-          dex_id,
-          amount_opt: index === FIRST_INDEX ? toAtomic(chain.input, inputToken) : null,
-          //Empty array of taquito bytes
-          params: new Uint8Array()
-        }))
-      )
-      .flat();
     const tezAmount = isTezosToken(inputToken) ? swap.input.toNumber() : ZERO_AMOUNT;
+    const minOut = toAtomic(decreaseByPercentage(swap.output, slippageTolerance), outputToken).integerValue(
+      BigNumber.ROUND_DOWN
+    );
+    const contractAddress = isThreeRouteLiquidityBakingSwap(swap)
+      ? THREE_ROUTE_LIQUIDITY_BAKING_PROXY_CONTRACT_ADDRESS!
+      : THREE_ROUTE_CONTRACT_ADDRESS!;
+    const contract = await getContract(tezos, contractAddress);
+    const transferParams = isThreeRouteLiquidityBakingSwap(swap)
+      ? contract.methodsObject
+          .swap({
+            token_in_id: threeRouteInputToken!.id,
+            token_out_id: threeRouteOutputToken!.id,
+            tez_hops: mapToRoute3ExecuteHops(swap.xtzHops),
+            tzbtc_hops: mapToRoute3ExecuteHops(swap.tzbtcHops),
+            amount_in: atomicInputAmount,
+            min_out: minOut,
+            receiver,
+            app_id: THREE_ROUTE_APP_ID
+          })
+          .toTransferParams({ amount: tezAmount, mutez: false })
+      : contract.methodsObject
+          .execute({
+            token_in_id: threeRouteInputToken!.id,
+            token_out_id: threeRouteOutputToken!.id,
+            min_out: minOut,
+            receiver,
+            hops: mapToRoute3ExecuteHops(swap.hops ?? []),
+            app_id: THREE_ROUTE_APP_ID
+          })
+          .toTransferParams({ amount: tezAmount, mutez: false });
 
-    return getApproveParams(tezos, THREE_ROUTE_CONTRACT_ADDRESS!, inputToken, accountPkh, atomicInputAmount, [
-      threeRouteContract.methodsObject
-        .execute({
-          token_in_id: threeRouteInputToken!.id,
-          token_out_id: threeRouteOutputToken!.id,
-          min_out: toAtomic(decreaseByPercentage(swap.output, slippageTolerance), outputToken).integerValue(
-            BigNumber.ROUND_DOWN
-          ),
-          receiver,
-          hops,
-          app_id: THREE_ROUTE_APP_ID
-        })
-        .toTransferParams({ amount: tezAmount, mutez: false })
-    ]);
+    return getApproveParams(tezos, contractAddress, inputToken, accountPkh, atomicInputAmount, [transferParams]);
   }
 
   static async estimateSwapFee(

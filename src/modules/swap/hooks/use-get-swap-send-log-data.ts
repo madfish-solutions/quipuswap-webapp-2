@@ -2,7 +2,7 @@ import { useCallback } from 'react';
 
 import { Trade } from 'swap-router-sdk';
 
-import { SECONDS_IN_MINUTE, ZERO_AMOUNT, ZERO_AMOUNT_BN } from '@config/constants';
+import { SECONDS_IN_MINUTE, ZERO_AMOUNT_BN } from '@config/constants';
 import { TOKEN_TO_TOKEN_DEX } from '@config/environment';
 import { useTezos } from '@providers/use-dapp';
 import { useNewExchangeRates } from '@providers/use-new-exchange-rate';
@@ -19,6 +19,7 @@ import { useSettingsStore } from '@shared/hooks/use-settings-store';
 import { Nullable } from '@shared/types';
 import BigNumber from 'bignumber.js';
 
+import { getThreeRouteSwapDexIds, getThreeRouteSwapHops } from '../helpers';
 import { getSumOfFees } from '../helpers/get-sum-of-fees';
 import { getUserRouteFeesInDollars } from '../helpers/get-user-rote-fees-in-dollars';
 import { getUserRouteFeesAndSlug } from '../helpers/get-user-route-fees-and-slug';
@@ -77,13 +78,12 @@ export const useGetSwapSendLogData = () => {
           outputTokenUsd: Number(getDollarEquivalent(outputAmount, exchangeRates[outputTokenSlug])),
           ttDexAddress: TOKEN_TO_TOKEN_DEX,
           path:
-            threeRouteSwap?.chains.map(({ hops }) => hops.map(({ dex }) => dex.toFixed())).flat() ??
+            (threeRouteSwap && getThreeRouteSwapDexIds(threeRouteSwap)) ??
             noMediatorsTradeWithSlippage?.map(({ dexAddress, dexId }) =>
               getTokenSlug({ contractAddress: dexAddress, fa2TokenId: dexId?.toNumber() })
             ),
           pathLength:
-            threeRouteSwap?.chains.reduce<number>((sum, { hops }) => sum + hops.length, ZERO_AMOUNT) ??
-            noMediatorsTradeWithSlippage?.length,
+            (threeRouteSwap && getThreeRouteSwapHops(threeRouteSwap).length) ?? noMediatorsTradeWithSlippage?.length,
           sumOfFees: sumOfFees.toNumber(),
           sumOfDevFees: sumOfDevFees.toNumber(),
           sumOfTotalFees: sumOfTotalFees.toNumber()

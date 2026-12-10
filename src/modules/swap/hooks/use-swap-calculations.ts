@@ -26,7 +26,7 @@ import { Nullable, Optional, Token } from '@shared/types';
 import { BigNumber } from 'bignumber.js';
 
 import { useSwapStore } from './use-swap-store';
-import { threeRouteTokenMatches } from '../helpers';
+import { threeRouteSwapHasHops, threeRouteTokenMatches } from '../helpers';
 import { useRoutePairs } from '../providers/route-pairs-provider';
 import {
   swapRouterSdkTokenSlugToQuipuTokenSlug,
@@ -140,7 +140,7 @@ export const useSwapCalculations = () => {
           swapStore.outputTokenSymbol = threeRouteOutputToken.symbol;
           swapStore.realAmount = newInputAmount;
           await swapStore.threeRouteSwapStore.load();
-          setOutputAmount(isEmptyArray(swapStore.threeRouteSwap.chains) ? null : swapStore.threeRouteSwap.output);
+          setOutputAmount(threeRouteSwapHasHops(swapStore.threeRouteSwap) ? swapStore.threeRouteSwap.output : null);
           setBestTrade([]);
           setIsLoading(false);
 
@@ -201,7 +201,7 @@ export const useSwapCalculations = () => {
   return {
     atLeastOneRouteWithV3,
     noMediatorsTrade: bestTrade,
-    threeRouteSwap: isEmptyArray(swapStore.threeRouteSwap.chains) ? null : swapStore.threeRouteSwap,
+    threeRouteSwap: threeRouteSwapHasHops(swapStore.threeRouteSwap) ? swapStore.threeRouteSwap : null,
     isLoading,
     // TODO: change logic as soon as UI for multiple routes is implemented
     dexRoute: [],

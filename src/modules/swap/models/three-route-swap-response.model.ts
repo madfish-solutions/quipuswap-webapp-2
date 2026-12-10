@@ -1,8 +1,10 @@
-import { ThreeRouteSwapChainModel } from './three-route-swap-chain.model';
+import { ThreeRouteHopModel } from './three-route-hop.model';
 import { ThreeRouteSwapResponseDto } from '../dto';
 
 export class ThreeRouteSwapResponseModel extends ThreeRouteSwapResponseDto {
-  chains: ThreeRouteSwapChainModel[];
+  hops?: ThreeRouteHopModel[];
+  xtzHops?: ThreeRouteHopModel[];
+  tzbtcHops?: ThreeRouteHopModel[];
 
   constructor(dto: ThreeRouteSwapResponseDto) {
     super();
@@ -11,6 +13,17 @@ export class ThreeRouteSwapResponseModel extends ThreeRouteSwapResponseDto {
       //@ts-ignore
       this[key] = dto[key as keyof ThreeRouteSwapResponseDto];
     }
-    this.chains = dto.chains.map(chain => new ThreeRouteSwapChainModel(chain));
+
+    if (dto.hops) {
+      this.hops = dto.hops.map(hop => new ThreeRouteHopModel(hop));
+    }
+
+    if (dto.xtzHops) {
+      this.xtzHops = dto.xtzHops.map(hop => new ThreeRouteHopModel(hop));
+    }
+
+    if (dto.tzbtcHops) {
+      this.tzbtcHops = dto.tzbtcHops.map(hop => new ThreeRouteHopModel(hop));
+    }
   }
 }
